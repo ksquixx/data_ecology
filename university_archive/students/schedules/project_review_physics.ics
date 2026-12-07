@@ -1,0 +1,223 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+CALSCALE:GREGORIAN
+PRODID:-//University Archive//Project Review//RU
+BEGIN:VEVENT
+UID:review-physics-01@archive.example
+DTSTAMP:20261207T090000Z
+DTSTART:20270125T060000Z
+DTEND:20270125T064500Z
+SUMMARY:Защита проекта — ФЗ-01
+LOCATION:Аудитория 204
+DESCRIPTION:Направление «Физика». Тема провер
+ ки — Сравнение методик. Черновик сдать д
+ о 22.01.2027.
+END:VEVENT
+BEGIN:VEVENT
+UID:review-physics-02@archive.example
+DTSTAMP:20261207T090000Z
+DTSTART:20270125T070000Z
+DTEND:20270125T074500Z
+SUMMARY:Защита проекта — ФЗ-02
+LOCATION:Аудитория 204
+DESCRIPTION:Направление «Физика». Тема провер
+ ки — Отчёт измерений. Черновик сдать до 2
+ 2.01.2027.
+END:VEVENT
+BEGIN:VEVENT
+UID:review-physics-03@archive.example
+DTSTAMP:20261207T090000Z
+DTSTART:20270125T080000Z
+DTEND:20270125T084500Z
+SUMMARY:Защита проекта — ФЗ-03
+LOCATION:Аудитория 204
+DESCRIPTION:Направление «Физика». Тема провер
+ ки — Разбор результатов. Черновик сдать 
+ до 22.01.2027.
+END:VEVENT
+BEGIN:VEVENT
+UID:review-physics-04@archive.example
+DTSTAMP:20261207T090000Z
+DTSTART:20270125T090000Z
+DTEND:20270125T094500Z
+SUMMARY:Защита проекта — ФЗ-04
+LOCATION:Аудитория 204
+DESCRIPTION:Направление «Физика». Тема провер
+ ки — Погрешности. Черновик сдать до 22.01.20
+ 27.
+END:VEVENT
+BEGIN:VEVENT
+UID:review-physics-05@archive.example
+DTSTAMP:20261207T090000Z
+DTSTART:20270126T060000Z
+DTEND:20270126T064500Z
+SUMMARY:Защита проекта — ФЗ-05
+LOCATION:Аудитория 204
+DESCRIPTION:Направление «Физика». Тема провер
+ ки — Калибровка. Черновик сдать до 23.01.2027
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:review-physics-06@archive.example
+DTSTAMP:20261207T090000Z
+DTSTART:20270126T070000Z
+DTEND:20270126T074500Z
+SUMMARY:Защита проекта — ФЗ-06
+LOCATION:Аудитория 204
+DESCRIPTION:Направление «Физика». Тема провер
+ ки — График движения. Черновик сдать до 2
+ 3.01.2027.
+END:VEVENT
+BEGIN:VEVENT
+UID:review-physics-07@archive.example
+DTSTAMP:20261207T090000Z
+DTSTART:20270126T080000Z
+DTEND:20270126T084500Z
+SUMMARY:Защита проекта — ФЗ-07
+LOCATION:Аудитория 204
+DESCRIPTION:Направление «Физика». Тема провер
+ ки — Равновесие. Черновик сдать до 23.01.2027
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:review-physics-08@archive.example
+DTSTAMP:20261207T090000Z
+DTSTART:20270126T090000Z
+DTEND:20270126T094500Z
+SUMMARY:Защита проекта — ФЗ-08
+LOCATION:Аудитория 204
+DESCRIPTION:Направление «Физика». Тема провер
+ ки — Колебания. Черновик сдать до 23.01.2027.
+END:VEVENT
+BEGIN:VEVENT
+UID:review-physics-09@archive.example
+DTSTAMP:20261207T090000Z
+DTSTART:20270127T060000Z
+DTEND:20270127T064500Z
+SUMMARY:Защита проекта — ФЗ-09
+LOCATION:Аудитория 204
+DESCRIPTION:Направление «Физика». Тема провер
+ ки — Сохранение энергии. Черновик сдать 
+ до 24.01.2027.
+END:VEVENT
+BEGIN:VEVENT
+UID:review-physics-10@archive.example
+DTSTAMP:20261207T090000Z
+DTSTART:20270127T070000Z
+DTEND:20270127T074500Z
+SUMMARY:Защита проекта — ФЗ-10
+LOCATION:Аудитория 204
+DESCRIPTION:Направление «Физика». Тема провер
+ ки — Измерение температуры. Черновик сд
+ ать до 24.01.2027.
+END:VEVENT
+BEGIN:VEVENT
+UID:review-physics-11@archive.example
+DTSTAMP:20261207T090000Z
+DTSTART:20270127T080000Z
+DTEND:20270127T084500Z
+SUMMARY:Защита проекта — ФЗ-11
+LOCATION:Аудитория 204
+DESCRIPTION:Направление «Физика». Тема провер
+ ки — Оптические измерения. Черновик сда
+ ть до 24.01.2027.
+END:VEVENT
+BEGIN:VEVENT
+UID:review-physics-12@archive.example
+DTSTAMP:20261207T090000Z
+DTSTART:20270127T090000Z
+DTEND:20270127T094500Z
+SUMMARY:Защита проекта — ФЗ-12
+LOCATION:Аудитория 204
+DESCRIPTION:Направление «Физика». Тема провер
+ ки — Оценка неопределённости. Черновик 
+ сдать до 24.01.2027.
+END:VEVENT
+BEGIN:VEVENT
+UID:review-physics-13@archive.example
+DTSTAMP:20261207T090000Z
+DTSTART:20270128T060000Z
+DTEND:20270128T064500Z
+SUMMARY:Защита проекта — ФЗ-13
+LOCATION:Аудитория 204
+DESCRIPTION:Направление «Физика». Тема провер
+ ки — Сравнение методик. Черновик сдать д
+ о 25.01.2027.
+END:VEVENT
+BEGIN:VEVENT
+UID:review-physics-14@archive.example
+DTSTAMP:20261207T090000Z
+DTSTART:20270128T070000Z
+DTEND:20270128T074500Z
+SUMMARY:Защита проекта — ФЗ-14
+LOCATION:Аудитория 204
+DESCRIPTION:Направление «Физика». Тема провер
+ ки — Отчёт измерений. Черновик сдать до 2
+ 5.01.2027.
+END:VEVENT
+BEGIN:VEVENT
+UID:review-physics-15@archive.example
+DTSTAMP:20261207T090000Z
+DTSTART:20270128T080000Z
+DTEND:20270128T084500Z
+SUMMARY:Защита проекта — ФЗ-15
+LOCATION:Аудитория 204
+DESCRIPTION:Направление «Физика». Тема провер
+ ки — Разбор результатов. Черновик сдать 
+ до 25.01.2027.
+END:VEVENT
+BEGIN:VEVENT
+UID:review-physics-16@archive.example
+DTSTAMP:20261207T090000Z
+DTSTART:20270128T090000Z
+DTEND:20270128T094500Z
+SUMMARY:Защита проекта — ФЗ-16
+LOCATION:Аудитория 204
+DESCRIPTION:Направление «Физика». Тема провер
+ ки — Погрешности. Черновик сдать до 25.01.20
+ 27.
+END:VEVENT
+BEGIN:VEVENT
+UID:review-physics-17@archive.example
+DTSTAMP:20261207T090000Z
+DTSTART:20270129T060000Z
+DTEND:20270129T064500Z
+SUMMARY:Защита проекта — ФЗ-17
+LOCATION:Аудитория 204
+DESCRIPTION:Направление «Физика». Тема провер
+ ки — Калибровка. Черновик сдать до 26.01.2027
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:review-physics-18@archive.example
+DTSTAMP:20261207T090000Z
+DTSTART:20270129T070000Z
+DTEND:20270129T074500Z
+SUMMARY:Защита проекта — ФЗ-18
+LOCATION:Аудитория 204
+DESCRIPTION:Направление «Физика». Тема провер
+ ки — График движения. Черновик сдать до 2
+ 6.01.2027.
+END:VEVENT
+BEGIN:VEVENT
+UID:review-physics-19@archive.example
+DTSTAMP:20261207T090000Z
+DTSTART:20270129T080000Z
+DTEND:20270129T084500Z
+SUMMARY:Защита проекта — ФЗ-19
+LOCATION:Аудитория 204
+DESCRIPTION:Направление «Физика». Тема провер
+ ки — Равновесие. Черновик сдать до 26.01.2027
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:review-physics-20@archive.example
+DTSTAMP:20261207T090000Z
+DTSTART:20270129T090000Z
+DTEND:20270129T094500Z
+SUMMARY:Защита проекта — ФЗ-20
+LOCATION:Аудитория 204
+DESCRIPTION:Направление «Физика». Тема провер
+ ки — Колебания. Черновик сдать до 26.01.2027.
+END:VEVENT
+END:VCALENDAR

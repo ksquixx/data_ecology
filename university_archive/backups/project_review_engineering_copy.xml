@@ -1,0 +1,167 @@
+<?xml version='1.0' encoding='utf-8'?>
+<reviewOrder department="Инженерия" academicYear="2026/27">
+  <purpose>Проверка результатов проекта «проектирование макета учебного стенда»</purpose>
+  <room>209</room>
+  <agenda>
+    <review id="review-engineering-01" group="ИН-01" date="2027-01-25" startUtc="06:00" endUtc="06:45">
+      <focus>Выбор материалов</focus>
+      <criterion name="Постановка задачи" maxScore="15">Описать исходные условия, цель и критерий готовности.</criterion>
+      <criterion name="Метод работы" maxScore="25">Показать ход решения, исходные материалы и распределение обязанностей.</criterion>
+      <criterion name="Проверка результата" maxScore="30">Привести примеры проверок и объяснить выявленные ограничения.</criterion>
+      <criterion name="Документирование" maxScore="20">Оформить результаты так, чтобы их могла проверить другая группа.</criterion>
+      <criterion name="Ответы на вопросы" maxScore="10">Подготовить пояснения к спорным решениям и вариантам доработки.</criterion>
+    </review>
+    <review id="review-engineering-02" group="ИН-02" date="2027-01-25" startUtc="07:00" endUtc="07:45">
+      <focus>Сборочный чертёж</focus>
+      <criterion name="Постановка задачи" maxScore="15">Описать исходные условия, цель и критерий готовности.</criterion>
+      <criterion name="Метод работы" maxScore="25">Показать ход решения, исходные материалы и распределение обязанностей.</criterion>
+      <criterion name="Проверка результата" maxScore="30">Привести примеры проверок и объяснить выявленные ограничения.</criterion>
+      <criterion name="Документирование" maxScore="20">Оформить результаты так, чтобы их могла проверить другая группа.</criterion>
+      <criterion name="Ответы на вопросы" maxScore="10">Подготовить пояснения к спорным решениям и вариантам доработки.</criterion>
+    </review>
+    <review id="review-engineering-03" group="ИН-03" date="2027-01-25" startUtc="08:00" endUtc="08:45">
+      <focus>Размеры и допуски</focus>
+      <criterion name="Постановка задачи" maxScore="15">Описать исходные условия, цель и критерий готовности.</criterion>
+      <criterion name="Метод работы" maxScore="25">Показать ход решения, исходные материалы и распределение обязанностей.</criterion>
+      <criterion name="Проверка результата" maxScore="30">Привести примеры проверок и объяснить выявленные ограничения.</criterion>
+      <criterion name="Документирование" maxScore="20">Оформить результаты так, чтобы их могла проверить другая группа.</criterion>
+      <criterion name="Ответы на вопросы" maxScore="10">Подготовить пояснения к спорным решениям и вариантам доработки.</criterion>
+    </review>
+    <review id="review-engineering-04" group="ИН-04" date="2027-01-25" startUtc="09:00" endUtc="09:45">
+      <focus>Спецификация</focus>
+      <criterion name="Постановка задачи" maxScore="15">Описать исходные условия, цель и критерий готовности.</criterion>
+      <criterion name="Метод работы" maxScore="25">Показать ход решения, исходные материалы и распределение обязанностей.</criterion>
+      <criterion name="Проверка результата" maxScore="30">Привести примеры проверок и объяснить выявленные ограничения.</criterion>
+      <criterion name="Документирование" maxScore="20">Оформить результаты так, чтобы их могла проверить другая группа.</criterion>
+      <criterion name="Ответы на вопросы" maxScore="10">Подготовить пояснения к спорным решениям и вариантам доработки.</criterion>
+    </review>
+    <review id="review-engineering-05" group="ИН-05" date="2027-01-26" startUtc="06:00" endUtc="06:45">
+      <focus>Подготовка деталей</focus>
+      <criterion name="Постановка задачи" maxScore="15">Описать исходные условия, цель и критерий готовности.</criterion>
+      <criterion name="Метод работы" maxScore="25">Показать ход решения, исходные материалы и распределение обязанностей.</criterion>
+      <criterion name="Проверка результата" maxScore="30">Привести примеры проверок и объяснить выявленные ограничения.</criterion>
+      <criterion name="Документирование" maxScore="20">Оформить результаты так, чтобы их могла проверить другая группа.</criterion>
+      <criterion name="Ответы на вопросы" maxScore="10">Подготовить пояснения к спорным решениям и вариантам доработки.</criterion>
+    </review>
+    <review id="review-engineering-06" group="ИН-06" date="2027-01-26" startUtc="07:00" endUtc="07:45">
+      <focus>Сборка макета</focus>
+      <criterion name="Постановка задачи" maxScore="15">Описать исходные условия, цель и критерий готовности.</criterion>
+      <criterion name="Метод работы" maxScore="25">Показать ход решения, исходные материалы и распределение обязанностей.</criterion>
+      <criterion name="Проверка результата" maxScore="30">Привести примеры проверок и объяснить выявленные ограничения.</criterion>
+      <criterion name="Документирование" maxScore="20">Оформить результаты так, чтобы их могла проверить другая группа.</criterion>
+      <criterion name="Ответы на вопросы" maxScore="10">Подготовить пояснения к спорным решениям и вариантам доработки.</criterion>
+    </review>
+    <review id="review-engineering-07" group="ИН-07" date="2027-01-26" startUtc="08:00" endUtc="08:45">
+      <focus>Контроль размеров</focus>
+      <criterion name="Постановка задачи" maxScore="15">Описать исходные условия, цель и критерий готовности.</criterion>
+      <criterion name="Метод работы" maxScore="25">Показать ход решения, исходные материалы и распределение обязанностей.</criterion>
+      <criterion name="Проверка результата" maxScore="30">Привести примеры проверок и объяснить выявленные ограничения.</criterion>
+      <criterion name="Документирование" maxScore="20">Оформить результаты так, чтобы их могла проверить другая группа.</criterion>
+      <criterion name="Ответы на вопросы" maxScore="10">Подготовить пояснения к спорным решениям и вариантам доработки.</criterion>
+    </review>
+    <review id="review-engineering-08" group="ИН-08" date="2027-01-26" startUtc="09:00" endUtc="09:45">
+      <focus>Протокол испытаний</focus>
+      <criterion name="Постановка задачи" maxScore="15">Описать исходные условия, цель и критерий готовности.</criterion>
+      <criterion name="Метод работы" maxScore="25">Показать ход решения, исходные материалы и распределение обязанностей.</criterion>
+      <criterion name="Проверка результата" maxScore="30">Привести примеры проверок и объяснить выявленные ограничения.</criterion>
+      <criterion name="Документирование" maxScore="20">Оформить результаты так, чтобы их могла проверить другая группа.</criterion>
+      <criterion name="Ответы на вопросы" maxScore="10">Подготовить пояснения к спорным решениям и вариантам доработки.</criterion>
+    </review>
+    <review id="review-engineering-09" group="ИН-09" date="2027-01-27" startUtc="06:00" endUtc="06:45">
+      <focus>Устранение дефектов</focus>
+      <criterion name="Постановка задачи" maxScore="15">Описать исходные условия, цель и критерий готовности.</criterion>
+      <criterion name="Метод работы" maxScore="25">Показать ход решения, исходные материалы и распределение обязанностей.</criterion>
+      <criterion name="Проверка результата" maxScore="30">Привести примеры проверок и объяснить выявленные ограничения.</criterion>
+      <criterion name="Документирование" maxScore="20">Оформить результаты так, чтобы их могла проверить другая группа.</criterion>
+      <criterion name="Ответы на вопросы" maxScore="10">Подготовить пояснения к спорным решениям и вариантам доработки.</criterion>
+    </review>
+    <review id="review-engineering-10" group="ИН-10" date="2027-01-27" startUtc="07:00" endUtc="07:45">
+      <focus>Приёмка макета</focus>
+      <criterion name="Постановка задачи" maxScore="15">Описать исходные условия, цель и критерий готовности.</criterion>
+      <criterion name="Метод работы" maxScore="25">Показать ход решения, исходные материалы и распределение обязанностей.</criterion>
+      <criterion name="Проверка результата" maxScore="30">Привести примеры проверок и объяснить выявленные ограничения.</criterion>
+      <criterion name="Документирование" maxScore="20">Оформить результаты так, чтобы их могла проверить другая группа.</criterion>
+      <criterion name="Ответы на вопросы" maxScore="10">Подготовить пояснения к спорным решениям и вариантам доработки.</criterion>
+    </review>
+    <review id="review-engineering-11" group="ИН-11" date="2027-01-27" startUtc="08:00" endUtc="08:45">
+      <focus>Требования к макету</focus>
+      <criterion name="Постановка задачи" maxScore="15">Описать исходные условия, цель и критерий готовности.</criterion>
+      <criterion name="Метод работы" maxScore="25">Показать ход решения, исходные материалы и распределение обязанностей.</criterion>
+      <criterion name="Проверка результата" maxScore="30">Привести примеры проверок и объяснить выявленные ограничения.</criterion>
+      <criterion name="Документирование" maxScore="20">Оформить результаты так, чтобы их могла проверить другая группа.</criterion>
+      <criterion name="Ответы на вопросы" maxScore="10">Подготовить пояснения к спорным решениям и вариантам доработки.</criterion>
+    </review>
+    <review id="review-engineering-12" group="ИН-12" date="2027-01-27" startUtc="09:00" endUtc="09:45">
+      <focus>Структурная схема</focus>
+      <criterion name="Постановка задачи" maxScore="15">Описать исходные условия, цель и критерий готовности.</criterion>
+      <criterion name="Метод работы" maxScore="25">Показать ход решения, исходные материалы и распределение обязанностей.</criterion>
+      <criterion name="Проверка результата" maxScore="30">Привести примеры проверок и объяснить выявленные ограничения.</criterion>
+      <criterion name="Документирование" maxScore="20">Оформить результаты так, чтобы их могла проверить другая группа.</criterion>
+      <criterion name="Ответы на вопросы" maxScore="10">Подготовить пояснения к спорным решениям и вариантам доработки.</criterion>
+    </review>
+    <review id="review-engineering-13" group="ИН-13" date="2027-01-28" startUtc="06:00" endUtc="06:45">
+      <focus>Выбор материалов</focus>
+      <criterion name="Постановка задачи" maxScore="15">Описать исходные условия, цель и критерий готовности.</criterion>
+      <criterion name="Метод работы" maxScore="25">Показать ход решения, исходные материалы и распределение обязанностей.</criterion>
+      <criterion name="Проверка результата" maxScore="30">Привести примеры проверок и объяснить выявленные ограничения.</criterion>
+      <criterion name="Документирование" maxScore="20">Оформить результаты так, чтобы их могла проверить другая группа.</criterion>
+      <criterion name="Ответы на вопросы" maxScore="10">Подготовить пояснения к спорным решениям и вариантам доработки.</criterion>
+    </review>
+    <review id="review-engineering-14" group="ИН-14" date="2027-01-28" startUtc="07:00" endUtc="07:45">
+      <focus>Сборочный чертёж</focus>
+      <criterion name="Постановка задачи" maxScore="15">Описать исходные условия, цель и критерий готовности.</criterion>
+      <criterion name="Метод работы" maxScore="25">Показать ход решения, исходные материалы и распределение обязанностей.</criterion>
+      <criterion name="Проверка результата" maxScore="30">Привести примеры проверок и объяснить выявленные ограничения.</criterion>
+      <criterion name="Документирование" maxScore="20">Оформить результаты так, чтобы их могла проверить другая группа.</criterion>
+      <criterion name="Ответы на вопросы" maxScore="10">Подготовить пояснения к спорным решениям и вариантам доработки.</criterion>
+    </review>
+    <review id="review-engineering-15" group="ИН-15" date="2027-01-28" startUtc="08:00" endUtc="08:45">
+      <focus>Размеры и допуски</focus>
+      <criterion name="Постановка задачи" maxScore="15">Описать исходные условия, цель и критерий готовности.</criterion>
+      <criterion name="Метод работы" maxScore="25">Показать ход решения, исходные материалы и распределение обязанностей.</criterion>
+      <criterion name="Проверка результата" maxScore="30">Привести примеры проверок и объяснить выявленные ограничения.</criterion>
+      <criterion name="Документирование" maxScore="20">Оформить результаты так, чтобы их могла проверить другая группа.</criterion>
+      <criterion name="Ответы на вопросы" maxScore="10">Подготовить пояснения к спорным решениям и вариантам доработки.</criterion>
+    </review>
+    <review id="review-engineering-16" group="ИН-16" date="2027-01-28" startUtc="09:00" endUtc="09:45">
+      <focus>Требования к макету</focus>
+      <criterion name="Постановка задачи" maxScore="15">Описать исходные условия, цель и критерий готовности.</criterion>
+      <criterion name="Метод работы" maxScore="25">Показать ход решения, исходные материалы и распределение обязанностей.</criterion>
+      <criterion name="Проверка результата" maxScore="30">Привести примеры проверок и объяснить выявленные ограничения.</criterion>
+      <criterion name="Документирование" maxScore="20">Оформить результаты так, чтобы их могла проверить другая группа.</criterion>
+      <criterion name="Ответы на вопросы" maxScore="10">Подготовить пояснения к спорным решениям и вариантам доработки.</criterion>
+    </review>
+    <review id="review-engineering-17" group="ИН-17" date="2027-01-29" startUtc="06:00" endUtc="06:45">
+      <focus>Структурная схема</focus>
+      <criterion name="Постановка задачи" maxScore="15">Описать исходные условия, цель и критерий готовности.</criterion>
+      <criterion name="Метод работы" maxScore="25">Показать ход решения, исходные материалы и распределение обязанностей.</criterion>
+      <criterion name="Проверка результата" maxScore="30">Привести примеры проверок и объяснить выявленные ограничения.</criterion>
+      <criterion name="Документирование" maxScore="20">Оформить результаты так, чтобы их могла проверить другая группа.</criterion>
+      <criterion name="Ответы на вопросы" maxScore="10">Подготовить пояснения к спорным решениям и вариантам доработки.</criterion>
+    </review>
+    <review id="review-engineering-18" group="ИН-18" date="2027-01-29" startUtc="07:00" endUtc="07:45">
+      <focus>Выбор материалов</focus>
+      <criterion name="Постановка задачи" maxScore="15">Описать исходные условия, цель и критерий готовности.</criterion>
+      <criterion name="Метод работы" maxScore="25">Показать ход решения, исходные материалы и распределение обязанностей.</criterion>
+      <criterion name="Проверка результата" maxScore="30">Привести примеры проверок и объяснить выявленные ограничения.</criterion>
+      <criterion name="Документирование" maxScore="20">Оформить результаты так, чтобы их могла проверить другая группа.</criterion>
+      <criterion name="Ответы на вопросы" maxScore="10">Подготовить пояснения к спорным решениям и вариантам доработки.</criterion>
+    </review>
+    <review id="review-engineering-19" group="ИН-19" date="2027-01-29" startUtc="08:00" endUtc="08:45">
+      <focus>Сборочный чертёж</focus>
+      <criterion name="Постановка задачи" maxScore="15">Описать исходные условия, цель и критерий готовности.</criterion>
+      <criterion name="Метод работы" maxScore="25">Показать ход решения, исходные материалы и распределение обязанностей.</criterion>
+      <criterion name="Проверка результата" maxScore="30">Привести примеры проверок и объяснить выявленные ограничения.</criterion>
+      <criterion name="Документирование" maxScore="20">Оформить результаты так, чтобы их могла проверить другая группа.</criterion>
+      <criterion name="Ответы на вопросы" maxScore="10">Подготовить пояснения к спорным решениям и вариантам доработки.</criterion>
+    </review>
+    <review id="review-engineering-20" group="ИН-20" date="2027-01-29" startUtc="09:00" endUtc="09:45">
+      <focus>Размеры и допуски</focus>
+      <criterion name="Постановка задачи" maxScore="15">Описать исходные условия, цель и критерий готовности.</criterion>
+      <criterion name="Метод работы" maxScore="25">Показать ход решения, исходные материалы и распределение обязанностей.</criterion>
+      <criterion name="Проверка результата" maxScore="30">Привести примеры проверок и объяснить выявленные ограничения.</criterion>
+      <criterion name="Документирование" maxScore="20">Оформить результаты так, чтобы их могла проверить другая группа.</criterion>
+      <criterion name="Ответы на вопросы" maxScore="10">Подготовить пояснения к спорным решениям и вариантам доработки.</criterion>
+    </review>
+  </agenda>
+</reviewOrder>

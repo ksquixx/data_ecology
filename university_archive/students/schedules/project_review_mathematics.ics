@@ -1,0 +1,223 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+CALSCALE:GREGORIAN
+PRODID:-//University Archive//Project Review//RU
+BEGIN:VEVENT
+UID:review-mathematics-01@archive.example
+DTSTAMP:20261207T090000Z
+DTSTART:20270125T060000Z
+DTEND:20270125T064500Z
+SUMMARY:Защита проекта — МТ-01
+LOCATION:Аудитория 203
+DESCRIPTION:Направление «Математика». Тема пр
+ оверки — Проекции. Черновик сдать до 22.01.
+ 2027.
+END:VEVENT
+BEGIN:VEVENT
+UID:review-mathematics-02@archive.example
+DTSTAMP:20261207T090000Z
+DTSTART:20270125T070000Z
+DTEND:20270125T074500Z
+SUMMARY:Защита проекта — МТ-02
+LOCATION:Аудитория 203
+DESCRIPTION:Направление «Математика». Тема пр
+ оверки — Метод наименьших квадратов. Че
+ рновик сдать до 22.01.2027.
+END:VEVENT
+BEGIN:VEVENT
+UID:review-mathematics-03@archive.example
+DTSTAMP:20261207T090000Z
+DTSTART:20270125T080000Z
+DTEND:20270125T084500Z
+SUMMARY:Защита проекта — МТ-03
+LOCATION:Аудитория 203
+DESCRIPTION:Направление «Математика». Тема пр
+ оверки — Проверка вычислений. Черновик 
+ сдать до 22.01.2027.
+END:VEVENT
+BEGIN:VEVENT
+UID:review-mathematics-04@archive.example
+DTSTAMP:20261207T090000Z
+DTSTART:20270125T090000Z
+DTEND:20270125T094500Z
+SUMMARY:Защита проекта — МТ-04
+LOCATION:Аудитория 203
+DESCRIPTION:Направление «Математика». Тема пр
+ оверки — Матрицы. Черновик сдать до 22.01.20
+ 27.
+END:VEVENT
+BEGIN:VEVENT
+UID:review-mathematics-05@archive.example
+DTSTAMP:20261207T090000Z
+DTSTART:20270126T060000Z
+DTEND:20270126T064500Z
+SUMMARY:Защита проекта — МТ-05
+LOCATION:Аудитория 203
+DESCRIPTION:Направление «Математика». Тема пр
+ оверки — Ранг. Черновик сдать до 23.01.2027.
+END:VEVENT
+BEGIN:VEVENT
+UID:review-mathematics-06@archive.example
+DTSTAMP:20261207T090000Z
+DTSTART:20270126T070000Z
+DTEND:20270126T074500Z
+SUMMARY:Защита проекта — МТ-06
+LOCATION:Аудитория 203
+DESCRIPTION:Направление «Математика». Тема пр
+ оверки — Определители. Черновик сдать д
+ о 23.01.2027.
+END:VEVENT
+BEGIN:VEVENT
+UID:review-mathematics-07@archive.example
+DTSTAMP:20261207T090000Z
+DTSTART:20270126T080000Z
+DTEND:20270126T084500Z
+SUMMARY:Защита проекта — МТ-07
+LOCATION:Аудитория 203
+DESCRIPTION:Направление «Математика». Тема пр
+ оверки — Системы уравнений. Черновик сд
+ ать до 23.01.2027.
+END:VEVENT
+BEGIN:VEVENT
+UID:review-mathematics-08@archive.example
+DTSTAMP:20261207T090000Z
+DTSTART:20270126T090000Z
+DTEND:20270126T094500Z
+SUMMARY:Защита проекта — МТ-08
+LOCATION:Аудитория 203
+DESCRIPTION:Направление «Математика». Тема пр
+ оверки — Пространства. Черновик сдать д
+ о 23.01.2027.
+END:VEVENT
+BEGIN:VEVENT
+UID:review-mathematics-09@archive.example
+DTSTAMP:20261207T090000Z
+DTSTART:20270127T060000Z
+DTEND:20270127T064500Z
+SUMMARY:Защита проекта — МТ-09
+LOCATION:Аудитория 203
+DESCRIPTION:Направление «Математика». Тема пр
+ оверки — Базисы. Черновик сдать до 24.01.2027
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:review-mathematics-10@archive.example
+DTSTAMP:20261207T090000Z
+DTSTART:20270127T070000Z
+DTEND:20270127T074500Z
+SUMMARY:Защита проекта — МТ-10
+LOCATION:Аудитория 203
+DESCRIPTION:Направление «Математика». Тема пр
+ оверки — Линейные отображения. Черновик
+  сдать до 24.01.2027.
+END:VEVENT
+BEGIN:VEVENT
+UID:review-mathematics-11@archive.example
+DTSTAMP:20261207T090000Z
+DTSTART:20270127T080000Z
+DTEND:20270127T084500Z
+SUMMARY:Защита проекта — МТ-11
+LOCATION:Аудитория 203
+DESCRIPTION:Направление «Математика». Тема пр
+ оверки — Собственные значения. Черновик
+  сдать до 24.01.2027.
+END:VEVENT
+BEGIN:VEVENT
+UID:review-mathematics-12@archive.example
+DTSTAMP:20261207T090000Z
+DTSTART:20270127T090000Z
+DTEND:20270127T094500Z
+SUMMARY:Защита проекта — МТ-12
+LOCATION:Аудитория 203
+DESCRIPTION:Направление «Математика». Тема пр
+ оверки — Проекции. Черновик сдать до 24.01.
+ 2027.
+END:VEVENT
+BEGIN:VEVENT
+UID:review-mathematics-13@archive.example
+DTSTAMP:20261207T090000Z
+DTSTART:20270128T060000Z
+DTEND:20270128T064500Z
+SUMMARY:Защита проекта — МТ-13
+LOCATION:Аудитория 203
+DESCRIPTION:Направление «Математика». Тема пр
+ оверки — Метод наименьших квадратов. Че
+ рновик сдать до 25.01.2027.
+END:VEVENT
+BEGIN:VEVENT
+UID:review-mathematics-14@archive.example
+DTSTAMP:20261207T090000Z
+DTSTART:20270128T070000Z
+DTEND:20270128T074500Z
+SUMMARY:Защита проекта — МТ-14
+LOCATION:Аудитория 203
+DESCRIPTION:Направление «Математика». Тема пр
+ оверки — Проверка вычислений. Черновик 
+ сдать до 25.01.2027.
+END:VEVENT
+BEGIN:VEVENT
+UID:review-mathematics-15@archive.example
+DTSTAMP:20261207T090000Z
+DTSTART:20270128T080000Z
+DTEND:20270128T084500Z
+SUMMARY:Защита проекта — МТ-15
+LOCATION:Аудитория 203
+DESCRIPTION:Направление «Математика». Тема пр
+ оверки — Матрицы. Черновик сдать до 25.01.20
+ 27.
+END:VEVENT
+BEGIN:VEVENT
+UID:review-mathematics-16@archive.example
+DTSTAMP:20261207T090000Z
+DTSTART:20270128T090000Z
+DTEND:20270128T094500Z
+SUMMARY:Защита проекта — МТ-16
+LOCATION:Аудитория 203
+DESCRIPTION:Направление «Математика». Тема пр
+ оверки — Ранг. Черновик сдать до 25.01.2027.
+END:VEVENT
+BEGIN:VEVENT
+UID:review-mathematics-17@archive.example
+DTSTAMP:20261207T090000Z
+DTSTART:20270129T060000Z
+DTEND:20270129T064500Z
+SUMMARY:Защита проекта — МТ-17
+LOCATION:Аудитория 203
+DESCRIPTION:Направление «Математика». Тема пр
+ оверки — Определители. Черновик сдать д
+ о 26.01.2027.
+END:VEVENT
+BEGIN:VEVENT
+UID:review-mathematics-18@archive.example
+DTSTAMP:20261207T090000Z
+DTSTART:20270129T070000Z
+DTEND:20270129T074500Z
+SUMMARY:Защита проекта — МТ-18
+LOCATION:Аудитория 203
+DESCRIPTION:Направление «Математика». Тема пр
+ оверки — Системы уравнений. Черновик сд
+ ать до 26.01.2027.
+END:VEVENT
+BEGIN:VEVENT
+UID:review-mathematics-19@archive.example
+DTSTAMP:20261207T090000Z
+DTSTART:20270129T080000Z
+DTEND:20270129T084500Z
+SUMMARY:Защита проекта — МТ-19
+LOCATION:Аудитория 203
+DESCRIPTION:Направление «Математика». Тема пр
+ оверки — Пространства. Черновик сдать д
+ о 26.01.2027.
+END:VEVENT
+BEGIN:VEVENT
+UID:review-mathematics-20@archive.example
+DTSTAMP:20261207T090000Z
+DTSTART:20270129T090000Z
+DTEND:20270129T094500Z
+SUMMARY:Защита проекта — МТ-20
+LOCATION:Аудитория 203
+DESCRIPTION:Направление «Математика». Тема пр
+ оверки — Базисы. Черновик сдать до 26.01.2027
+ .
+END:VEVENT
+END:VCALENDAR

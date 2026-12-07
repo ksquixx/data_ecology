@@ -1,0 +1,225 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+CALSCALE:GREGORIAN
+PRODID:-//University Archive//Project Review//RU
+BEGIN:VEVENT
+UID:review-statistics-01@archive.example
+DTSTAMP:20261207T090000Z
+DTSTART:20270125T060000Z
+DTEND:20270125T064500Z
+SUMMARY:Защита проекта — СТ-01
+LOCATION:Аудитория 212
+DESCRIPTION:Направление «Статистика». Тема пр
+ оверки — Проверка интерпретации. Чернов
+ ик сдать до 22.01.2027.
+END:VEVENT
+BEGIN:VEVENT
+UID:review-statistics-02@archive.example
+DTSTAMP:20261207T090000Z
+DTSTART:20270125T070000Z
+DTEND:20270125T074500Z
+SUMMARY:Защита проекта — СТ-02
+LOCATION:Аудитория 212
+DESCRIPTION:Направление «Статистика». Тема пр
+ оверки — Выборка. Черновик сдать до 22.01.20
+ 27.
+END:VEVENT
+BEGIN:VEVENT
+UID:review-statistics-03@archive.example
+DTSTAMP:20261207T090000Z
+DTSTART:20270125T080000Z
+DTEND:20270125T084500Z
+SUMMARY:Защита проекта — СТ-03
+LOCATION:Аудитория 212
+DESCRIPTION:Направление «Статистика». Тема пр
+ оверки — Пропущенные значения. Черновик
+  сдать до 22.01.2027.
+END:VEVENT
+BEGIN:VEVENT
+UID:review-statistics-04@archive.example
+DTSTAMP:20261207T090000Z
+DTSTART:20270125T090000Z
+DTEND:20270125T094500Z
+SUMMARY:Защита проекта — СТ-04
+LOCATION:Аудитория 212
+DESCRIPTION:Направление «Статистика». Тема пр
+ оверки — Частоты. Черновик сдать до 22.01.20
+ 27.
+END:VEVENT
+BEGIN:VEVENT
+UID:review-statistics-05@archive.example
+DTSTAMP:20261207T090000Z
+DTSTART:20270126T060000Z
+DTEND:20270126T064500Z
+SUMMARY:Защита проекта — СТ-05
+LOCATION:Аудитория 212
+DESCRIPTION:Направление «Статистика». Тема пр
+ оверки — Группировка. Черновик сдать до 
+ 23.01.2027.
+END:VEVENT
+BEGIN:VEVENT
+UID:review-statistics-06@archive.example
+DTSTAMP:20261207T090000Z
+DTSTART:20270126T070000Z
+DTEND:20270126T074500Z
+SUMMARY:Защита проекта — СТ-06
+LOCATION:Аудитория 212
+DESCRIPTION:Направление «Статистика». Тема пр
+ оверки — Средние значения. Черновик сда
+ ть до 23.01.2027.
+END:VEVENT
+BEGIN:VEVENT
+UID:review-statistics-07@archive.example
+DTSTAMP:20261207T090000Z
+DTSTART:20270126T080000Z
+DTEND:20270126T084500Z
+SUMMARY:Защита проекта — СТ-07
+LOCATION:Аудитория 212
+DESCRIPTION:Направление «Статистика». Тема пр
+ оверки — Меры разброса. Черновик сдать д
+ о 23.01.2027.
+END:VEVENT
+BEGIN:VEVENT
+UID:review-statistics-08@archive.example
+DTSTAMP:20261207T090000Z
+DTSTART:20270126T090000Z
+DTEND:20270126T094500Z
+SUMMARY:Защита проекта — СТ-08
+LOCATION:Аудитория 212
+DESCRIPTION:Направление «Статистика». Тема пр
+ оверки — Доверительные интервалы. Черно
+ вик сдать до 23.01.2027.
+END:VEVENT
+BEGIN:VEVENT
+UID:review-statistics-09@archive.example
+DTSTAMP:20261207T090000Z
+DTSTART:20270127T060000Z
+DTEND:20270127T064500Z
+SUMMARY:Защита проекта — СТ-09
+LOCATION:Аудитория 212
+DESCRIPTION:Направление «Статистика». Тема пр
+ оверки — Сравнение групп. Черновик сдат
+ ь до 24.01.2027.
+END:VEVENT
+BEGIN:VEVENT
+UID:review-statistics-10@archive.example
+DTSTAMP:20261207T090000Z
+DTSTART:20270127T070000Z
+DTEND:20270127T074500Z
+SUMMARY:Защита проекта — СТ-10
+LOCATION:Аудитория 212
+DESCRIPTION:Направление «Статистика». Тема пр
+ оверки — Выборка. Черновик сдать до 24.01.20
+ 27.
+END:VEVENT
+BEGIN:VEVENT
+UID:review-statistics-11@archive.example
+DTSTAMP:20261207T090000Z
+DTSTART:20270127T080000Z
+DTEND:20270127T084500Z
+SUMMARY:Защита проекта — СТ-11
+LOCATION:Аудитория 212
+DESCRIPTION:Направление «Статистика». Тема пр
+ оверки — Пропущенные значения. Черновик
+  сдать до 24.01.2027.
+END:VEVENT
+BEGIN:VEVENT
+UID:review-statistics-12@archive.example
+DTSTAMP:20261207T090000Z
+DTSTART:20270127T090000Z
+DTEND:20270127T094500Z
+SUMMARY:Защита проекта — СТ-12
+LOCATION:Аудитория 212
+DESCRIPTION:Направление «Статистика». Тема пр
+ оверки — Частоты. Черновик сдать до 24.01.20
+ 27.
+END:VEVENT
+BEGIN:VEVENT
+UID:review-statistics-13@archive.example
+DTSTAMP:20261207T090000Z
+DTSTART:20270128T060000Z
+DTEND:20270128T064500Z
+SUMMARY:Защита проекта — СТ-13
+LOCATION:Аудитория 212
+DESCRIPTION:Направление «Статистика». Тема пр
+ оверки — Группировка. Черновик сдать до 
+ 25.01.2027.
+END:VEVENT
+BEGIN:VEVENT
+UID:review-statistics-14@archive.example
+DTSTAMP:20261207T090000Z
+DTSTART:20270128T070000Z
+DTEND:20270128T074500Z
+SUMMARY:Защита проекта — СТ-14
+LOCATION:Аудитория 212
+DESCRIPTION:Направление «Статистика». Тема пр
+ оверки — Средние значения. Черновик сда
+ ть до 25.01.2027.
+END:VEVENT
+BEGIN:VEVENT
+UID:review-statistics-15@archive.example
+DTSTAMP:20261207T090000Z
+DTSTART:20270128T080000Z
+DTEND:20270128T084500Z
+SUMMARY:Защита проекта — СТ-15
+LOCATION:Аудитория 212
+DESCRIPTION:Направление «Статистика». Тема пр
+ оверки — Меры разброса. Черновик сдать д
+ о 25.01.2027.
+END:VEVENT
+BEGIN:VEVENT
+UID:review-statistics-16@archive.example
+DTSTAMP:20261207T090000Z
+DTSTART:20270128T090000Z
+DTEND:20270128T094500Z
+SUMMARY:Защита проекта — СТ-16
+LOCATION:Аудитория 212
+DESCRIPTION:Направление «Статистика». Тема пр
+ оверки — Доверительные интервалы. Черно
+ вик сдать до 25.01.2027.
+END:VEVENT
+BEGIN:VEVENT
+UID:review-statistics-17@archive.example
+DTSTAMP:20261207T090000Z
+DTSTART:20270129T060000Z
+DTEND:20270129T064500Z
+SUMMARY:Защита проекта — СТ-17
+LOCATION:Аудитория 212
+DESCRIPTION:Направление «Статистика». Тема пр
+ оверки — Сравнение групп. Черновик сдат
+ ь до 26.01.2027.
+END:VEVENT
+BEGIN:VEVENT
+UID:review-statistics-18@archive.example
+DTSTAMP:20261207T090000Z
+DTSTART:20270129T070000Z
+DTEND:20270129T074500Z
+SUMMARY:Защита проекта — СТ-18
+LOCATION:Аудитория 212
+DESCRIPTION:Направление «Статистика». Тема пр
+ оверки — Связь признаков. Черновик сдат
+ ь до 26.01.2027.
+END:VEVENT
+BEGIN:VEVENT
+UID:review-statistics-19@archive.example
+DTSTAMP:20261207T090000Z
+DTSTART:20270129T080000Z
+DTEND:20270129T084500Z
+SUMMARY:Защита проекта — СТ-19
+LOCATION:Аудитория 212
+DESCRIPTION:Направление «Статистика». Тема пр
+ оверки — Выбросы. Черновик сдать до 26.01.20
+ 27.
+END:VEVENT
+BEGIN:VEVENT
+UID:review-statistics-20@archive.example
+DTSTAMP:20261207T090000Z
+DTSTART:20270129T090000Z
+DTEND:20270129T094500Z
+SUMMARY:Защита проекта — СТ-20
+LOCATION:Аудитория 212
+DESCRIPTION:Направление «Статистика». Тема пр
+ оверки — Визуализация. Черновик сдать д
+ о 26.01.2027.
+END:VEVENT
+END:VCALENDAR

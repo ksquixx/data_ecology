@@ -1,0 +1,928 @@
+<?xml version='1.0' encoding='utf-8'?>
+<assignment>
+  <department>Математика</department>
+  <room>203</room>
+  <capacity>25</capacity>
+  <schedule academicYear="2026/27">
+    <group code="МТ-01" seats="25">
+      <booking id="МТ-01-01" date="2026-09-07" start="09:00" end="10:30">
+        <topic>Матрицы</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="МТ-01-02" date="2026-09-14" start="09:00" end="10:30">
+        <topic>Ранг</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="МТ-01-03" date="2026-09-21" start="09:00" end="10:30">
+        <topic>Определители</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="МТ-01-04" date="2026-09-28" start="09:00" end="10:30">
+        <topic>Системы уравнений</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="МТ-01-05" date="2026-10-05" start="09:00" end="10:30">
+        <topic>Пространства</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="МТ-01-06" date="2026-10-12" start="09:00" end="10:30">
+        <topic>Базисы</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="МТ-01-07" date="2026-10-19" start="09:00" end="10:30">
+        <topic>Линейные отображения</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="МТ-01-08" date="2026-10-26" start="09:00" end="10:30">
+        <topic>Собственные значения</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="МТ-01-09" date="2026-11-02" start="09:00" end="10:30">
+        <topic>Проекции</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="МТ-01-10" date="2026-11-09" start="09:00" end="10:30">
+        <topic>Метод наименьших квадратов</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="МТ-01-11" date="2026-11-16" start="09:00" end="10:30">
+        <topic>Проверка вычислений</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+    </group>
+    <group code="МТ-02" seats="24">
+      <booking id="МТ-02-01" date="2026-09-07" start="10:50" end="12:20">
+        <topic>Матрицы</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="МТ-02-02" date="2026-09-14" start="10:50" end="12:20">
+        <topic>Ранг</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="МТ-02-03" date="2026-09-21" start="10:50" end="12:20">
+        <topic>Определители</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="МТ-02-04" date="2026-09-28" start="10:50" end="12:20">
+        <topic>Системы уравнений</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="МТ-02-05" date="2026-10-05" start="10:50" end="12:20">
+        <topic>Пространства</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="МТ-02-06" date="2026-10-12" start="10:50" end="12:20">
+        <topic>Базисы</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="МТ-02-07" date="2026-10-19" start="10:50" end="12:20">
+        <topic>Линейные отображения</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="МТ-02-08" date="2026-10-26" start="10:50" end="12:20">
+        <topic>Собственные значения</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="МТ-02-09" date="2026-11-02" start="10:50" end="12:20">
+        <topic>Проекции</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="МТ-02-10" date="2026-11-09" start="10:50" end="12:20">
+        <topic>Метод наименьших квадратов</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="МТ-02-11" date="2026-11-16" start="10:50" end="12:20">
+        <topic>Проверка вычислений</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+    </group>
+    <group code="МТ-03" seats="23">
+      <booking id="МТ-03-01" date="2026-09-07" start="13:10" end="14:40">
+        <topic>Матрицы</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="МТ-03-02" date="2026-09-14" start="13:10" end="14:40">
+        <topic>Ранг</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="МТ-03-03" date="2026-09-21" start="13:10" end="14:40">
+        <topic>Определители</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="МТ-03-04" date="2026-09-28" start="13:10" end="14:40">
+        <topic>Системы уравнений</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="МТ-03-05" date="2026-10-05" start="13:10" end="14:40">
+        <topic>Пространства</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="МТ-03-06" date="2026-10-12" start="13:10" end="14:40">
+        <topic>Базисы</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="МТ-03-07" date="2026-10-19" start="13:10" end="14:40">
+        <topic>Линейные отображения</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="МТ-03-08" date="2026-10-26" start="13:10" end="14:40">
+        <topic>Собственные значения</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="МТ-03-09" date="2026-11-02" start="13:10" end="14:40">
+        <topic>Проекции</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="МТ-03-10" date="2026-11-09" start="13:10" end="14:40">
+        <topic>Метод наименьших квадратов</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="МТ-03-11" date="2026-11-16" start="13:10" end="14:40">
+        <topic>Проверка вычислений</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+    </group>
+    <group code="МТ-04" seats="22">
+      <booking id="МТ-04-01" date="2026-09-07" start="15:00" end="16:30">
+        <topic>Матрицы</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="МТ-04-02" date="2026-09-14" start="15:00" end="16:30">
+        <topic>Ранг</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="МТ-04-03" date="2026-09-21" start="15:00" end="16:30">
+        <topic>Определители</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="МТ-04-04" date="2026-09-28" start="15:00" end="16:30">
+        <topic>Системы уравнений</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="МТ-04-05" date="2026-10-05" start="15:00" end="16:30">
+        <topic>Пространства</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="МТ-04-06" date="2026-10-12" start="15:00" end="16:30">
+        <topic>Базисы</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="МТ-04-07" date="2026-10-19" start="15:00" end="16:30">
+        <topic>Линейные отображения</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="МТ-04-08" date="2026-10-26" start="15:00" end="16:30">
+        <topic>Собственные значения</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="МТ-04-09" date="2026-11-02" start="15:00" end="16:30">
+        <topic>Проекции</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="МТ-04-10" date="2026-11-09" start="15:00" end="16:30">
+        <topic>Метод наименьших квадратов</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="МТ-04-11" date="2026-11-16" start="15:00" end="16:30">
+        <topic>Проверка вычислений</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+    </group>
+    <group code="МТ-05" seats="25">
+      <booking id="МТ-05-01" date="2026-09-08" start="09:00" end="10:30">
+        <topic>Матрицы</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="МТ-05-02" date="2026-09-15" start="09:00" end="10:30">
+        <topic>Ранг</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="МТ-05-03" date="2026-09-22" start="09:00" end="10:30">
+        <topic>Определители</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="МТ-05-04" date="2026-09-29" start="09:00" end="10:30">
+        <topic>Системы уравнений</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="МТ-05-05" date="2026-10-06" start="09:00" end="10:30">
+        <topic>Пространства</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="МТ-05-06" date="2026-10-13" start="09:00" end="10:30">
+        <topic>Базисы</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="МТ-05-07" date="2026-10-20" start="09:00" end="10:30">
+        <topic>Линейные отображения</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="МТ-05-08" date="2026-10-27" start="09:00" end="10:30">
+        <topic>Собственные значения</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="МТ-05-09" date="2026-11-03" start="09:00" end="10:30">
+        <topic>Проекции</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="МТ-05-10" date="2026-11-10" start="09:00" end="10:30">
+        <topic>Метод наименьших квадратов</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="МТ-05-11" date="2026-11-17" start="09:00" end="10:30">
+        <topic>Проверка вычислений</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+    </group>
+    <group code="МТ-06" seats="24">
+      <booking id="МТ-06-01" date="2026-09-08" start="10:50" end="12:20">
+        <topic>Матрицы</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="МТ-06-02" date="2026-09-15" start="10:50" end="12:20">
+        <topic>Ранг</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="МТ-06-03" date="2026-09-22" start="10:50" end="12:20">
+        <topic>Определители</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="МТ-06-04" date="2026-09-29" start="10:50" end="12:20">
+        <topic>Системы уравнений</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="МТ-06-05" date="2026-10-06" start="10:50" end="12:20">
+        <topic>Пространства</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="МТ-06-06" date="2026-10-13" start="10:50" end="12:20">
+        <topic>Базисы</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="МТ-06-07" date="2026-10-20" start="10:50" end="12:20">
+        <topic>Линейные отображения</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="МТ-06-08" date="2026-10-27" start="10:50" end="12:20">
+        <topic>Собственные значения</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="МТ-06-09" date="2026-11-03" start="10:50" end="12:20">
+        <topic>Проекции</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="МТ-06-10" date="2026-11-10" start="10:50" end="12:20">
+        <topic>Метод наименьших квадратов</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="МТ-06-11" date="2026-11-17" start="10:50" end="12:20">
+        <topic>Проверка вычислений</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+    </group>
+    <group code="МТ-07" seats="23">
+      <booking id="МТ-07-01" date="2026-09-08" start="13:10" end="14:40">
+        <topic>Матрицы</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="МТ-07-02" date="2026-09-15" start="13:10" end="14:40">
+        <topic>Ранг</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="МТ-07-03" date="2026-09-22" start="13:10" end="14:40">
+        <topic>Определители</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="МТ-07-04" date="2026-09-29" start="13:10" end="14:40">
+        <topic>Системы уравнений</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="МТ-07-05" date="2026-10-06" start="13:10" end="14:40">
+        <topic>Пространства</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="МТ-07-06" date="2026-10-13" start="13:10" end="14:40">
+        <topic>Базисы</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="МТ-07-07" date="2026-10-20" start="13:10" end="14:40">
+        <topic>Линейные отображения</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="МТ-07-08" date="2026-10-27" start="13:10" end="14:40">
+        <topic>Собственные значения</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="МТ-07-09" date="2026-11-03" start="13:10" end="14:40">
+        <topic>Проекции</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="МТ-07-10" date="2026-11-10" start="13:10" end="14:40">
+        <topic>Метод наименьших квадратов</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="МТ-07-11" date="2026-11-17" start="13:10" end="14:40">
+        <topic>Проверка вычислений</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+    </group>
+    <group code="МТ-08" seats="22">
+      <booking id="МТ-08-01" date="2026-09-08" start="15:00" end="16:30">
+        <topic>Матрицы</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="МТ-08-02" date="2026-09-15" start="15:00" end="16:30">
+        <topic>Ранг</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="МТ-08-03" date="2026-09-22" start="15:00" end="16:30">
+        <topic>Определители</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="МТ-08-04" date="2026-09-29" start="15:00" end="16:30">
+        <topic>Системы уравнений</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="МТ-08-05" date="2026-10-06" start="15:00" end="16:30">
+        <topic>Пространства</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="МТ-08-06" date="2026-10-13" start="15:00" end="16:30">
+        <topic>Базисы</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="МТ-08-07" date="2026-10-20" start="15:00" end="16:30">
+        <topic>Линейные отображения</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="МТ-08-08" date="2026-10-27" start="15:00" end="16:30">
+        <topic>Собственные значения</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="МТ-08-09" date="2026-11-03" start="15:00" end="16:30">
+        <topic>Проекции</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="МТ-08-10" date="2026-11-10" start="15:00" end="16:30">
+        <topic>Метод наименьших квадратов</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="МТ-08-11" date="2026-11-17" start="15:00" end="16:30">
+        <topic>Проверка вычислений</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+    </group>
+    <group code="МТ-09" seats="25">
+      <booking id="МТ-09-01" date="2026-09-09" start="09:00" end="10:30">
+        <topic>Матрицы</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="МТ-09-02" date="2026-09-16" start="09:00" end="10:30">
+        <topic>Ранг</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="МТ-09-03" date="2026-09-23" start="09:00" end="10:30">
+        <topic>Определители</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="МТ-09-04" date="2026-09-30" start="09:00" end="10:30">
+        <topic>Системы уравнений</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="МТ-09-05" date="2026-10-07" start="09:00" end="10:30">
+        <topic>Пространства</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="МТ-09-06" date="2026-10-14" start="09:00" end="10:30">
+        <topic>Базисы</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="МТ-09-07" date="2026-10-21" start="09:00" end="10:30">
+        <topic>Линейные отображения</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="МТ-09-08" date="2026-10-28" start="09:00" end="10:30">
+        <topic>Собственные значения</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="МТ-09-09" date="2026-11-04" start="09:00" end="10:30">
+        <topic>Проекции</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="МТ-09-10" date="2026-11-11" start="09:00" end="10:30">
+        <topic>Метод наименьших квадратов</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="МТ-09-11" date="2026-11-18" start="09:00" end="10:30">
+        <topic>Проверка вычислений</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+    </group>
+    <group code="МТ-10" seats="24">
+      <booking id="МТ-10-01" date="2026-09-09" start="10:50" end="12:20">
+        <topic>Матрицы</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="МТ-10-02" date="2026-09-16" start="10:50" end="12:20">
+        <topic>Ранг</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="МТ-10-03" date="2026-09-23" start="10:50" end="12:20">
+        <topic>Определители</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="МТ-10-04" date="2026-09-30" start="10:50" end="12:20">
+        <topic>Системы уравнений</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="МТ-10-05" date="2026-10-07" start="10:50" end="12:20">
+        <topic>Пространства</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="МТ-10-06" date="2026-10-14" start="10:50" end="12:20">
+        <topic>Базисы</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="МТ-10-07" date="2026-10-21" start="10:50" end="12:20">
+        <topic>Линейные отображения</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="МТ-10-08" date="2026-10-28" start="10:50" end="12:20">
+        <topic>Собственные значения</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="МТ-10-09" date="2026-11-04" start="10:50" end="12:20">
+        <topic>Проекции</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="МТ-10-10" date="2026-11-11" start="10:50" end="12:20">
+        <topic>Метод наименьших квадратов</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="МТ-10-11" date="2026-11-18" start="10:50" end="12:20">
+        <topic>Проверка вычислений</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+    </group>
+    <group code="МТ-11" seats="23">
+      <booking id="МТ-11-01" date="2026-09-09" start="13:10" end="14:40">
+        <topic>Матрицы</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="МТ-11-02" date="2026-09-16" start="13:10" end="14:40">
+        <topic>Ранг</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="МТ-11-03" date="2026-09-23" start="13:10" end="14:40">
+        <topic>Определители</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="МТ-11-04" date="2026-09-30" start="13:10" end="14:40">
+        <topic>Системы уравнений</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="МТ-11-05" date="2026-10-07" start="13:10" end="14:40">
+        <topic>Пространства</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="МТ-11-06" date="2026-10-14" start="13:10" end="14:40">
+        <topic>Базисы</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="МТ-11-07" date="2026-10-21" start="13:10" end="14:40">
+        <topic>Линейные отображения</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="МТ-11-08" date="2026-10-28" start="13:10" end="14:40">
+        <topic>Собственные значения</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="МТ-11-09" date="2026-11-04" start="13:10" end="14:40">
+        <topic>Проекции</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="МТ-11-10" date="2026-11-11" start="13:10" end="14:40">
+        <topic>Метод наименьших квадратов</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="МТ-11-11" date="2026-11-18" start="13:10" end="14:40">
+        <topic>Проверка вычислений</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+    </group>
+    <group code="МТ-12" seats="22">
+      <booking id="МТ-12-01" date="2026-09-09" start="15:00" end="16:30">
+        <topic>Матрицы</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="МТ-12-02" date="2026-09-16" start="15:00" end="16:30">
+        <topic>Ранг</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="МТ-12-03" date="2026-09-23" start="15:00" end="16:30">
+        <topic>Определители</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="МТ-12-04" date="2026-09-30" start="15:00" end="16:30">
+        <topic>Системы уравнений</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="МТ-12-05" date="2026-10-07" start="15:00" end="16:30">
+        <topic>Пространства</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="МТ-12-06" date="2026-10-14" start="15:00" end="16:30">
+        <topic>Базисы</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="МТ-12-07" date="2026-10-21" start="15:00" end="16:30">
+        <topic>Линейные отображения</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="МТ-12-08" date="2026-10-28" start="15:00" end="16:30">
+        <topic>Собственные значения</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="МТ-12-09" date="2026-11-04" start="15:00" end="16:30">
+        <topic>Проекции</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="МТ-12-10" date="2026-11-11" start="15:00" end="16:30">
+        <topic>Метод наименьших квадратов</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="МТ-12-11" date="2026-11-18" start="15:00" end="16:30">
+        <topic>Проверка вычислений</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+    </group>
+    <group code="МТ-13" seats="25">
+      <booking id="МТ-13-01" date="2026-09-10" start="09:00" end="10:30">
+        <topic>Матрицы</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="МТ-13-02" date="2026-09-17" start="09:00" end="10:30">
+        <topic>Ранг</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="МТ-13-03" date="2026-09-24" start="09:00" end="10:30">
+        <topic>Определители</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="МТ-13-04" date="2026-10-01" start="09:00" end="10:30">
+        <topic>Системы уравнений</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="МТ-13-05" date="2026-10-08" start="09:00" end="10:30">
+        <topic>Пространства</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="МТ-13-06" date="2026-10-15" start="09:00" end="10:30">
+        <topic>Базисы</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="МТ-13-07" date="2026-10-22" start="09:00" end="10:30">
+        <topic>Линейные отображения</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="МТ-13-08" date="2026-10-29" start="09:00" end="10:30">
+        <topic>Собственные значения</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="МТ-13-09" date="2026-11-05" start="09:00" end="10:30">
+        <topic>Проекции</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="МТ-13-10" date="2026-11-12" start="09:00" end="10:30">
+        <topic>Метод наименьших квадратов</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="МТ-13-11" date="2026-11-19" start="09:00" end="10:30">
+        <topic>Проверка вычислений</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+    </group>
+    <group code="МТ-14" seats="24">
+      <booking id="МТ-14-01" date="2026-09-10" start="10:50" end="12:20">
+        <topic>Матрицы</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="МТ-14-02" date="2026-09-17" start="10:50" end="12:20">
+        <topic>Ранг</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="МТ-14-03" date="2026-09-24" start="10:50" end="12:20">
+        <topic>Определители</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="МТ-14-04" date="2026-10-01" start="10:50" end="12:20">
+        <topic>Системы уравнений</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="МТ-14-05" date="2026-10-08" start="10:50" end="12:20">
+        <topic>Пространства</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="МТ-14-06" date="2026-10-15" start="10:50" end="12:20">
+        <topic>Базисы</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="МТ-14-07" date="2026-10-22" start="10:50" end="12:20">
+        <topic>Линейные отображения</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="МТ-14-08" date="2026-10-29" start="10:50" end="12:20">
+        <topic>Собственные значения</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="МТ-14-09" date="2026-11-05" start="10:50" end="12:20">
+        <topic>Проекции</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="МТ-14-10" date="2026-11-12" start="10:50" end="12:20">
+        <topic>Метод наименьших квадратов</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="МТ-14-11" date="2026-11-19" start="10:50" end="12:20">
+        <topic>Проверка вычислений</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+    </group>
+    <group code="МТ-15" seats="23">
+      <booking id="МТ-15-01" date="2026-09-10" start="13:10" end="14:40">
+        <topic>Матрицы</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="МТ-15-02" date="2026-09-17" start="13:10" end="14:40">
+        <topic>Ранг</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="МТ-15-03" date="2026-09-24" start="13:10" end="14:40">
+        <topic>Определители</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="МТ-15-04" date="2026-10-01" start="13:10" end="14:40">
+        <topic>Системы уравнений</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="МТ-15-05" date="2026-10-08" start="13:10" end="14:40">
+        <topic>Пространства</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="МТ-15-06" date="2026-10-15" start="13:10" end="14:40">
+        <topic>Базисы</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="МТ-15-07" date="2026-10-22" start="13:10" end="14:40">
+        <topic>Линейные отображения</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="МТ-15-08" date="2026-10-29" start="13:10" end="14:40">
+        <topic>Собственные значения</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="МТ-15-09" date="2026-11-05" start="13:10" end="14:40">
+        <topic>Проекции</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="МТ-15-10" date="2026-11-12" start="13:10" end="14:40">
+        <topic>Метод наименьших квадратов</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="МТ-15-11" date="2026-11-19" start="13:10" end="14:40">
+        <topic>Проверка вычислений</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+    </group>
+    <group code="МТ-16" seats="22">
+      <booking id="МТ-16-01" date="2026-09-10" start="15:00" end="16:30">
+        <topic>Матрицы</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="МТ-16-02" date="2026-09-17" start="15:00" end="16:30">
+        <topic>Ранг</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="МТ-16-03" date="2026-09-24" start="15:00" end="16:30">
+        <topic>Определители</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="МТ-16-04" date="2026-10-01" start="15:00" end="16:30">
+        <topic>Системы уравнений</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="МТ-16-05" date="2026-10-08" start="15:00" end="16:30">
+        <topic>Пространства</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="МТ-16-06" date="2026-10-15" start="15:00" end="16:30">
+        <topic>Базисы</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="МТ-16-07" date="2026-10-22" start="15:00" end="16:30">
+        <topic>Линейные отображения</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="МТ-16-08" date="2026-10-29" start="15:00" end="16:30">
+        <topic>Собственные значения</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="МТ-16-09" date="2026-11-05" start="15:00" end="16:30">
+        <topic>Проекции</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="МТ-16-10" date="2026-11-12" start="15:00" end="16:30">
+        <topic>Метод наименьших квадратов</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="МТ-16-11" date="2026-11-19" start="15:00" end="16:30">
+        <topic>Проверка вычислений</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+    </group>
+    <group code="МТ-17" seats="25">
+      <booking id="МТ-17-01" date="2026-09-11" start="09:00" end="10:30">
+        <topic>Матрицы</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="МТ-17-02" date="2026-09-18" start="09:00" end="10:30">
+        <topic>Ранг</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="МТ-17-03" date="2026-09-25" start="09:00" end="10:30">
+        <topic>Определители</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="МТ-17-04" date="2026-10-02" start="09:00" end="10:30">
+        <topic>Системы уравнений</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="МТ-17-05" date="2026-10-09" start="09:00" end="10:30">
+        <topic>Пространства</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="МТ-17-06" date="2026-10-16" start="09:00" end="10:30">
+        <topic>Базисы</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="МТ-17-07" date="2026-10-23" start="09:00" end="10:30">
+        <topic>Линейные отображения</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="МТ-17-08" date="2026-10-30" start="09:00" end="10:30">
+        <topic>Собственные значения</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="МТ-17-09" date="2026-11-06" start="09:00" end="10:30">
+        <topic>Проекции</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="МТ-17-10" date="2026-11-13" start="09:00" end="10:30">
+        <topic>Метод наименьших квадратов</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="МТ-17-11" date="2026-11-20" start="09:00" end="10:30">
+        <topic>Проверка вычислений</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+    </group>
+    <group code="МТ-18" seats="24">
+      <booking id="МТ-18-01" date="2026-09-11" start="10:50" end="12:20">
+        <topic>Матрицы</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="МТ-18-02" date="2026-09-18" start="10:50" end="12:20">
+        <topic>Ранг</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="МТ-18-03" date="2026-09-25" start="10:50" end="12:20">
+        <topic>Определители</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="МТ-18-04" date="2026-10-02" start="10:50" end="12:20">
+        <topic>Системы уравнений</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="МТ-18-05" date="2026-10-09" start="10:50" end="12:20">
+        <topic>Пространства</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="МТ-18-06" date="2026-10-16" start="10:50" end="12:20">
+        <topic>Базисы</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="МТ-18-07" date="2026-10-23" start="10:50" end="12:20">
+        <topic>Линейные отображения</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="МТ-18-08" date="2026-10-30" start="10:50" end="12:20">
+        <topic>Собственные значения</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="МТ-18-09" date="2026-11-06" start="10:50" end="12:20">
+        <topic>Проекции</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="МТ-18-10" date="2026-11-13" start="10:50" end="12:20">
+        <topic>Метод наименьших квадратов</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="МТ-18-11" date="2026-11-20" start="10:50" end="12:20">
+        <topic>Проверка вычислений</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+    </group>
+    <group code="МТ-19" seats="23">
+      <booking id="МТ-19-01" date="2026-09-11" start="13:10" end="14:40">
+        <topic>Матрицы</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="МТ-19-02" date="2026-09-18" start="13:10" end="14:40">
+        <topic>Ранг</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="МТ-19-03" date="2026-09-25" start="13:10" end="14:40">
+        <topic>Определители</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="МТ-19-04" date="2026-10-02" start="13:10" end="14:40">
+        <topic>Системы уравнений</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="МТ-19-05" date="2026-10-09" start="13:10" end="14:40">
+        <topic>Пространства</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="МТ-19-06" date="2026-10-16" start="13:10" end="14:40">
+        <topic>Базисы</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="МТ-19-07" date="2026-10-23" start="13:10" end="14:40">
+        <topic>Линейные отображения</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="МТ-19-08" date="2026-10-30" start="13:10" end="14:40">
+        <topic>Собственные значения</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="МТ-19-09" date="2026-11-06" start="13:10" end="14:40">
+        <topic>Проекции</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="МТ-19-10" date="2026-11-13" start="13:10" end="14:40">
+        <topic>Метод наименьших квадратов</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="МТ-19-11" date="2026-11-20" start="13:10" end="14:40">
+        <topic>Проверка вычислений</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+    </group>
+    <group code="МТ-20" seats="22">
+      <booking id="МТ-20-01" date="2026-09-11" start="15:00" end="16:30">
+        <topic>Матрицы</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="МТ-20-02" date="2026-09-18" start="15:00" end="16:30">
+        <topic>Ранг</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="МТ-20-03" date="2026-09-25" start="15:00" end="16:30">
+        <topic>Определители</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="МТ-20-04" date="2026-10-02" start="15:00" end="16:30">
+        <topic>Системы уравнений</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="МТ-20-05" date="2026-10-09" start="15:00" end="16:30">
+        <topic>Пространства</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="МТ-20-06" date="2026-10-16" start="15:00" end="16:30">
+        <topic>Базисы</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="МТ-20-07" date="2026-10-23" start="15:00" end="16:30">
+        <topic>Линейные отображения</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="МТ-20-08" date="2026-10-30" start="15:00" end="16:30">
+        <topic>Собственные значения</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="МТ-20-09" date="2026-11-06" start="15:00" end="16:30">
+        <topic>Проекции</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="МТ-20-10" date="2026-11-13" start="15:00" end="16:30">
+        <topic>Метод наименьших квадратов</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="МТ-20-11" date="2026-11-20" start="15:00" end="16:30">
+        <topic>Проверка вычислений</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+    </group>
+  </schedule>
+</assignment>

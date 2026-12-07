@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Архив файлов</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f3f5f7;
+            color: #263238;
+            margin: 30px;
+        }
+
+        a {
+            color: #245b50;
+        }
+
+        .table-container {
+            overflow-x: auto;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            background: white;
+        }
+
+        th, td {
+            padding: 12px;
+            border: 1px solid #ddd;
+            text-align: left;
+        }
+
+        th {
+            background: #245b50;
+            color: white;
+        }
+    </style>
+</head>
+<body>
+    <a href="{{ url_for('index') }}">← На главную</a>
+
+    <h1>Архив файлов</h1>
+    <form action="{{ url_for('archive') }}" method="GET">
+        <label for="search">Поиск:</label>
+        <input
+            id="search"
+            type="search"
+            name="search"
+            value="{{ search }}"
+            placeholder="Имя файла или часть пути"
+        >
+
+        <label for="sort">Сортировка:</label>
+        <select id="sort" name="sort">
+            <option value="name" {% if sort == 'name' %}selected{% endif %}>
+                По имени: А–Я
+            </option>
+            <option value="size" {% if sort == 'size' %}selected{% endif %}>
+                Сначала большие
+            </option>
+            <option value="modified" {% if sort == 'modified' %}selected{% endif %}>
+                Сначала недавно изменённые
+            </option>
+        </select>
+
+        <button type="submit">Применить</button>
+        <a href="{{ url_for('archive') }}">Сбросить</a>
+    </form>
+
+    <p>Найдено файлов: {{ files|length }}</p>
+
+    <div class="table-container">
+        <table>
+            <thead>
+                <tr>
+                    <th>Имя</th>
+                    <th>Тип</th>
+                    <th>Размер, байт</th>
+                    <th>Дата изменения</th>
+                    <th>Владелец</th>
+                    <th>Последнее обращение</th>
+                    <th>Путь</th>
+                </tr>
+            </thead>
+            <tbody>
+                {% for file in files %}
+                <tr>
+                    <td>{{ file.name }}</td>
+                    <td>{{ file.extension or 'Без расширения' }}</td>
+                    <td>{{ file.size }}</td>
+                    <td>
+                        {{ file.modified.strftime('%d.%m.%Y') if file.modified else 'Не указана' }}
+                    </td>
+                    <td>{{ file.owner or 'Не указан' }}</td>
+                    <td>
+                        {{ file.last_access.strftime('%d.%m.%Y') if file.last_access else 'Не указано' }}
+                    </td>
+                    <td>{{ file.path }}</td>
+                </tr>
+                {% else %}
+                <tr>
+                    <td colspan="7">
+                        Файлы не найдены. Измените условия поиска или выполните сканирование на главной странице.
+                    </td>
+                </tr>
+                {% endfor %}
+            </tbody>
+        </table>
+    </div>
+</body>
+</html>

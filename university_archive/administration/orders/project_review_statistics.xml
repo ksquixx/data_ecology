@@ -1,0 +1,167 @@
+<?xml version='1.0' encoding='utf-8'?>
+<reviewOrder department="Статистика" academicYear="2026/27">
+  <purpose>Проверка результатов проекта «анализ посещаемости занятий»</purpose>
+  <room>212</room>
+  <agenda>
+    <review id="review-statistics-01" group="СТ-01" date="2027-01-25" startUtc="06:00" endUtc="06:45">
+      <focus>Проверка интерпретации</focus>
+      <criterion name="Постановка задачи" maxScore="15">Описать исходные условия, цель и критерий готовности.</criterion>
+      <criterion name="Метод работы" maxScore="25">Показать ход решения, исходные материалы и распределение обязанностей.</criterion>
+      <criterion name="Проверка результата" maxScore="30">Привести примеры проверок и объяснить выявленные ограничения.</criterion>
+      <criterion name="Документирование" maxScore="20">Оформить результаты так, чтобы их могла проверить другая группа.</criterion>
+      <criterion name="Ответы на вопросы" maxScore="10">Подготовить пояснения к спорным решениям и вариантам доработки.</criterion>
+    </review>
+    <review id="review-statistics-02" group="СТ-02" date="2027-01-25" startUtc="07:00" endUtc="07:45">
+      <focus>Выборка</focus>
+      <criterion name="Постановка задачи" maxScore="15">Описать исходные условия, цель и критерий готовности.</criterion>
+      <criterion name="Метод работы" maxScore="25">Показать ход решения, исходные материалы и распределение обязанностей.</criterion>
+      <criterion name="Проверка результата" maxScore="30">Привести примеры проверок и объяснить выявленные ограничения.</criterion>
+      <criterion name="Документирование" maxScore="20">Оформить результаты так, чтобы их могла проверить другая группа.</criterion>
+      <criterion name="Ответы на вопросы" maxScore="10">Подготовить пояснения к спорным решениям и вариантам доработки.</criterion>
+    </review>
+    <review id="review-statistics-03" group="СТ-03" date="2027-01-25" startUtc="08:00" endUtc="08:45">
+      <focus>Пропущенные значения</focus>
+      <criterion name="Постановка задачи" maxScore="15">Описать исходные условия, цель и критерий готовности.</criterion>
+      <criterion name="Метод работы" maxScore="25">Показать ход решения, исходные материалы и распределение обязанностей.</criterion>
+      <criterion name="Проверка результата" maxScore="30">Привести примеры проверок и объяснить выявленные ограничения.</criterion>
+      <criterion name="Документирование" maxScore="20">Оформить результаты так, чтобы их могла проверить другая группа.</criterion>
+      <criterion name="Ответы на вопросы" maxScore="10">Подготовить пояснения к спорным решениям и вариантам доработки.</criterion>
+    </review>
+    <review id="review-statistics-04" group="СТ-04" date="2027-01-25" startUtc="09:00" endUtc="09:45">
+      <focus>Частоты</focus>
+      <criterion name="Постановка задачи" maxScore="15">Описать исходные условия, цель и критерий готовности.</criterion>
+      <criterion name="Метод работы" maxScore="25">Показать ход решения, исходные материалы и распределение обязанностей.</criterion>
+      <criterion name="Проверка результата" maxScore="30">Привести примеры проверок и объяснить выявленные ограничения.</criterion>
+      <criterion name="Документирование" maxScore="20">Оформить результаты так, чтобы их могла проверить другая группа.</criterion>
+      <criterion name="Ответы на вопросы" maxScore="10">Подготовить пояснения к спорным решениям и вариантам доработки.</criterion>
+    </review>
+    <review id="review-statistics-05" group="СТ-05" date="2027-01-26" startUtc="06:00" endUtc="06:45">
+      <focus>Группировка</focus>
+      <criterion name="Постановка задачи" maxScore="15">Описать исходные условия, цель и критерий готовности.</criterion>
+      <criterion name="Метод работы" maxScore="25">Показать ход решения, исходные материалы и распределение обязанностей.</criterion>
+      <criterion name="Проверка результата" maxScore="30">Привести примеры проверок и объяснить выявленные ограничения.</criterion>
+      <criterion name="Документирование" maxScore="20">Оформить результаты так, чтобы их могла проверить другая группа.</criterion>
+      <criterion name="Ответы на вопросы" maxScore="10">Подготовить пояснения к спорным решениям и вариантам доработки.</criterion>
+    </review>
+    <review id="review-statistics-06" group="СТ-06" date="2027-01-26" startUtc="07:00" endUtc="07:45">
+      <focus>Средние значения</focus>
+      <criterion name="Постановка задачи" maxScore="15">Описать исходные условия, цель и критерий готовности.</criterion>
+      <criterion name="Метод работы" maxScore="25">Показать ход решения, исходные материалы и распределение обязанностей.</criterion>
+      <criterion name="Проверка результата" maxScore="30">Привести примеры проверок и объяснить выявленные ограничения.</criterion>
+      <criterion name="Документирование" maxScore="20">Оформить результаты так, чтобы их могла проверить другая группа.</criterion>
+      <criterion name="Ответы на вопросы" maxScore="10">Подготовить пояснения к спорным решениям и вариантам доработки.</criterion>
+    </review>
+    <review id="review-statistics-07" group="СТ-07" date="2027-01-26" startUtc="08:00" endUtc="08:45">
+      <focus>Меры разброса</focus>
+      <criterion name="Постановка задачи" maxScore="15">Описать исходные условия, цель и критерий готовности.</criterion>
+      <criterion name="Метод работы" maxScore="25">Показать ход решения, исходные материалы и распределение обязанностей.</criterion>
+      <criterion name="Проверка результата" maxScore="30">Привести примеры проверок и объяснить выявленные ограничения.</criterion>
+      <criterion name="Документирование" maxScore="20">Оформить результаты так, чтобы их могла проверить другая группа.</criterion>
+      <criterion name="Ответы на вопросы" maxScore="10">Подготовить пояснения к спорным решениям и вариантам доработки.</criterion>
+    </review>
+    <review id="review-statistics-08" group="СТ-08" date="2027-01-26" startUtc="09:00" endUtc="09:45">
+      <focus>Доверительные интервалы</focus>
+      <criterion name="Постановка задачи" maxScore="15">Описать исходные условия, цель и критерий готовности.</criterion>
+      <criterion name="Метод работы" maxScore="25">Показать ход решения, исходные материалы и распределение обязанностей.</criterion>
+      <criterion name="Проверка результата" maxScore="30">Привести примеры проверок и объяснить выявленные ограничения.</criterion>
+      <criterion name="Документирование" maxScore="20">Оформить результаты так, чтобы их могла проверить другая группа.</criterion>
+      <criterion name="Ответы на вопросы" maxScore="10">Подготовить пояснения к спорным решениям и вариантам доработки.</criterion>
+    </review>
+    <review id="review-statistics-09" group="СТ-09" date="2027-01-27" startUtc="06:00" endUtc="06:45">
+      <focus>Сравнение групп</focus>
+      <criterion name="Постановка задачи" maxScore="15">Описать исходные условия, цель и критерий готовности.</criterion>
+      <criterion name="Метод работы" maxScore="25">Показать ход решения, исходные материалы и распределение обязанностей.</criterion>
+      <criterion name="Проверка результата" maxScore="30">Привести примеры проверок и объяснить выявленные ограничения.</criterion>
+      <criterion name="Документирование" maxScore="20">Оформить результаты так, чтобы их могла проверить другая группа.</criterion>
+      <criterion name="Ответы на вопросы" maxScore="10">Подготовить пояснения к спорным решениям и вариантам доработки.</criterion>
+    </review>
+    <review id="review-statistics-10" group="СТ-10" date="2027-01-27" startUtc="07:00" endUtc="07:45">
+      <focus>Выборка</focus>
+      <criterion name="Постановка задачи" maxScore="15">Описать исходные условия, цель и критерий готовности.</criterion>
+      <criterion name="Метод работы" maxScore="25">Показать ход решения, исходные материалы и распределение обязанностей.</criterion>
+      <criterion name="Проверка результата" maxScore="30">Привести примеры проверок и объяснить выявленные ограничения.</criterion>
+      <criterion name="Документирование" maxScore="20">Оформить результаты так, чтобы их могла проверить другая группа.</criterion>
+      <criterion name="Ответы на вопросы" maxScore="10">Подготовить пояснения к спорным решениям и вариантам доработки.</criterion>
+    </review>
+    <review id="review-statistics-11" group="СТ-11" date="2027-01-27" startUtc="08:00" endUtc="08:45">
+      <focus>Пропущенные значения</focus>
+      <criterion name="Постановка задачи" maxScore="15">Описать исходные условия, цель и критерий готовности.</criterion>
+      <criterion name="Метод работы" maxScore="25">Показать ход решения, исходные материалы и распределение обязанностей.</criterion>
+      <criterion name="Проверка результата" maxScore="30">Привести примеры проверок и объяснить выявленные ограничения.</criterion>
+      <criterion name="Документирование" maxScore="20">Оформить результаты так, чтобы их могла проверить другая группа.</criterion>
+      <criterion name="Ответы на вопросы" maxScore="10">Подготовить пояснения к спорным решениям и вариантам доработки.</criterion>
+    </review>
+    <review id="review-statistics-12" group="СТ-12" date="2027-01-27" startUtc="09:00" endUtc="09:45">
+      <focus>Частоты</focus>
+      <criterion name="Постановка задачи" maxScore="15">Описать исходные условия, цель и критерий готовности.</criterion>
+      <criterion name="Метод работы" maxScore="25">Показать ход решения, исходные материалы и распределение обязанностей.</criterion>
+      <criterion name="Проверка результата" maxScore="30">Привести примеры проверок и объяснить выявленные ограничения.</criterion>
+      <criterion name="Документирование" maxScore="20">Оформить результаты так, чтобы их могла проверить другая группа.</criterion>
+      <criterion name="Ответы на вопросы" maxScore="10">Подготовить пояснения к спорным решениям и вариантам доработки.</criterion>
+    </review>
+    <review id="review-statistics-13" group="СТ-13" date="2027-01-28" startUtc="06:00" endUtc="06:45">
+      <focus>Группировка</focus>
+      <criterion name="Постановка задачи" maxScore="15">Описать исходные условия, цель и критерий готовности.</criterion>
+      <criterion name="Метод работы" maxScore="25">Показать ход решения, исходные материалы и распределение обязанностей.</criterion>
+      <criterion name="Проверка результата" maxScore="30">Привести примеры проверок и объяснить выявленные ограничения.</criterion>
+      <criterion name="Документирование" maxScore="20">Оформить результаты так, чтобы их могла проверить другая группа.</criterion>
+      <criterion name="Ответы на вопросы" maxScore="10">Подготовить пояснения к спорным решениям и вариантам доработки.</criterion>
+    </review>
+    <review id="review-statistics-14" group="СТ-14" date="2027-01-28" startUtc="07:00" endUtc="07:45">
+      <focus>Средние значения</focus>
+      <criterion name="Постановка задачи" maxScore="15">Описать исходные условия, цель и критерий готовности.</criterion>
+      <criterion name="Метод работы" maxScore="25">Показать ход решения, исходные материалы и распределение обязанностей.</criterion>
+      <criterion name="Проверка результата" maxScore="30">Привести примеры проверок и объяснить выявленные ограничения.</criterion>
+      <criterion name="Документирование" maxScore="20">Оформить результаты так, чтобы их могла проверить другая группа.</criterion>
+      <criterion name="Ответы на вопросы" maxScore="10">Подготовить пояснения к спорным решениям и вариантам доработки.</criterion>
+    </review>
+    <review id="review-statistics-15" group="СТ-15" date="2027-01-28" startUtc="08:00" endUtc="08:45">
+      <focus>Меры разброса</focus>
+      <criterion name="Постановка задачи" maxScore="15">Описать исходные условия, цель и критерий готовности.</criterion>
+      <criterion name="Метод работы" maxScore="25">Показать ход решения, исходные материалы и распределение обязанностей.</criterion>
+      <criterion name="Проверка результата" maxScore="30">Привести примеры проверок и объяснить выявленные ограничения.</criterion>
+      <criterion name="Документирование" maxScore="20">Оформить результаты так, чтобы их могла проверить другая группа.</criterion>
+      <criterion name="Ответы на вопросы" maxScore="10">Подготовить пояснения к спорным решениям и вариантам доработки.</criterion>
+    </review>
+    <review id="review-statistics-16" group="СТ-16" date="2027-01-28" startUtc="09:00" endUtc="09:45">
+      <focus>Доверительные интервалы</focus>
+      <criterion name="Постановка задачи" maxScore="15">Описать исходные условия, цель и критерий готовности.</criterion>
+      <criterion name="Метод работы" maxScore="25">Показать ход решения, исходные материалы и распределение обязанностей.</criterion>
+      <criterion name="Проверка результата" maxScore="30">Привести примеры проверок и объяснить выявленные ограничения.</criterion>
+      <criterion name="Документирование" maxScore="20">Оформить результаты так, чтобы их могла проверить другая группа.</criterion>
+      <criterion name="Ответы на вопросы" maxScore="10">Подготовить пояснения к спорным решениям и вариантам доработки.</criterion>
+    </review>
+    <review id="review-statistics-17" group="СТ-17" date="2027-01-29" startUtc="06:00" endUtc="06:45">
+      <focus>Сравнение групп</focus>
+      <criterion name="Постановка задачи" maxScore="15">Описать исходные условия, цель и критерий готовности.</criterion>
+      <criterion name="Метод работы" maxScore="25">Показать ход решения, исходные материалы и распределение обязанностей.</criterion>
+      <criterion name="Проверка результата" maxScore="30">Привести примеры проверок и объяснить выявленные ограничения.</criterion>
+      <criterion name="Документирование" maxScore="20">Оформить результаты так, чтобы их могла проверить другая группа.</criterion>
+      <criterion name="Ответы на вопросы" maxScore="10">Подготовить пояснения к спорным решениям и вариантам доработки.</criterion>
+    </review>
+    <review id="review-statistics-18" group="СТ-18" date="2027-01-29" startUtc="07:00" endUtc="07:45">
+      <focus>Связь признаков</focus>
+      <criterion name="Постановка задачи" maxScore="15">Описать исходные условия, цель и критерий готовности.</criterion>
+      <criterion name="Метод работы" maxScore="25">Показать ход решения, исходные материалы и распределение обязанностей.</criterion>
+      <criterion name="Проверка результата" maxScore="30">Привести примеры проверок и объяснить выявленные ограничения.</criterion>
+      <criterion name="Документирование" maxScore="20">Оформить результаты так, чтобы их могла проверить другая группа.</criterion>
+      <criterion name="Ответы на вопросы" maxScore="10">Подготовить пояснения к спорным решениям и вариантам доработки.</criterion>
+    </review>
+    <review id="review-statistics-19" group="СТ-19" date="2027-01-29" startUtc="08:00" endUtc="08:45">
+      <focus>Выбросы</focus>
+      <criterion name="Постановка задачи" maxScore="15">Описать исходные условия, цель и критерий готовности.</criterion>
+      <criterion name="Метод работы" maxScore="25">Показать ход решения, исходные материалы и распределение обязанностей.</criterion>
+      <criterion name="Проверка результата" maxScore="30">Привести примеры проверок и объяснить выявленные ограничения.</criterion>
+      <criterion name="Документирование" maxScore="20">Оформить результаты так, чтобы их могла проверить другая группа.</criterion>
+      <criterion name="Ответы на вопросы" maxScore="10">Подготовить пояснения к спорным решениям и вариантам доработки.</criterion>
+    </review>
+    <review id="review-statistics-20" group="СТ-20" date="2027-01-29" startUtc="09:00" endUtc="09:45">
+      <focus>Визуализация</focus>
+      <criterion name="Постановка задачи" maxScore="15">Описать исходные условия, цель и критерий готовности.</criterion>
+      <criterion name="Метод работы" maxScore="25">Показать ход решения, исходные материалы и распределение обязанностей.</criterion>
+      <criterion name="Проверка результата" maxScore="30">Привести примеры проверок и объяснить выявленные ограничения.</criterion>
+      <criterion name="Документирование" maxScore="20">Оформить результаты так, чтобы их могла проверить другая группа.</criterion>
+      <criterion name="Ответы на вопросы" maxScore="10">Подготовить пояснения к спорным решениям и вариантам доработки.</criterion>
+    </review>
+  </agenda>
+</reviewOrder>

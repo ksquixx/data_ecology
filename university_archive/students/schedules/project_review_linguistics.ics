@@ -1,0 +1,225 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+CALSCALE:GREGORIAN
+PRODID:-//University Archive//Project Review//RU
+BEGIN:VEVENT
+UID:review-linguistics-01@archive.example
+DTSTAMP:20261207T090000Z
+DTSTART:20270125T060000Z
+DTEND:20270125T064500Z
+SUMMARY:Защита проекта — ЛГ-01
+LOCATION:Аудитория 205
+DESCRIPTION:Направление «Лингвистика». Тема п
+ роверки — Сопоставление жанров. Чернови
+ к сдать до 22.01.2027.
+END:VEVENT
+BEGIN:VEVENT
+UID:review-linguistics-02@archive.example
+DTSTAMP:20261207T090000Z
+DTSTART:20270125T070000Z
+DTEND:20270125T074500Z
+SUMMARY:Защита проекта — ЛГ-02
+LOCATION:Аудитория 205
+DESCRIPTION:Направление «Лингвистика». Тема п
+ роверки — Варианты перевода. Черновик с
+ дать до 22.01.2027.
+END:VEVENT
+BEGIN:VEVENT
+UID:review-linguistics-03@archive.example
+DTSTAMP:20261207T090000Z
+DTSTART:20270125T080000Z
+DTEND:20270125T084500Z
+SUMMARY:Защита проекта — ЛГ-03
+LOCATION:Аудитория 205
+DESCRIPTION:Направление «Лингвистика». Тема п
+ роверки — Разметка ошибок. Черновик сда
+ ть до 22.01.2027.
+END:VEVENT
+BEGIN:VEVENT
+UID:review-linguistics-04@archive.example
+DTSTAMP:20261207T090000Z
+DTSTART:20270125T090000Z
+DTEND:20270125T094500Z
+SUMMARY:Защита проекта — ЛГ-04
+LOCATION:Аудитория 205
+DESCRIPTION:Направление «Лингвистика». Тема п
+ роверки — Проверка согласованности. Чер
+ новик сдать до 22.01.2027.
+END:VEVENT
+BEGIN:VEVENT
+UID:review-linguistics-05@archive.example
+DTSTAMP:20261207T090000Z
+DTSTART:20270126T060000Z
+DTEND:20270126T064500Z
+SUMMARY:Защита проекта — ЛГ-05
+LOCATION:Аудитория 205
+DESCRIPTION:Направление «Лингвистика». Тема п
+ роверки — Подготовка словаря. Черновик 
+ сдать до 23.01.2027.
+END:VEVENT
+BEGIN:VEVENT
+UID:review-linguistics-06@archive.example
+DTSTAMP:20261207T090000Z
+DTSTART:20270126T070000Z
+DTEND:20270126T074500Z
+SUMMARY:Защита проекта — ЛГ-06
+LOCATION:Аудитория 205
+DESCRIPTION:Направление «Лингвистика». Тема п
+ роверки — Представление корпуса. Чернов
+ ик сдать до 23.01.2027.
+END:VEVENT
+BEGIN:VEVENT
+UID:review-linguistics-07@archive.example
+DTSTAMP:20261207T090000Z
+DTSTART:20270126T080000Z
+DTEND:20270126T084500Z
+SUMMARY:Защита проекта — ЛГ-07
+LOCATION:Аудитория 205
+DESCRIPTION:Направление «Лингвистика». Тема п
+ роверки — Состав корпуса. Черновик сдат
+ ь до 23.01.2027.
+END:VEVENT
+BEGIN:VEVENT
+UID:review-linguistics-08@archive.example
+DTSTAMP:20261207T090000Z
+DTSTART:20270126T090000Z
+DTEND:20270126T094500Z
+SUMMARY:Защита проекта — ЛГ-08
+LOCATION:Аудитория 205
+DESCRIPTION:Направление «Лингвистика». Тема п
+ роверки — Состав корпуса. Черновик сдат
+ ь до 23.01.2027.
+END:VEVENT
+BEGIN:VEVENT
+UID:review-linguistics-09@archive.example
+DTSTAMP:20261207T090000Z
+DTSTART:20270127T060000Z
+DTEND:20270127T064500Z
+SUMMARY:Защита проекта — ЛГ-09
+LOCATION:Аудитория 205
+DESCRIPTION:Направление «Лингвистика». Тема п
+ роверки — Разметка слов. Черновик сдать 
+ до 24.01.2027.
+END:VEVENT
+BEGIN:VEVENT
+UID:review-linguistics-10@archive.example
+DTSTAMP:20261207T090000Z
+DTSTART:20270127T070000Z
+DTEND:20270127T074500Z
+SUMMARY:Защита проекта — ЛГ-10
+LOCATION:Аудитория 205
+DESCRIPTION:Направление «Лингвистика». Тема п
+ роверки — Частотный словарь. Черновик с
+ дать до 24.01.2027.
+END:VEVENT
+BEGIN:VEVENT
+UID:review-linguistics-11@archive.example
+DTSTAMP:20261207T090000Z
+DTSTART:20270127T080000Z
+DTEND:20270127T084500Z
+SUMMARY:Защита проекта — ЛГ-11
+LOCATION:Аудитория 205
+DESCRIPTION:Направление «Лингвистика». Тема п
+ роверки — Словосочетания. Черновик сдат
+ ь до 24.01.2027.
+END:VEVENT
+BEGIN:VEVENT
+UID:review-linguistics-12@archive.example
+DTSTAMP:20261207T090000Z
+DTSTART:20270127T090000Z
+DTEND:20270127T094500Z
+SUMMARY:Защита проекта — ЛГ-12
+LOCATION:Аудитория 205
+DESCRIPTION:Направление «Лингвистика». Тема п
+ роверки — Морфология. Черновик сдать до 
+ 24.01.2027.
+END:VEVENT
+BEGIN:VEVENT
+UID:review-linguistics-13@archive.example
+DTSTAMP:20261207T090000Z
+DTSTART:20270128T060000Z
+DTEND:20270128T064500Z
+SUMMARY:Защита проекта — ЛГ-13
+LOCATION:Аудитория 205
+DESCRIPTION:Направление «Лингвистика». Тема п
+ роверки — Синтаксические роли. Черновик
+  сдать до 25.01.2027.
+END:VEVENT
+BEGIN:VEVENT
+UID:review-linguistics-14@archive.example
+DTSTAMP:20261207T090000Z
+DTSTART:20270128T070000Z
+DTEND:20270128T074500Z
+SUMMARY:Защита проекта — ЛГ-14
+LOCATION:Аудитория 205
+DESCRIPTION:Направление «Лингвистика». Тема п
+ роверки — Сопоставление жанров. Чернови
+ к сдать до 25.01.2027.
+END:VEVENT
+BEGIN:VEVENT
+UID:review-linguistics-15@archive.example
+DTSTAMP:20261207T090000Z
+DTSTART:20270128T080000Z
+DTEND:20270128T084500Z
+SUMMARY:Защита проекта — ЛГ-15
+LOCATION:Аудитория 205
+DESCRIPTION:Направление «Лингвистика». Тема п
+ роверки — Варианты перевода. Черновик с
+ дать до 25.01.2027.
+END:VEVENT
+BEGIN:VEVENT
+UID:review-linguistics-16@archive.example
+DTSTAMP:20261207T090000Z
+DTSTART:20270128T090000Z
+DTEND:20270128T094500Z
+SUMMARY:Защита проекта — ЛГ-16
+LOCATION:Аудитория 205
+DESCRIPTION:Направление «Лингвистика». Тема п
+ роверки — Разметка ошибок. Черновик сда
+ ть до 25.01.2027.
+END:VEVENT
+BEGIN:VEVENT
+UID:review-linguistics-17@archive.example
+DTSTAMP:20261207T090000Z
+DTSTART:20270129T060000Z
+DTEND:20270129T064500Z
+SUMMARY:Защита проекта — ЛГ-17
+LOCATION:Аудитория 205
+DESCRIPTION:Направление «Лингвистика». Тема п
+ роверки — Проверка согласованности. Чер
+ новик сдать до 26.01.2027.
+END:VEVENT
+BEGIN:VEVENT
+UID:review-linguistics-18@archive.example
+DTSTAMP:20261207T090000Z
+DTSTART:20270129T070000Z
+DTEND:20270129T074500Z
+SUMMARY:Защита проекта — ЛГ-18
+LOCATION:Аудитория 205
+DESCRIPTION:Направление «Лингвистика». Тема п
+ роверки — Подготовка словаря. Черновик 
+ сдать до 26.01.2027.
+END:VEVENT
+BEGIN:VEVENT
+UID:review-linguistics-19@archive.example
+DTSTAMP:20261207T090000Z
+DTSTART:20270129T080000Z
+DTEND:20270129T084500Z
+SUMMARY:Защита проекта — ЛГ-19
+LOCATION:Аудитория 205
+DESCRIPTION:Направление «Лингвистика». Тема п
+ роверки — Представление корпуса. Чернов
+ ик сдать до 26.01.2027.
+END:VEVENT
+BEGIN:VEVENT
+UID:review-linguistics-20@archive.example
+DTSTAMP:20261207T090000Z
+DTSTART:20270129T090000Z
+DTEND:20270129T094500Z
+SUMMARY:Защита проекта — ЛГ-20
+LOCATION:Аудитория 205
+DESCRIPTION:Направление «Лингвистика». Тема п
+ роверки — Состав корпуса. Черновик сдат
+ ь до 26.01.2027.
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,1008 @@
+<?xml version='1.0' encoding='utf-8'?>
+<assignment>
+  <department>Физика</department>
+  <room>204</room>
+  <capacity>28</capacity>
+  <schedule academicYear="2026/27">
+    <group code="ФЗ-01" seats="28">
+      <booking id="ФЗ-01-01" date="2026-09-07" start="09:00" end="10:30">
+        <topic>Погрешности</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ФЗ-01-02" date="2026-09-14" start="09:00" end="10:30">
+        <topic>Калибровка</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ФЗ-01-03" date="2026-09-21" start="09:00" end="10:30">
+        <topic>График движения</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ФЗ-01-04" date="2026-09-28" start="09:00" end="10:30">
+        <topic>Равновесие</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ФЗ-01-05" date="2026-10-05" start="09:00" end="10:30">
+        <topic>Колебания</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ФЗ-01-06" date="2026-10-12" start="09:00" end="10:30">
+        <topic>Сохранение энергии</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ФЗ-01-07" date="2026-10-19" start="09:00" end="10:30">
+        <topic>Измерение температуры</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ФЗ-01-08" date="2026-10-26" start="09:00" end="10:30">
+        <topic>Оптические измерения</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ФЗ-01-09" date="2026-11-02" start="09:00" end="10:30">
+        <topic>Оценка неопределённости</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ФЗ-01-10" date="2026-11-09" start="09:00" end="10:30">
+        <topic>Сравнение методик</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ФЗ-01-11" date="2026-11-16" start="09:00" end="10:30">
+        <topic>Отчёт измерений</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ФЗ-01-12" date="2026-11-23" start="09:00" end="10:30">
+        <topic>Разбор результатов</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+    </group>
+    <group code="ФЗ-02" seats="27">
+      <booking id="ФЗ-02-01" date="2026-09-07" start="10:50" end="12:20">
+        <topic>Погрешности</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ФЗ-02-02" date="2026-09-14" start="10:50" end="12:20">
+        <topic>Калибровка</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ФЗ-02-03" date="2026-09-21" start="10:50" end="12:20">
+        <topic>График движения</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ФЗ-02-04" date="2026-09-28" start="10:50" end="12:20">
+        <topic>Равновесие</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ФЗ-02-05" date="2026-10-05" start="10:50" end="12:20">
+        <topic>Колебания</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ФЗ-02-06" date="2026-10-12" start="10:50" end="12:20">
+        <topic>Сохранение энергии</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ФЗ-02-07" date="2026-10-19" start="10:50" end="12:20">
+        <topic>Измерение температуры</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ФЗ-02-08" date="2026-10-26" start="10:50" end="12:20">
+        <topic>Оптические измерения</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ФЗ-02-09" date="2026-11-02" start="10:50" end="12:20">
+        <topic>Оценка неопределённости</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ФЗ-02-10" date="2026-11-09" start="10:50" end="12:20">
+        <topic>Сравнение методик</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ФЗ-02-11" date="2026-11-16" start="10:50" end="12:20">
+        <topic>Отчёт измерений</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ФЗ-02-12" date="2026-11-23" start="10:50" end="12:20">
+        <topic>Разбор результатов</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+    </group>
+    <group code="ФЗ-03" seats="26">
+      <booking id="ФЗ-03-01" date="2026-09-07" start="13:10" end="14:40">
+        <topic>Погрешности</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ФЗ-03-02" date="2026-09-14" start="13:10" end="14:40">
+        <topic>Калибровка</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ФЗ-03-03" date="2026-09-21" start="13:10" end="14:40">
+        <topic>График движения</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ФЗ-03-04" date="2026-09-28" start="13:10" end="14:40">
+        <topic>Равновесие</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ФЗ-03-05" date="2026-10-05" start="13:10" end="14:40">
+        <topic>Колебания</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ФЗ-03-06" date="2026-10-12" start="13:10" end="14:40">
+        <topic>Сохранение энергии</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ФЗ-03-07" date="2026-10-19" start="13:10" end="14:40">
+        <topic>Измерение температуры</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ФЗ-03-08" date="2026-10-26" start="13:10" end="14:40">
+        <topic>Оптические измерения</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ФЗ-03-09" date="2026-11-02" start="13:10" end="14:40">
+        <topic>Оценка неопределённости</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ФЗ-03-10" date="2026-11-09" start="13:10" end="14:40">
+        <topic>Сравнение методик</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ФЗ-03-11" date="2026-11-16" start="13:10" end="14:40">
+        <topic>Отчёт измерений</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ФЗ-03-12" date="2026-11-23" start="13:10" end="14:40">
+        <topic>Разбор результатов</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+    </group>
+    <group code="ФЗ-04" seats="25">
+      <booking id="ФЗ-04-01" date="2026-09-07" start="15:00" end="16:30">
+        <topic>Погрешности</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ФЗ-04-02" date="2026-09-14" start="15:00" end="16:30">
+        <topic>Калибровка</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ФЗ-04-03" date="2026-09-21" start="15:00" end="16:30">
+        <topic>График движения</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ФЗ-04-04" date="2026-09-28" start="15:00" end="16:30">
+        <topic>Равновесие</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ФЗ-04-05" date="2026-10-05" start="15:00" end="16:30">
+        <topic>Колебания</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ФЗ-04-06" date="2026-10-12" start="15:00" end="16:30">
+        <topic>Сохранение энергии</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ФЗ-04-07" date="2026-10-19" start="15:00" end="16:30">
+        <topic>Измерение температуры</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ФЗ-04-08" date="2026-10-26" start="15:00" end="16:30">
+        <topic>Оптические измерения</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ФЗ-04-09" date="2026-11-02" start="15:00" end="16:30">
+        <topic>Оценка неопределённости</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ФЗ-04-10" date="2026-11-09" start="15:00" end="16:30">
+        <topic>Сравнение методик</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ФЗ-04-11" date="2026-11-16" start="15:00" end="16:30">
+        <topic>Отчёт измерений</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ФЗ-04-12" date="2026-11-23" start="15:00" end="16:30">
+        <topic>Разбор результатов</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+    </group>
+    <group code="ФЗ-05" seats="28">
+      <booking id="ФЗ-05-01" date="2026-09-08" start="09:00" end="10:30">
+        <topic>Погрешности</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ФЗ-05-02" date="2026-09-15" start="09:00" end="10:30">
+        <topic>Калибровка</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ФЗ-05-03" date="2026-09-22" start="09:00" end="10:30">
+        <topic>График движения</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ФЗ-05-04" date="2026-09-29" start="09:00" end="10:30">
+        <topic>Равновесие</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ФЗ-05-05" date="2026-10-06" start="09:00" end="10:30">
+        <topic>Колебания</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ФЗ-05-06" date="2026-10-13" start="09:00" end="10:30">
+        <topic>Сохранение энергии</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ФЗ-05-07" date="2026-10-20" start="09:00" end="10:30">
+        <topic>Измерение температуры</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ФЗ-05-08" date="2026-10-27" start="09:00" end="10:30">
+        <topic>Оптические измерения</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ФЗ-05-09" date="2026-11-03" start="09:00" end="10:30">
+        <topic>Оценка неопределённости</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ФЗ-05-10" date="2026-11-10" start="09:00" end="10:30">
+        <topic>Сравнение методик</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ФЗ-05-11" date="2026-11-17" start="09:00" end="10:30">
+        <topic>Отчёт измерений</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ФЗ-05-12" date="2026-11-24" start="09:00" end="10:30">
+        <topic>Разбор результатов</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+    </group>
+    <group code="ФЗ-06" seats="27">
+      <booking id="ФЗ-06-01" date="2026-09-08" start="10:50" end="12:20">
+        <topic>Погрешности</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ФЗ-06-02" date="2026-09-15" start="10:50" end="12:20">
+        <topic>Калибровка</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ФЗ-06-03" date="2026-09-22" start="10:50" end="12:20">
+        <topic>График движения</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ФЗ-06-04" date="2026-09-29" start="10:50" end="12:20">
+        <topic>Равновесие</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ФЗ-06-05" date="2026-10-06" start="10:50" end="12:20">
+        <topic>Колебания</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ФЗ-06-06" date="2026-10-13" start="10:50" end="12:20">
+        <topic>Сохранение энергии</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ФЗ-06-07" date="2026-10-20" start="10:50" end="12:20">
+        <topic>Измерение температуры</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ФЗ-06-08" date="2026-10-27" start="10:50" end="12:20">
+        <topic>Оптические измерения</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ФЗ-06-09" date="2026-11-03" start="10:50" end="12:20">
+        <topic>Оценка неопределённости</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ФЗ-06-10" date="2026-11-10" start="10:50" end="12:20">
+        <topic>Сравнение методик</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ФЗ-06-11" date="2026-11-17" start="10:50" end="12:20">
+        <topic>Отчёт измерений</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ФЗ-06-12" date="2026-11-24" start="10:50" end="12:20">
+        <topic>Разбор результатов</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+    </group>
+    <group code="ФЗ-07" seats="26">
+      <booking id="ФЗ-07-01" date="2026-09-08" start="13:10" end="14:40">
+        <topic>Погрешности</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ФЗ-07-02" date="2026-09-15" start="13:10" end="14:40">
+        <topic>Калибровка</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ФЗ-07-03" date="2026-09-22" start="13:10" end="14:40">
+        <topic>График движения</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ФЗ-07-04" date="2026-09-29" start="13:10" end="14:40">
+        <topic>Равновесие</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ФЗ-07-05" date="2026-10-06" start="13:10" end="14:40">
+        <topic>Колебания</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ФЗ-07-06" date="2026-10-13" start="13:10" end="14:40">
+        <topic>Сохранение энергии</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ФЗ-07-07" date="2026-10-20" start="13:10" end="14:40">
+        <topic>Измерение температуры</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ФЗ-07-08" date="2026-10-27" start="13:10" end="14:40">
+        <topic>Оптические измерения</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ФЗ-07-09" date="2026-11-03" start="13:10" end="14:40">
+        <topic>Оценка неопределённости</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ФЗ-07-10" date="2026-11-10" start="13:10" end="14:40">
+        <topic>Сравнение методик</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ФЗ-07-11" date="2026-11-17" start="13:10" end="14:40">
+        <topic>Отчёт измерений</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ФЗ-07-12" date="2026-11-24" start="13:10" end="14:40">
+        <topic>Разбор результатов</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+    </group>
+    <group code="ФЗ-08" seats="25">
+      <booking id="ФЗ-08-01" date="2026-09-08" start="15:00" end="16:30">
+        <topic>Погрешности</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ФЗ-08-02" date="2026-09-15" start="15:00" end="16:30">
+        <topic>Калибровка</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ФЗ-08-03" date="2026-09-22" start="15:00" end="16:30">
+        <topic>График движения</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ФЗ-08-04" date="2026-09-29" start="15:00" end="16:30">
+        <topic>Равновесие</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ФЗ-08-05" date="2026-10-06" start="15:00" end="16:30">
+        <topic>Колебания</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ФЗ-08-06" date="2026-10-13" start="15:00" end="16:30">
+        <topic>Сохранение энергии</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ФЗ-08-07" date="2026-10-20" start="15:00" end="16:30">
+        <topic>Измерение температуры</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ФЗ-08-08" date="2026-10-27" start="15:00" end="16:30">
+        <topic>Оптические измерения</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ФЗ-08-09" date="2026-11-03" start="15:00" end="16:30">
+        <topic>Оценка неопределённости</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ФЗ-08-10" date="2026-11-10" start="15:00" end="16:30">
+        <topic>Сравнение методик</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ФЗ-08-11" date="2026-11-17" start="15:00" end="16:30">
+        <topic>Отчёт измерений</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ФЗ-08-12" date="2026-11-24" start="15:00" end="16:30">
+        <topic>Разбор результатов</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+    </group>
+    <group code="ФЗ-09" seats="28">
+      <booking id="ФЗ-09-01" date="2026-09-09" start="09:00" end="10:30">
+        <topic>Погрешности</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ФЗ-09-02" date="2026-09-16" start="09:00" end="10:30">
+        <topic>Калибровка</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ФЗ-09-03" date="2026-09-23" start="09:00" end="10:30">
+        <topic>График движения</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ФЗ-09-04" date="2026-09-30" start="09:00" end="10:30">
+        <topic>Равновесие</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ФЗ-09-05" date="2026-10-07" start="09:00" end="10:30">
+        <topic>Колебания</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ФЗ-09-06" date="2026-10-14" start="09:00" end="10:30">
+        <topic>Сохранение энергии</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ФЗ-09-07" date="2026-10-21" start="09:00" end="10:30">
+        <topic>Измерение температуры</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ФЗ-09-08" date="2026-10-28" start="09:00" end="10:30">
+        <topic>Оптические измерения</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ФЗ-09-09" date="2026-11-04" start="09:00" end="10:30">
+        <topic>Оценка неопределённости</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ФЗ-09-10" date="2026-11-11" start="09:00" end="10:30">
+        <topic>Сравнение методик</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ФЗ-09-11" date="2026-11-18" start="09:00" end="10:30">
+        <topic>Отчёт измерений</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ФЗ-09-12" date="2026-11-25" start="09:00" end="10:30">
+        <topic>Разбор результатов</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+    </group>
+    <group code="ФЗ-10" seats="27">
+      <booking id="ФЗ-10-01" date="2026-09-09" start="10:50" end="12:20">
+        <topic>Погрешности</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ФЗ-10-02" date="2026-09-16" start="10:50" end="12:20">
+        <topic>Калибровка</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ФЗ-10-03" date="2026-09-23" start="10:50" end="12:20">
+        <topic>График движения</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ФЗ-10-04" date="2026-09-30" start="10:50" end="12:20">
+        <topic>Равновесие</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ФЗ-10-05" date="2026-10-07" start="10:50" end="12:20">
+        <topic>Колебания</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ФЗ-10-06" date="2026-10-14" start="10:50" end="12:20">
+        <topic>Сохранение энергии</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ФЗ-10-07" date="2026-10-21" start="10:50" end="12:20">
+        <topic>Измерение температуры</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ФЗ-10-08" date="2026-10-28" start="10:50" end="12:20">
+        <topic>Оптические измерения</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ФЗ-10-09" date="2026-11-04" start="10:50" end="12:20">
+        <topic>Оценка неопределённости</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ФЗ-10-10" date="2026-11-11" start="10:50" end="12:20">
+        <topic>Сравнение методик</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ФЗ-10-11" date="2026-11-18" start="10:50" end="12:20">
+        <topic>Отчёт измерений</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ФЗ-10-12" date="2026-11-25" start="10:50" end="12:20">
+        <topic>Разбор результатов</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+    </group>
+    <group code="ФЗ-11" seats="26">
+      <booking id="ФЗ-11-01" date="2026-09-09" start="13:10" end="14:40">
+        <topic>Погрешности</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ФЗ-11-02" date="2026-09-16" start="13:10" end="14:40">
+        <topic>Калибровка</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ФЗ-11-03" date="2026-09-23" start="13:10" end="14:40">
+        <topic>График движения</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ФЗ-11-04" date="2026-09-30" start="13:10" end="14:40">
+        <topic>Равновесие</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ФЗ-11-05" date="2026-10-07" start="13:10" end="14:40">
+        <topic>Колебания</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ФЗ-11-06" date="2026-10-14" start="13:10" end="14:40">
+        <topic>Сохранение энергии</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ФЗ-11-07" date="2026-10-21" start="13:10" end="14:40">
+        <topic>Измерение температуры</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ФЗ-11-08" date="2026-10-28" start="13:10" end="14:40">
+        <topic>Оптические измерения</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ФЗ-11-09" date="2026-11-04" start="13:10" end="14:40">
+        <topic>Оценка неопределённости</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ФЗ-11-10" date="2026-11-11" start="13:10" end="14:40">
+        <topic>Сравнение методик</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ФЗ-11-11" date="2026-11-18" start="13:10" end="14:40">
+        <topic>Отчёт измерений</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ФЗ-11-12" date="2026-11-25" start="13:10" end="14:40">
+        <topic>Разбор результатов</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+    </group>
+    <group code="ФЗ-12" seats="25">
+      <booking id="ФЗ-12-01" date="2026-09-09" start="15:00" end="16:30">
+        <topic>Погрешности</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ФЗ-12-02" date="2026-09-16" start="15:00" end="16:30">
+        <topic>Калибровка</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ФЗ-12-03" date="2026-09-23" start="15:00" end="16:30">
+        <topic>График движения</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ФЗ-12-04" date="2026-09-30" start="15:00" end="16:30">
+        <topic>Равновесие</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ФЗ-12-05" date="2026-10-07" start="15:00" end="16:30">
+        <topic>Колебания</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ФЗ-12-06" date="2026-10-14" start="15:00" end="16:30">
+        <topic>Сохранение энергии</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ФЗ-12-07" date="2026-10-21" start="15:00" end="16:30">
+        <topic>Измерение температуры</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ФЗ-12-08" date="2026-10-28" start="15:00" end="16:30">
+        <topic>Оптические измерения</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ФЗ-12-09" date="2026-11-04" start="15:00" end="16:30">
+        <topic>Оценка неопределённости</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ФЗ-12-10" date="2026-11-11" start="15:00" end="16:30">
+        <topic>Сравнение методик</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ФЗ-12-11" date="2026-11-18" start="15:00" end="16:30">
+        <topic>Отчёт измерений</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ФЗ-12-12" date="2026-11-25" start="15:00" end="16:30">
+        <topic>Разбор результатов</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+    </group>
+    <group code="ФЗ-13" seats="28">
+      <booking id="ФЗ-13-01" date="2026-09-10" start="09:00" end="10:30">
+        <topic>Погрешности</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ФЗ-13-02" date="2026-09-17" start="09:00" end="10:30">
+        <topic>Калибровка</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ФЗ-13-03" date="2026-09-24" start="09:00" end="10:30">
+        <topic>График движения</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ФЗ-13-04" date="2026-10-01" start="09:00" end="10:30">
+        <topic>Равновесие</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ФЗ-13-05" date="2026-10-08" start="09:00" end="10:30">
+        <topic>Колебания</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ФЗ-13-06" date="2026-10-15" start="09:00" end="10:30">
+        <topic>Сохранение энергии</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ФЗ-13-07" date="2026-10-22" start="09:00" end="10:30">
+        <topic>Измерение температуры</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ФЗ-13-08" date="2026-10-29" start="09:00" end="10:30">
+        <topic>Оптические измерения</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ФЗ-13-09" date="2026-11-05" start="09:00" end="10:30">
+        <topic>Оценка неопределённости</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ФЗ-13-10" date="2026-11-12" start="09:00" end="10:30">
+        <topic>Сравнение методик</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ФЗ-13-11" date="2026-11-19" start="09:00" end="10:30">
+        <topic>Отчёт измерений</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ФЗ-13-12" date="2026-11-26" start="09:00" end="10:30">
+        <topic>Разбор результатов</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+    </group>
+    <group code="ФЗ-14" seats="27">
+      <booking id="ФЗ-14-01" date="2026-09-10" start="10:50" end="12:20">
+        <topic>Погрешности</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ФЗ-14-02" date="2026-09-17" start="10:50" end="12:20">
+        <topic>Калибровка</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ФЗ-14-03" date="2026-09-24" start="10:50" end="12:20">
+        <topic>График движения</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ФЗ-14-04" date="2026-10-01" start="10:50" end="12:20">
+        <topic>Равновесие</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ФЗ-14-05" date="2026-10-08" start="10:50" end="12:20">
+        <topic>Колебания</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ФЗ-14-06" date="2026-10-15" start="10:50" end="12:20">
+        <topic>Сохранение энергии</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ФЗ-14-07" date="2026-10-22" start="10:50" end="12:20">
+        <topic>Измерение температуры</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ФЗ-14-08" date="2026-10-29" start="10:50" end="12:20">
+        <topic>Оптические измерения</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ФЗ-14-09" date="2026-11-05" start="10:50" end="12:20">
+        <topic>Оценка неопределённости</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ФЗ-14-10" date="2026-11-12" start="10:50" end="12:20">
+        <topic>Сравнение методик</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ФЗ-14-11" date="2026-11-19" start="10:50" end="12:20">
+        <topic>Отчёт измерений</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ФЗ-14-12" date="2026-11-26" start="10:50" end="12:20">
+        <topic>Разбор результатов</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+    </group>
+    <group code="ФЗ-15" seats="26">
+      <booking id="ФЗ-15-01" date="2026-09-10" start="13:10" end="14:40">
+        <topic>Погрешности</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ФЗ-15-02" date="2026-09-17" start="13:10" end="14:40">
+        <topic>Калибровка</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ФЗ-15-03" date="2026-09-24" start="13:10" end="14:40">
+        <topic>График движения</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ФЗ-15-04" date="2026-10-01" start="13:10" end="14:40">
+        <topic>Равновесие</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ФЗ-15-05" date="2026-10-08" start="13:10" end="14:40">
+        <topic>Колебания</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ФЗ-15-06" date="2026-10-15" start="13:10" end="14:40">
+        <topic>Сохранение энергии</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ФЗ-15-07" date="2026-10-22" start="13:10" end="14:40">
+        <topic>Измерение температуры</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ФЗ-15-08" date="2026-10-29" start="13:10" end="14:40">
+        <topic>Оптические измерения</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ФЗ-15-09" date="2026-11-05" start="13:10" end="14:40">
+        <topic>Оценка неопределённости</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ФЗ-15-10" date="2026-11-12" start="13:10" end="14:40">
+        <topic>Сравнение методик</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ФЗ-15-11" date="2026-11-19" start="13:10" end="14:40">
+        <topic>Отчёт измерений</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ФЗ-15-12" date="2026-11-26" start="13:10" end="14:40">
+        <topic>Разбор результатов</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+    </group>
+    <group code="ФЗ-16" seats="25">
+      <booking id="ФЗ-16-01" date="2026-09-10" start="15:00" end="16:30">
+        <topic>Погрешности</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ФЗ-16-02" date="2026-09-17" start="15:00" end="16:30">
+        <topic>Калибровка</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ФЗ-16-03" date="2026-09-24" start="15:00" end="16:30">
+        <topic>График движения</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ФЗ-16-04" date="2026-10-01" start="15:00" end="16:30">
+        <topic>Равновесие</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ФЗ-16-05" date="2026-10-08" start="15:00" end="16:30">
+        <topic>Колебания</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ФЗ-16-06" date="2026-10-15" start="15:00" end="16:30">
+        <topic>Сохранение энергии</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ФЗ-16-07" date="2026-10-22" start="15:00" end="16:30">
+        <topic>Измерение температуры</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ФЗ-16-08" date="2026-10-29" start="15:00" end="16:30">
+        <topic>Оптические измерения</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ФЗ-16-09" date="2026-11-05" start="15:00" end="16:30">
+        <topic>Оценка неопределённости</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ФЗ-16-10" date="2026-11-12" start="15:00" end="16:30">
+        <topic>Сравнение методик</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ФЗ-16-11" date="2026-11-19" start="15:00" end="16:30">
+        <topic>Отчёт измерений</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ФЗ-16-12" date="2026-11-26" start="15:00" end="16:30">
+        <topic>Разбор результатов</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+    </group>
+    <group code="ФЗ-17" seats="28">
+      <booking id="ФЗ-17-01" date="2026-09-11" start="09:00" end="10:30">
+        <topic>Погрешности</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ФЗ-17-02" date="2026-09-18" start="09:00" end="10:30">
+        <topic>Калибровка</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ФЗ-17-03" date="2026-09-25" start="09:00" end="10:30">
+        <topic>График движения</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ФЗ-17-04" date="2026-10-02" start="09:00" end="10:30">
+        <topic>Равновесие</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ФЗ-17-05" date="2026-10-09" start="09:00" end="10:30">
+        <topic>Колебания</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ФЗ-17-06" date="2026-10-16" start="09:00" end="10:30">
+        <topic>Сохранение энергии</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ФЗ-17-07" date="2026-10-23" start="09:00" end="10:30">
+        <topic>Измерение температуры</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ФЗ-17-08" date="2026-10-30" start="09:00" end="10:30">
+        <topic>Оптические измерения</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ФЗ-17-09" date="2026-11-06" start="09:00" end="10:30">
+        <topic>Оценка неопределённости</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ФЗ-17-10" date="2026-11-13" start="09:00" end="10:30">
+        <topic>Сравнение методик</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ФЗ-17-11" date="2026-11-20" start="09:00" end="10:30">
+        <topic>Отчёт измерений</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ФЗ-17-12" date="2026-11-27" start="09:00" end="10:30">
+        <topic>Разбор результатов</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+    </group>
+    <group code="ФЗ-18" seats="27">
+      <booking id="ФЗ-18-01" date="2026-09-11" start="10:50" end="12:20">
+        <topic>Погрешности</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ФЗ-18-02" date="2026-09-18" start="10:50" end="12:20">
+        <topic>Калибровка</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ФЗ-18-03" date="2026-09-25" start="10:50" end="12:20">
+        <topic>График движения</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ФЗ-18-04" date="2026-10-02" start="10:50" end="12:20">
+        <topic>Равновесие</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ФЗ-18-05" date="2026-10-09" start="10:50" end="12:20">
+        <topic>Колебания</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ФЗ-18-06" date="2026-10-16" start="10:50" end="12:20">
+        <topic>Сохранение энергии</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ФЗ-18-07" date="2026-10-23" start="10:50" end="12:20">
+        <topic>Измерение температуры</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ФЗ-18-08" date="2026-10-30" start="10:50" end="12:20">
+        <topic>Оптические измерения</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ФЗ-18-09" date="2026-11-06" start="10:50" end="12:20">
+        <topic>Оценка неопределённости</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ФЗ-18-10" date="2026-11-13" start="10:50" end="12:20">
+        <topic>Сравнение методик</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ФЗ-18-11" date="2026-11-20" start="10:50" end="12:20">
+        <topic>Отчёт измерений</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ФЗ-18-12" date="2026-11-27" start="10:50" end="12:20">
+        <topic>Разбор результатов</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+    </group>
+    <group code="ФЗ-19" seats="26">
+      <booking id="ФЗ-19-01" date="2026-09-11" start="13:10" end="14:40">
+        <topic>Погрешности</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ФЗ-19-02" date="2026-09-18" start="13:10" end="14:40">
+        <topic>Калибровка</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ФЗ-19-03" date="2026-09-25" start="13:10" end="14:40">
+        <topic>График движения</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ФЗ-19-04" date="2026-10-02" start="13:10" end="14:40">
+        <topic>Равновесие</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ФЗ-19-05" date="2026-10-09" start="13:10" end="14:40">
+        <topic>Колебания</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ФЗ-19-06" date="2026-10-16" start="13:10" end="14:40">
+        <topic>Сохранение энергии</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ФЗ-19-07" date="2026-10-23" start="13:10" end="14:40">
+        <topic>Измерение температуры</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ФЗ-19-08" date="2026-10-30" start="13:10" end="14:40">
+        <topic>Оптические измерения</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ФЗ-19-09" date="2026-11-06" start="13:10" end="14:40">
+        <topic>Оценка неопределённости</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ФЗ-19-10" date="2026-11-13" start="13:10" end="14:40">
+        <topic>Сравнение методик</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ФЗ-19-11" date="2026-11-20" start="13:10" end="14:40">
+        <topic>Отчёт измерений</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ФЗ-19-12" date="2026-11-27" start="13:10" end="14:40">
+        <topic>Разбор результатов</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+    </group>
+    <group code="ФЗ-20" seats="25">
+      <booking id="ФЗ-20-01" date="2026-09-11" start="15:00" end="16:30">
+        <topic>Погрешности</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ФЗ-20-02" date="2026-09-18" start="15:00" end="16:30">
+        <topic>Калибровка</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ФЗ-20-03" date="2026-09-25" start="15:00" end="16:30">
+        <topic>График движения</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ФЗ-20-04" date="2026-10-02" start="15:00" end="16:30">
+        <topic>Равновесие</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ФЗ-20-05" date="2026-10-09" start="15:00" end="16:30">
+        <topic>Колебания</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ФЗ-20-06" date="2026-10-16" start="15:00" end="16:30">
+        <topic>Сохранение энергии</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ФЗ-20-07" date="2026-10-23" start="15:00" end="16:30">
+        <topic>Измерение температуры</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ФЗ-20-08" date="2026-10-30" start="15:00" end="16:30">
+        <topic>Оптические измерения</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ФЗ-20-09" date="2026-11-06" start="15:00" end="16:30">
+        <topic>Оценка неопределённости</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ФЗ-20-10" date="2026-11-13" start="15:00" end="16:30">
+        <topic>Сравнение методик</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ФЗ-20-11" date="2026-11-20" start="15:00" end="16:30">
+        <topic>Отчёт измерений</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ФЗ-20-12" date="2026-11-27" start="15:00" end="16:30">
+        <topic>Разбор результатов</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+    </group>
+  </schedule>
+</assignment>

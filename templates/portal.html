@@ -1,0 +1,53 @@
+{% from 'parts/metrics.html' import metrics with context %}
+
+<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>{{ title }} · Экология данных</title><link rel="stylesheet" href="{{ url_for('static',filename='style.css',v='blue-7') }}"></head><body>
+<header><a class="brand" href="/"><span class="brand-symbol">◈</span><span>Экология данных<small>АРХИВ УНИВЕРСИТЕТА</small></span></a>{% if user %}<span>{{ user.username }} · {{ roles[user.role] }}</span>{% endif %}</header>
+{% macro token() %}<input type="hidden" name="csrf" value="{{ csrf }}">{% endmacro %}
+{% if user %}<nav><a href="/">Обзор</a><a href="/archive">Архив файлов</a>{% if user.role != 'owner' %}<a href="/analysis">Анализ</a><a href="/history">История</a>{% endif %}{% if user.role in ['admin','steward'] %}<a href="/settings">Правила и настройки</a>{% endif %}{% if user.role == 'admin' %}<a href="/backups">Резервные копии</a><a href="/users">Пользователи</a>{% endif %}{% if user.role in ['admin','auditor'] %}<a href="/audit">Журнал</a>{% endif %}<a href="/about">Об авторе</a><form action="/logout" method="post">{{ token() }}<button>Выйти</button></form></nav>{% endif %}
+<main><div class="page-heading"><span class="eyebrow">Управление цифровым архивом</span><h1>{{ title }}</h1></div>{% for message in get_flashed_messages() %}<aside>{{ message }}</aside>{% endfor %}
+{% if view == 'auth' %}<section><form method="post">{{ token() }}<label>Имя пользователя<input name="username" required minlength="3" maxlength="80" autocomplete="username"></label><label>Пароль<input type="password" name="password" required autocomplete="{{ 'current-password' if auth == 'login' else 'new-password' }}" {% if auth != 'login' %}minlength="10"{% endif %}></label><button>{{ 'Войти' if auth == 'login' else 'Создать учётную запись' }}</button></form>{% if auth == 'login' %}<a href="/register">Регистрация</a>{% endif %}{% if auth == 'setup' %}<p>Создайте администратора. Общего пароля по умолчанию нет.</p>{% endif %}</section>
+{% elif view == 'dashboard' %}{% include 'parts/dashboard.html' %}
+{% elif view == 'archive' %}{% include 'parts/archive.html' %}
+{% elif view == 'file_view' %}<section><p>{{ file.path }} · {{ file.size }} байт · {{ file.status }}</p>{% if file.deletion_requested %}<aside>Запрошено удаление. Инициатор: {{ file.deletion_requested }}</aside>{% endif %}<a href="{{ url_for('archive') }}">← Архив файлов</a>{% if kind != 'unavailable' %} · <a href="{{ url_for('file_content',rid=file.id) }}">Скачать оригинал</a>{% endif %}{% if message %}<p>{{ message }}</p>{% endif %}{% if truncated %}<aside>Показан только первый 1 МиБ содержимого. Полная версия доступна для скачивания.</aside>{% endif %}{% if kind == 'text' %}<pre class="file-content">{{ content }}</pre>{% elif kind == 'pdf' %}<iframe class="file-frame" title="Содержимое PDF" src="{{ url_for('file_content',rid=file.id,inline=1) }}"></iframe>{% elif kind == 'image' %}<img class="file-image" src="{{ url_for('file_content',rid=file.id,inline=1) }}" alt="{{ file.name }}">{% endif %}</section>
+{% elif view == 'upload' %}<section><form method="post" enctype="multipart/form-data">{{ token() }}<label>Документ, до 20 МиБ<input type="file" name="file" required></label><button>Загрузить</button></form></section>
+{% elif view == 'edit' %}<section><p>{{ file.path }}</p><form method="post">{{ token() }}{% if user.role != 'owner' %}<label>Владелец<input name="owner" value="{{ file.owner or '' }}"></label>{% endif %}<label>Категория<select name="category">{% for c in categories %}<option value="{{ c }}" {% if file.category==c %}selected{% endif %}>{{ category_labels.get(c,c) }}</option>{% endfor %}</select></label><label>Последнее обращение<input type="datetime-local" name="last_access" value="{{ file.last_access.strftime('%Y-%m-%dT%H:%M') if file.last_access else '' }}"></label><button>Сохранить</button></form></section>
+{% elif view == 'analysis' %}{% include 'parts/analysis.html' %}
+{% elif view == 'history' %}
+{% set sync_labels = {'saved': 'Сохранено', 'pending': 'Ожидает отправки'} %}
+{% if mongo_error %}<aside>{{ mongo_error }}</aside>{% endif %}{% if user.role in ['admin','steward'] %}<form action="/history/sync" method="post">{{ token() }}<button>Повторить отправку в MongoDB</button></form>{% endif %}<section><h2>Динамика объёма</h2>{% set peak = records|map(attribute="result.total_bytes")|max if records else 1 %}{% for r in records|reverse %}<div>{{ r.created.strftime('%d.%m %H:%M') }} <meter min="0" max="{{ peak or 1 }}" value="{{ r.result.total_bytes }}"></meter> {{ r.result.total_bytes|megabytes }} МБ</div>{% endfor %}<h2>Динамика индекса</h2>{% for r in records|reverse %}<div>{{ r.created.strftime('%d.%m %H:%M') }} <meter min="0" max="100" value="{{ r.result.index or 0 }}"></meter> {{ r.result.index if r.result.index is not none else 'Нет данных' }}</div>{% endfor %}</section><div class="scroll"><table><tr><th>Дата, местное время</th><th>Файлов</th><th>Объём, МБ</th><th>Индекс</th><th>Дубликаты, МБ</th><th>MongoDB</th></tr>{% for r in records %}<tr><td><a href="/analysis?id={{ r.id }}">{{ r.created }}</a></td><td>{{ r.result.total_files }}</td><td>{{ r.result.total_bytes|megabytes }}</td><td>{{ r.result.index }}</td><td>{{ r.result.duplicate_bytes|megabytes }}</td><td>{{ sync_labels.get(r.mongo, 'Нет данных') }}</td></tr>{% else %}<tr><td colspan="6">История пуста.</td></tr>{% endfor %}</table></div>
+{% if legacy %}<section><h2>Предыдущая история MongoDB</h2><table><tr><th>Дата UTC</th><th>Файлов</th><th>Групп дубликатов</th><th>Экономия</th></tr>{% for r in legacy %}<tr><td>{{ r.created_at }}</td><td>{{ r.total_files }}</td><td>{{ r.counts.duplicate_groups }}</td><td>Нет данных</td></tr>{% endfor %}</table></section>{% endif %}{% elif view == 'settings' %}{% include 'parts/settings.html' %}
+{% elif view == 'users' %}
+<section class="user-list">
+  {% for u in rows %}
+    <article class="user-row">
+      <strong class="user-name">{{ u.username }}{% if u.id == user.id %} <small>Вы</small>{% endif %}</strong>
+      <form class="user-role" method="post">
+        {{ token() }}<input type="hidden" name="id" value="{{ u.id }}">
+        <select name="role" aria-label="Роль пользователя {{ u.username }}">
+          {% for key, label in roles.items() %}<option value="{{ key }}"{% if u.role == key %} selected{% endif %}>{{ label }}</option>{% endfor %}
+        </select>
+        <button>Изменить роль</button>
+      </form>
+      {% if u.id != user.id %}
+      <details class="user-delete">
+        <summary class="button danger">Удалить пользователя</summary>
+        <p>Удалить учётную запись «{{ u.username }}»? Файлы пользователя останутся в архиве.</p>
+        <form method="post" action="{{ url_for('delete_user', uid=u.id) }}">
+          {{ token() }}
+          <button class="danger" name="confirmed" value="yes">Подтвердить удаление</button>
+        </form>
+      </details>
+      {% endif %}
+    </article>
+  {% endfor %}
+</section>
+{% elif view == 'audit' %}<p>Последние 1000 событий.</p><div class="scroll"><table><tr><th>Время</th><th>Пользователь</th><th>Действие</th><th>Подробности</th></tr>{% for r in rows %}<tr><td>{{ r.created }}</td><td>{{ r.actor }}</td><td>{{ r.action }}</td><td>{{ r.detail }}</td></tr>{% endfor %}</table></div>
+{% elif view == 'backups' %}
+{% set backup_labels = {'full': 'Полная копия', 'incremental': 'Инкрементальная копия'} %}
+{% set export_labels = {'saved': 'история включена', 'unavailable': 'база недоступна, история не включена'} %}
+<section><p>Копируются рабочие и архивные файлы и снимок SQLite. Содержимое копий шифруется Fernet; сохраните отдельно .local/backup.key — без него восстановление невозможно. Инкрементальная копия хранит только изменённое содержимое. Восстановление создаёт отдельную папку .local/restored с базой и файлами, проверенными по SHA-256. При доступной MongoDB история включается в копию в BSON JSON; при недоступной экспорт помечается как отсутствующий.</p><form method="post">{{ token() }}<input type="hidden" name="action" value="create"><select name="kind">
+{% for kind, label in backup_labels.items() %}<option value="{{ kind }}">{{ label }}</option>{% endfor %}
+</select><button>Создать копию</button></form></section>{% for r in rows %}<section><h2>{{ r.name }}</h2><p>{{ backup_labels.get(r.kind, 'Тип копии неизвестен') }} · файлов: {{ r.files|length }} · MongoDB: {{ export_labels.get(r.mongo_status, 'нет данных об экспорте') }} · предыдущая копия: {{ r.parent or 'нет' }}</p><form method="post">{{ token() }}<input type="hidden" name="name" value="{{ r.name }}"><button name="action" value="verify">Проверить целостность</button></form><form method="post">{{ token() }}<input type="hidden" name="name" value="{{ r.name }}"><input name="confirm" placeholder="Введите RESTORE" required><button name="action" value="restore">Восстановить в отдельную папку</button></form></section>{% else %}<p>Копий пока нет.</p>{% endfor %}
+{% elif view == 'about' %}<section>{% for key,label in [('author_name','Автор'),('author_group','Группа'),('author_contact','Контакты'),('author_experience','Опыт'),('started','Начало'),('finished','Завершение')] %}<p><strong>{{ label }}:</strong> {{ cfg[key] or 'Пока не заполнено' }}</p>{% endfor %}<p>Система классификации избыточных, устаревших и тривиальных данных в архиве вуза. Python, Flask, SQLAlchemy, SQLite, MongoDB, SHA-256.</p></section>
+{% elif view == 'error' %}<section><p>{{ message }}</p><a href="/">На главную</a></section>{% endif %}
+</main><script src="{{ url_for('static',filename='ui.js',v='blue-7') }}" defer></script></body></html>

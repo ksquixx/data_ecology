@@ -1,0 +1,167 @@
+<?xml version='1.0' encoding='utf-8'?>
+<reviewOrder department="Информатика" academicYear="2026/27">
+  <purpose>Проверка результатов проекта «проектирование университетского каталога»</purpose>
+  <room>201</room>
+  <agenda>
+    <review id="review-informatics-01" group="ИТ-01" date="2027-01-25" startUtc="06:00" endUtc="06:45">
+      <focus>Агрегация</focus>
+      <criterion name="Постановка задачи" maxScore="15">Описать исходные условия, цель и критерий готовности.</criterion>
+      <criterion name="Метод работы" maxScore="25">Показать ход решения, исходные материалы и распределение обязанностей.</criterion>
+      <criterion name="Проверка результата" maxScore="30">Привести примеры проверок и объяснить выявленные ограничения.</criterion>
+      <criterion name="Документирование" maxScore="20">Оформить результаты так, чтобы их могла проверить другая группа.</criterion>
+      <criterion name="Ответы на вопросы" maxScore="10">Подготовить пояснения к спорным решениям и вариантам доработки.</criterion>
+    </review>
+    <review id="review-informatics-02" group="ИТ-02" date="2027-01-25" startUtc="07:00" endUtc="07:45">
+      <focus>Индексы</focus>
+      <criterion name="Постановка задачи" maxScore="15">Описать исходные условия, цель и критерий готовности.</criterion>
+      <criterion name="Метод работы" maxScore="25">Показать ход решения, исходные материалы и распределение обязанностей.</criterion>
+      <criterion name="Проверка результата" maxScore="30">Привести примеры проверок и объяснить выявленные ограничения.</criterion>
+      <criterion name="Документирование" maxScore="20">Оформить результаты так, чтобы их могла проверить другая группа.</criterion>
+      <criterion name="Ответы на вопросы" maxScore="10">Подготовить пояснения к спорным решениям и вариантам доработки.</criterion>
+    </review>
+    <review id="review-informatics-03" group="ИТ-03" date="2027-01-25" startUtc="08:00" endUtc="08:45">
+      <focus>Импорт и экспорт</focus>
+      <criterion name="Постановка задачи" maxScore="15">Описать исходные условия, цель и критерий готовности.</criterion>
+      <criterion name="Метод работы" maxScore="25">Показать ход решения, исходные материалы и распределение обязанностей.</criterion>
+      <criterion name="Проверка результата" maxScore="30">Привести примеры проверок и объяснить выявленные ограничения.</criterion>
+      <criterion name="Документирование" maxScore="20">Оформить результаты так, чтобы их могла проверить другая группа.</criterion>
+      <criterion name="Ответы на вопросы" maxScore="10">Подготовить пояснения к спорным решениям и вариантам доработки.</criterion>
+    </review>
+    <review id="review-informatics-04" group="ИТ-04" date="2027-01-25" startUtc="09:00" endUtc="09:45">
+      <focus>Покрытие тестами</focus>
+      <criterion name="Постановка задачи" maxScore="15">Описать исходные условия, цель и критерий готовности.</criterion>
+      <criterion name="Метод работы" maxScore="25">Показать ход решения, исходные материалы и распределение обязанностей.</criterion>
+      <criterion name="Проверка результата" maxScore="30">Привести примеры проверок и объяснить выявленные ограничения.</criterion>
+      <criterion name="Документирование" maxScore="20">Оформить результаты так, чтобы их могла проверить другая группа.</criterion>
+      <criterion name="Ответы на вопросы" maxScore="10">Подготовить пояснения к спорным решениям и вариантам доработки.</criterion>
+    </review>
+    <review id="review-informatics-05" group="ИТ-05" date="2027-01-26" startUtc="06:00" endUtc="06:45">
+      <focus>Версии записей</focus>
+      <criterion name="Постановка задачи" maxScore="15">Описать исходные условия, цель и критерий готовности.</criterion>
+      <criterion name="Метод работы" maxScore="25">Показать ход решения, исходные материалы и распределение обязанностей.</criterion>
+      <criterion name="Проверка результата" maxScore="30">Привести примеры проверок и объяснить выявленные ограничения.</criterion>
+      <criterion name="Документирование" maxScore="20">Оформить результаты так, чтобы их могла проверить другая группа.</criterion>
+      <criterion name="Ответы на вопросы" maxScore="10">Подготовить пояснения к спорным решениям и вариантам доработки.</criterion>
+    </review>
+    <review id="review-informatics-06" group="ИТ-06" date="2027-01-26" startUtc="07:00" endUtc="07:45">
+      <focus>Модель данных</focus>
+      <criterion name="Постановка задачи" maxScore="15">Описать исходные условия, цель и критерий готовности.</criterion>
+      <criterion name="Метод работы" maxScore="25">Показать ход решения, исходные материалы и распределение обязанностей.</criterion>
+      <criterion name="Проверка результата" maxScore="30">Привести примеры проверок и объяснить выявленные ограничения.</criterion>
+      <criterion name="Документирование" maxScore="20">Оформить результаты так, чтобы их могла проверить другая группа.</criterion>
+      <criterion name="Ответы на вопросы" maxScore="10">Подготовить пояснения к спорным решениям и вариантам доработки.</criterion>
+    </review>
+    <review id="review-informatics-07" group="ИТ-07" date="2027-01-26" startUtc="08:00" endUtc="08:45">
+      <focus>Проверка входных данных</focus>
+      <criterion name="Постановка задачи" maxScore="15">Описать исходные условия, цель и критерий готовности.</criterion>
+      <criterion name="Метод работы" maxScore="25">Показать ход решения, исходные материалы и распределение обязанностей.</criterion>
+      <criterion name="Проверка результата" maxScore="30">Привести примеры проверок и объяснить выявленные ограничения.</criterion>
+      <criterion name="Документирование" maxScore="20">Оформить результаты так, чтобы их могла проверить другая группа.</criterion>
+      <criterion name="Ответы на вопросы" maxScore="10">Подготовить пояснения к спорным решениям и вариантам доработки.</criterion>
+    </review>
+    <review id="review-informatics-08" group="ИТ-08" date="2027-01-26" startUtc="09:00" endUtc="09:45">
+      <focus>Составные ключи</focus>
+      <criterion name="Постановка задачи" maxScore="15">Описать исходные условия, цель и критерий готовности.</criterion>
+      <criterion name="Метод работы" maxScore="25">Показать ход решения, исходные материалы и распределение обязанностей.</criterion>
+      <criterion name="Проверка результата" maxScore="30">Привести примеры проверок и объяснить выявленные ограничения.</criterion>
+      <criterion name="Документирование" maxScore="20">Оформить результаты так, чтобы их могла проверить другая группа.</criterion>
+      <criterion name="Ответы на вопросы" maxScore="10">Подготовить пояснения к спорным решениям и вариантам доработки.</criterion>
+    </review>
+    <review id="review-informatics-09" group="ИТ-09" date="2027-01-27" startUtc="06:00" endUtc="06:45">
+      <focus>Фильтрация</focus>
+      <criterion name="Постановка задачи" maxScore="15">Описать исходные условия, цель и критерий готовности.</criterion>
+      <criterion name="Метод работы" maxScore="25">Показать ход решения, исходные материалы и распределение обязанностей.</criterion>
+      <criterion name="Проверка результата" maxScore="30">Привести примеры проверок и объяснить выявленные ограничения.</criterion>
+      <criterion name="Документирование" maxScore="20">Оформить результаты так, чтобы их могла проверить другая группа.</criterion>
+      <criterion name="Ответы на вопросы" maxScore="10">Подготовить пояснения к спорным решениям и вариантам доработки.</criterion>
+    </review>
+    <review id="review-informatics-10" group="ИТ-10" date="2027-01-27" startUtc="07:00" endUtc="07:45">
+      <focus>Агрегация</focus>
+      <criterion name="Постановка задачи" maxScore="15">Описать исходные условия, цель и критерий готовности.</criterion>
+      <criterion name="Метод работы" maxScore="25">Показать ход решения, исходные материалы и распределение обязанностей.</criterion>
+      <criterion name="Проверка результата" maxScore="30">Привести примеры проверок и объяснить выявленные ограничения.</criterion>
+      <criterion name="Документирование" maxScore="20">Оформить результаты так, чтобы их могла проверить другая группа.</criterion>
+      <criterion name="Ответы на вопросы" maxScore="10">Подготовить пояснения к спорным решениям и вариантам доработки.</criterion>
+    </review>
+    <review id="review-informatics-11" group="ИТ-11" date="2027-01-27" startUtc="08:00" endUtc="08:45">
+      <focus>Индексы</focus>
+      <criterion name="Постановка задачи" maxScore="15">Описать исходные условия, цель и критерий готовности.</criterion>
+      <criterion name="Метод работы" maxScore="25">Показать ход решения, исходные материалы и распределение обязанностей.</criterion>
+      <criterion name="Проверка результата" maxScore="30">Привести примеры проверок и объяснить выявленные ограничения.</criterion>
+      <criterion name="Документирование" maxScore="20">Оформить результаты так, чтобы их могла проверить другая группа.</criterion>
+      <criterion name="Ответы на вопросы" maxScore="10">Подготовить пояснения к спорным решениям и вариантам доработки.</criterion>
+    </review>
+    <review id="review-informatics-12" group="ИТ-12" date="2027-01-27" startUtc="09:00" endUtc="09:45">
+      <focus>Импорт и экспорт</focus>
+      <criterion name="Постановка задачи" maxScore="15">Описать исходные условия, цель и критерий готовности.</criterion>
+      <criterion name="Метод работы" maxScore="25">Показать ход решения, исходные материалы и распределение обязанностей.</criterion>
+      <criterion name="Проверка результата" maxScore="30">Привести примеры проверок и объяснить выявленные ограничения.</criterion>
+      <criterion name="Документирование" maxScore="20">Оформить результаты так, чтобы их могла проверить другая группа.</criterion>
+      <criterion name="Ответы на вопросы" maxScore="10">Подготовить пояснения к спорным решениям и вариантам доработки.</criterion>
+    </review>
+    <review id="review-informatics-13" group="ИТ-13" date="2027-01-28" startUtc="06:00" endUtc="06:45">
+      <focus>Покрытие тестами</focus>
+      <criterion name="Постановка задачи" maxScore="15">Описать исходные условия, цель и критерий готовности.</criterion>
+      <criterion name="Метод работы" maxScore="25">Показать ход решения, исходные материалы и распределение обязанностей.</criterion>
+      <criterion name="Проверка результата" maxScore="30">Привести примеры проверок и объяснить выявленные ограничения.</criterion>
+      <criterion name="Документирование" maxScore="20">Оформить результаты так, чтобы их могла проверить другая группа.</criterion>
+      <criterion name="Ответы на вопросы" maxScore="10">Подготовить пояснения к спорным решениям и вариантам доработки.</criterion>
+    </review>
+    <review id="review-informatics-14" group="ИТ-14" date="2027-01-28" startUtc="07:00" endUtc="07:45">
+      <focus>Версии записей</focus>
+      <criterion name="Постановка задачи" maxScore="15">Описать исходные условия, цель и критерий готовности.</criterion>
+      <criterion name="Метод работы" maxScore="25">Показать ход решения, исходные материалы и распределение обязанностей.</criterion>
+      <criterion name="Проверка результата" maxScore="30">Привести примеры проверок и объяснить выявленные ограничения.</criterion>
+      <criterion name="Документирование" maxScore="20">Оформить результаты так, чтобы их могла проверить другая группа.</criterion>
+      <criterion name="Ответы на вопросы" maxScore="10">Подготовить пояснения к спорным решениям и вариантам доработки.</criterion>
+    </review>
+    <review id="review-informatics-15" group="ИТ-15" date="2027-01-28" startUtc="08:00" endUtc="08:45">
+      <focus>Модель данных</focus>
+      <criterion name="Постановка задачи" maxScore="15">Описать исходные условия, цель и критерий готовности.</criterion>
+      <criterion name="Метод работы" maxScore="25">Показать ход решения, исходные материалы и распределение обязанностей.</criterion>
+      <criterion name="Проверка результата" maxScore="30">Привести примеры проверок и объяснить выявленные ограничения.</criterion>
+      <criterion name="Документирование" maxScore="20">Оформить результаты так, чтобы их могла проверить другая группа.</criterion>
+      <criterion name="Ответы на вопросы" maxScore="10">Подготовить пояснения к спорным решениям и вариантам доработки.</criterion>
+    </review>
+    <review id="review-informatics-16" group="ИТ-16" date="2027-01-28" startUtc="09:00" endUtc="09:45">
+      <focus>Проверка входных данных</focus>
+      <criterion name="Постановка задачи" maxScore="15">Описать исходные условия, цель и критерий готовности.</criterion>
+      <criterion name="Метод работы" maxScore="25">Показать ход решения, исходные материалы и распределение обязанностей.</criterion>
+      <criterion name="Проверка результата" maxScore="30">Привести примеры проверок и объяснить выявленные ограничения.</criterion>
+      <criterion name="Документирование" maxScore="20">Оформить результаты так, чтобы их могла проверить другая группа.</criterion>
+      <criterion name="Ответы на вопросы" maxScore="10">Подготовить пояснения к спорным решениям и вариантам доработки.</criterion>
+    </review>
+    <review id="review-informatics-17" group="ИТ-17" date="2027-01-29" startUtc="06:00" endUtc="06:45">
+      <focus>Составные ключи</focus>
+      <criterion name="Постановка задачи" maxScore="15">Описать исходные условия, цель и критерий готовности.</criterion>
+      <criterion name="Метод работы" maxScore="25">Показать ход решения, исходные материалы и распределение обязанностей.</criterion>
+      <criterion name="Проверка результата" maxScore="30">Привести примеры проверок и объяснить выявленные ограничения.</criterion>
+      <criterion name="Документирование" maxScore="20">Оформить результаты так, чтобы их могла проверить другая группа.</criterion>
+      <criterion name="Ответы на вопросы" maxScore="10">Подготовить пояснения к спорным решениям и вариантам доработки.</criterion>
+    </review>
+    <review id="review-informatics-18" group="ИТ-18" date="2027-01-29" startUtc="07:00" endUtc="07:45">
+      <focus>Фильтрация</focus>
+      <criterion name="Постановка задачи" maxScore="15">Описать исходные условия, цель и критерий готовности.</criterion>
+      <criterion name="Метод работы" maxScore="25">Показать ход решения, исходные материалы и распределение обязанностей.</criterion>
+      <criterion name="Проверка результата" maxScore="30">Привести примеры проверок и объяснить выявленные ограничения.</criterion>
+      <criterion name="Документирование" maxScore="20">Оформить результаты так, чтобы их могла проверить другая группа.</criterion>
+      <criterion name="Ответы на вопросы" maxScore="10">Подготовить пояснения к спорным решениям и вариантам доработки.</criterion>
+    </review>
+    <review id="review-informatics-19" group="ИТ-19" date="2027-01-29" startUtc="08:00" endUtc="08:45">
+      <focus>Агрегация</focus>
+      <criterion name="Постановка задачи" maxScore="15">Описать исходные условия, цель и критерий готовности.</criterion>
+      <criterion name="Метод работы" maxScore="25">Показать ход решения, исходные материалы и распределение обязанностей.</criterion>
+      <criterion name="Проверка результата" maxScore="30">Привести примеры проверок и объяснить выявленные ограничения.</criterion>
+      <criterion name="Документирование" maxScore="20">Оформить результаты так, чтобы их могла проверить другая группа.</criterion>
+      <criterion name="Ответы на вопросы" maxScore="10">Подготовить пояснения к спорным решениям и вариантам доработки.</criterion>
+    </review>
+    <review id="review-informatics-20" group="ИТ-20" date="2027-01-29" startUtc="09:00" endUtc="09:45">
+      <focus>Индексы</focus>
+      <criterion name="Постановка задачи" maxScore="15">Описать исходные условия, цель и критерий готовности.</criterion>
+      <criterion name="Метод работы" maxScore="25">Показать ход решения, исходные материалы и распределение обязанностей.</criterion>
+      <criterion name="Проверка результата" maxScore="30">Привести примеры проверок и объяснить выявленные ограничения.</criterion>
+      <criterion name="Документирование" maxScore="20">Оформить результаты так, чтобы их могла проверить другая группа.</criterion>
+      <criterion name="Ответы на вопросы" maxScore="10">Подготовить пояснения к спорным решениям и вариантам доработки.</criterion>
+    </review>
+  </agenda>
+</reviewOrder>

@@ -1,0 +1,225 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+CALSCALE:GREGORIAN
+PRODID:-//University Archive//Project Review//RU
+BEGIN:VEVENT
+UID:review-psychology-01@archive.example
+DTSTAMP:20261207T090000Z
+DTSTART:20270125T060000Z
+DTEND:20270125T064500Z
+SUMMARY:Защита проекта — ПС-01
+LOCATION:Аудитория 210
+DESCRIPTION:Направление «Психология». Тема пр
+ оверки — Структура отчёта. Черновик сда
+ ть до 22.01.2027.
+END:VEVENT
+BEGIN:VEVENT
+UID:review-psychology-02@archive.example
+DTSTAMP:20261207T090000Z
+DTSTART:20270125T070000Z
+DTEND:20270125T074500Z
+SUMMARY:Защита проекта — ПС-02
+LOCATION:Аудитория 210
+DESCRIPTION:Направление «Психология». Тема пр
+ оверки — Обсуждение выводов. Черновик с
+ дать до 22.01.2027.
+END:VEVENT
+BEGIN:VEVENT
+UID:review-psychology-03@archive.example
+DTSTAMP:20261207T090000Z
+DTSTART:20270125T080000Z
+DTEND:20270125T084500Z
+SUMMARY:Защита проекта — ПС-03
+LOCATION:Аудитория 210
+DESCRIPTION:Направление «Психология». Тема пр
+ оверки — Исследовательский вопрос. Черн
+ овик сдать до 22.01.2027.
+END:VEVENT
+BEGIN:VEVENT
+UID:review-psychology-04@archive.example
+DTSTAMP:20261207T090000Z
+DTSTART:20270125T090000Z
+DTEND:20270125T094500Z
+SUMMARY:Защита проекта — ПС-04
+LOCATION:Аудитория 210
+DESCRIPTION:Направление «Психология». Тема пр
+ оверки — Гипотеза. Черновик сдать до 22.01.
+ 2027.
+END:VEVENT
+BEGIN:VEVENT
+UID:review-psychology-05@archive.example
+DTSTAMP:20261207T090000Z
+DTSTART:20270126T060000Z
+DTEND:20270126T064500Z
+SUMMARY:Защита проекта — ПС-05
+LOCATION:Аудитория 210
+DESCRIPTION:Направление «Психология». Тема пр
+ оверки — Шкалы наблюдения. Черновик сда
+ ть до 23.01.2027.
+END:VEVENT
+BEGIN:VEVENT
+UID:review-psychology-06@archive.example
+DTSTAMP:20261207T090000Z
+DTSTART:20270126T070000Z
+DTEND:20270126T074500Z
+SUMMARY:Защита проекта — ПС-06
+LOCATION:Аудитория 210
+DESCRIPTION:Направление «Психология». Тема пр
+ оверки — План эксперимента. Черновик сд
+ ать до 23.01.2027.
+END:VEVENT
+BEGIN:VEVENT
+UID:review-psychology-07@archive.example
+DTSTAMP:20261207T090000Z
+DTSTART:20270126T080000Z
+DTEND:20270126T084500Z
+SUMMARY:Защита проекта — ПС-07
+LOCATION:Аудитория 210
+DESCRIPTION:Направление «Психология». Тема пр
+ оверки — Инструкция участникам. Чернови
+ к сдать до 23.01.2027.
+END:VEVENT
+BEGIN:VEVENT
+UID:review-psychology-08@archive.example
+DTSTAMP:20261207T090000Z
+DTSTART:20270126T090000Z
+DTEND:20270126T094500Z
+SUMMARY:Защита проекта — ПС-08
+LOCATION:Аудитория 210
+DESCRIPTION:Направление «Психология». Тема пр
+ оверки — Наблюдение. Черновик сдать до 23
+ .01.2027.
+END:VEVENT
+BEGIN:VEVENT
+UID:review-psychology-09@archive.example
+DTSTAMP:20261207T090000Z
+DTSTART:20270127T060000Z
+DTEND:20270127T064500Z
+SUMMARY:Защита проекта — ПС-09
+LOCATION:Аудитория 210
+DESCRIPTION:Направление «Психология». Тема пр
+ оверки — Исследовательский вопрос. Черн
+ овик сдать до 24.01.2027.
+END:VEVENT
+BEGIN:VEVENT
+UID:review-psychology-10@archive.example
+DTSTAMP:20261207T090000Z
+DTSTART:20270127T070000Z
+DTEND:20270127T074500Z
+SUMMARY:Защита проекта — ПС-10
+LOCATION:Аудитория 210
+DESCRIPTION:Направление «Психология». Тема пр
+ оверки — Гипотеза. Черновик сдать до 24.01.
+ 2027.
+END:VEVENT
+BEGIN:VEVENT
+UID:review-psychology-11@archive.example
+DTSTAMP:20261207T090000Z
+DTSTART:20270127T080000Z
+DTEND:20270127T084500Z
+SUMMARY:Защита проекта — ПС-11
+LOCATION:Аудитория 210
+DESCRIPTION:Направление «Психология». Тема пр
+ оверки — Шкалы наблюдения. Черновик сда
+ ть до 24.01.2027.
+END:VEVENT
+BEGIN:VEVENT
+UID:review-psychology-12@archive.example
+DTSTAMP:20261207T090000Z
+DTSTART:20270127T090000Z
+DTEND:20270127T094500Z
+SUMMARY:Защита проекта — ПС-12
+LOCATION:Аудитория 210
+DESCRIPTION:Направление «Психология». Тема пр
+ оверки — План эксперимента. Черновик сд
+ ать до 24.01.2027.
+END:VEVENT
+BEGIN:VEVENT
+UID:review-psychology-13@archive.example
+DTSTAMP:20261207T090000Z
+DTSTART:20270128T060000Z
+DTEND:20270128T064500Z
+SUMMARY:Защита проекта — ПС-13
+LOCATION:Аудитория 210
+DESCRIPTION:Направление «Психология». Тема пр
+ оверки — Инструкция участникам. Чернови
+ к сдать до 25.01.2027.
+END:VEVENT
+BEGIN:VEVENT
+UID:review-psychology-14@archive.example
+DTSTAMP:20261207T090000Z
+DTSTART:20270128T070000Z
+DTEND:20270128T074500Z
+SUMMARY:Защита проекта — ПС-14
+LOCATION:Аудитория 210
+DESCRIPTION:Направление «Психология». Тема пр
+ оверки — Наблюдение. Черновик сдать до 25
+ .01.2027.
+END:VEVENT
+BEGIN:VEVENT
+UID:review-psychology-15@archive.example
+DTSTAMP:20261207T090000Z
+DTSTART:20270128T080000Z
+DTEND:20270128T084500Z
+SUMMARY:Защита проекта — ПС-15
+LOCATION:Аудитория 210
+DESCRIPTION:Направление «Психология». Тема пр
+ оверки — Кодирование ответов. Черновик 
+ сдать до 25.01.2027.
+END:VEVENT
+BEGIN:VEVENT
+UID:review-psychology-16@archive.example
+DTSTAMP:20261207T090000Z
+DTSTART:20270128T090000Z
+DTEND:20270128T094500Z
+SUMMARY:Защита проекта — ПС-16
+LOCATION:Аудитория 210
+DESCRIPTION:Направление «Психология». Тема пр
+ оверки — Согласованность наблюдателей. 
+ Черновик сдать до 25.01.2027.
+END:VEVENT
+BEGIN:VEVENT
+UID:review-psychology-17@archive.example
+DTSTAMP:20261207T090000Z
+DTSTART:20270129T060000Z
+DTEND:20270129T064500Z
+SUMMARY:Защита проекта — ПС-17
+LOCATION:Аудитория 210
+DESCRIPTION:Направление «Психология». Тема пр
+ оверки — Интерпретация результатов. Чер
+ новик сдать до 26.01.2027.
+END:VEVENT
+BEGIN:VEVENT
+UID:review-psychology-18@archive.example
+DTSTAMP:20261207T090000Z
+DTSTART:20270129T070000Z
+DTEND:20270129T074500Z
+SUMMARY:Защита проекта — ПС-18
+LOCATION:Аудитория 210
+DESCRIPTION:Направление «Психология». Тема пр
+ оверки — Ограничения исследования. Черн
+ овик сдать до 26.01.2027.
+END:VEVENT
+BEGIN:VEVENT
+UID:review-psychology-19@archive.example
+DTSTAMP:20261207T090000Z
+DTSTART:20270129T080000Z
+DTEND:20270129T084500Z
+SUMMARY:Защита проекта — ПС-19
+LOCATION:Аудитория 210
+DESCRIPTION:Направление «Психология». Тема пр
+ оверки — Структура отчёта. Черновик сда
+ ть до 26.01.2027.
+END:VEVENT
+BEGIN:VEVENT
+UID:review-psychology-20@archive.example
+DTSTAMP:20261207T090000Z
+DTSTART:20270129T090000Z
+DTEND:20270129T094500Z
+SUMMARY:Защита проекта — ПС-20
+LOCATION:Аудитория 210
+DESCRIPTION:Направление «Психология». Тема пр
+ оверки — Обсуждение выводов. Черновик с
+ дать до 26.01.2027.
+END:VEVENT
+END:VCALENDAR

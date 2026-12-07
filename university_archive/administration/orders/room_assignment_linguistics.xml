@@ -1,0 +1,1088 @@
+<?xml version='1.0' encoding='utf-8'?>
+<assignment>
+  <department>Лингвистика</department>
+  <room>205</room>
+  <capacity>31</capacity>
+  <schedule academicYear="2026/27">
+    <group code="ЛГ-01" seats="31">
+      <booking id="ЛГ-01-01" date="2026-09-07" start="09:00" end="10:30">
+        <topic>Состав корпуса</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ЛГ-01-02" date="2026-09-14" start="09:00" end="10:30">
+        <topic>Разметка слов</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ЛГ-01-03" date="2026-09-21" start="09:00" end="10:30">
+        <topic>Частотный словарь</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ЛГ-01-04" date="2026-09-28" start="09:00" end="10:30">
+        <topic>Словосочетания</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ЛГ-01-05" date="2026-10-05" start="09:00" end="10:30">
+        <topic>Морфология</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ЛГ-01-06" date="2026-10-12" start="09:00" end="10:30">
+        <topic>Синтаксические роли</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ЛГ-01-07" date="2026-10-19" start="09:00" end="10:30">
+        <topic>Сопоставление жанров</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ЛГ-01-08" date="2026-10-26" start="09:00" end="10:30">
+        <topic>Варианты перевода</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ЛГ-01-09" date="2026-11-02" start="09:00" end="10:30">
+        <topic>Разметка ошибок</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ЛГ-01-10" date="2026-11-09" start="09:00" end="10:30">
+        <topic>Проверка согласованности</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ЛГ-01-11" date="2026-11-16" start="09:00" end="10:30">
+        <topic>Подготовка словаря</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ЛГ-01-12" date="2026-11-23" start="09:00" end="10:30">
+        <topic>Представление корпуса</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ЛГ-01-13" date="2026-11-30" start="09:00" end="10:30">
+        <topic>Состав корпуса</topic>
+        <purpose>Доработка по замечаниям и проверка результата</purpose>
+      </booking>
+    </group>
+    <group code="ЛГ-02" seats="30">
+      <booking id="ЛГ-02-01" date="2026-09-07" start="10:50" end="12:20">
+        <topic>Состав корпуса</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ЛГ-02-02" date="2026-09-14" start="10:50" end="12:20">
+        <topic>Разметка слов</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ЛГ-02-03" date="2026-09-21" start="10:50" end="12:20">
+        <topic>Частотный словарь</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ЛГ-02-04" date="2026-09-28" start="10:50" end="12:20">
+        <topic>Словосочетания</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ЛГ-02-05" date="2026-10-05" start="10:50" end="12:20">
+        <topic>Морфология</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ЛГ-02-06" date="2026-10-12" start="10:50" end="12:20">
+        <topic>Синтаксические роли</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ЛГ-02-07" date="2026-10-19" start="10:50" end="12:20">
+        <topic>Сопоставление жанров</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ЛГ-02-08" date="2026-10-26" start="10:50" end="12:20">
+        <topic>Варианты перевода</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ЛГ-02-09" date="2026-11-02" start="10:50" end="12:20">
+        <topic>Разметка ошибок</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ЛГ-02-10" date="2026-11-09" start="10:50" end="12:20">
+        <topic>Проверка согласованности</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ЛГ-02-11" date="2026-11-16" start="10:50" end="12:20">
+        <topic>Подготовка словаря</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ЛГ-02-12" date="2026-11-23" start="10:50" end="12:20">
+        <topic>Представление корпуса</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ЛГ-02-13" date="2026-11-30" start="10:50" end="12:20">
+        <topic>Состав корпуса</topic>
+        <purpose>Доработка по замечаниям и проверка результата</purpose>
+      </booking>
+    </group>
+    <group code="ЛГ-03" seats="29">
+      <booking id="ЛГ-03-01" date="2026-09-07" start="13:10" end="14:40">
+        <topic>Состав корпуса</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ЛГ-03-02" date="2026-09-14" start="13:10" end="14:40">
+        <topic>Разметка слов</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ЛГ-03-03" date="2026-09-21" start="13:10" end="14:40">
+        <topic>Частотный словарь</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ЛГ-03-04" date="2026-09-28" start="13:10" end="14:40">
+        <topic>Словосочетания</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ЛГ-03-05" date="2026-10-05" start="13:10" end="14:40">
+        <topic>Морфология</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ЛГ-03-06" date="2026-10-12" start="13:10" end="14:40">
+        <topic>Синтаксические роли</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ЛГ-03-07" date="2026-10-19" start="13:10" end="14:40">
+        <topic>Сопоставление жанров</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ЛГ-03-08" date="2026-10-26" start="13:10" end="14:40">
+        <topic>Варианты перевода</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ЛГ-03-09" date="2026-11-02" start="13:10" end="14:40">
+        <topic>Разметка ошибок</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ЛГ-03-10" date="2026-11-09" start="13:10" end="14:40">
+        <topic>Проверка согласованности</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ЛГ-03-11" date="2026-11-16" start="13:10" end="14:40">
+        <topic>Подготовка словаря</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ЛГ-03-12" date="2026-11-23" start="13:10" end="14:40">
+        <topic>Представление корпуса</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ЛГ-03-13" date="2026-11-30" start="13:10" end="14:40">
+        <topic>Состав корпуса</topic>
+        <purpose>Доработка по замечаниям и проверка результата</purpose>
+      </booking>
+    </group>
+    <group code="ЛГ-04" seats="28">
+      <booking id="ЛГ-04-01" date="2026-09-07" start="15:00" end="16:30">
+        <topic>Состав корпуса</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ЛГ-04-02" date="2026-09-14" start="15:00" end="16:30">
+        <topic>Разметка слов</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ЛГ-04-03" date="2026-09-21" start="15:00" end="16:30">
+        <topic>Частотный словарь</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ЛГ-04-04" date="2026-09-28" start="15:00" end="16:30">
+        <topic>Словосочетания</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ЛГ-04-05" date="2026-10-05" start="15:00" end="16:30">
+        <topic>Морфология</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ЛГ-04-06" date="2026-10-12" start="15:00" end="16:30">
+        <topic>Синтаксические роли</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ЛГ-04-07" date="2026-10-19" start="15:00" end="16:30">
+        <topic>Сопоставление жанров</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ЛГ-04-08" date="2026-10-26" start="15:00" end="16:30">
+        <topic>Варианты перевода</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ЛГ-04-09" date="2026-11-02" start="15:00" end="16:30">
+        <topic>Разметка ошибок</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ЛГ-04-10" date="2026-11-09" start="15:00" end="16:30">
+        <topic>Проверка согласованности</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ЛГ-04-11" date="2026-11-16" start="15:00" end="16:30">
+        <topic>Подготовка словаря</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ЛГ-04-12" date="2026-11-23" start="15:00" end="16:30">
+        <topic>Представление корпуса</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ЛГ-04-13" date="2026-11-30" start="15:00" end="16:30">
+        <topic>Состав корпуса</topic>
+        <purpose>Доработка по замечаниям и проверка результата</purpose>
+      </booking>
+    </group>
+    <group code="ЛГ-05" seats="31">
+      <booking id="ЛГ-05-01" date="2026-09-08" start="09:00" end="10:30">
+        <topic>Состав корпуса</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ЛГ-05-02" date="2026-09-15" start="09:00" end="10:30">
+        <topic>Разметка слов</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ЛГ-05-03" date="2026-09-22" start="09:00" end="10:30">
+        <topic>Частотный словарь</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ЛГ-05-04" date="2026-09-29" start="09:00" end="10:30">
+        <topic>Словосочетания</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ЛГ-05-05" date="2026-10-06" start="09:00" end="10:30">
+        <topic>Морфология</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ЛГ-05-06" date="2026-10-13" start="09:00" end="10:30">
+        <topic>Синтаксические роли</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ЛГ-05-07" date="2026-10-20" start="09:00" end="10:30">
+        <topic>Сопоставление жанров</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ЛГ-05-08" date="2026-10-27" start="09:00" end="10:30">
+        <topic>Варианты перевода</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ЛГ-05-09" date="2026-11-03" start="09:00" end="10:30">
+        <topic>Разметка ошибок</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ЛГ-05-10" date="2026-11-10" start="09:00" end="10:30">
+        <topic>Проверка согласованности</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ЛГ-05-11" date="2026-11-17" start="09:00" end="10:30">
+        <topic>Подготовка словаря</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ЛГ-05-12" date="2026-11-24" start="09:00" end="10:30">
+        <topic>Представление корпуса</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ЛГ-05-13" date="2026-12-01" start="09:00" end="10:30">
+        <topic>Состав корпуса</topic>
+        <purpose>Доработка по замечаниям и проверка результата</purpose>
+      </booking>
+    </group>
+    <group code="ЛГ-06" seats="30">
+      <booking id="ЛГ-06-01" date="2026-09-08" start="10:50" end="12:20">
+        <topic>Состав корпуса</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ЛГ-06-02" date="2026-09-15" start="10:50" end="12:20">
+        <topic>Разметка слов</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ЛГ-06-03" date="2026-09-22" start="10:50" end="12:20">
+        <topic>Частотный словарь</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ЛГ-06-04" date="2026-09-29" start="10:50" end="12:20">
+        <topic>Словосочетания</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ЛГ-06-05" date="2026-10-06" start="10:50" end="12:20">
+        <topic>Морфология</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ЛГ-06-06" date="2026-10-13" start="10:50" end="12:20">
+        <topic>Синтаксические роли</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ЛГ-06-07" date="2026-10-20" start="10:50" end="12:20">
+        <topic>Сопоставление жанров</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ЛГ-06-08" date="2026-10-27" start="10:50" end="12:20">
+        <topic>Варианты перевода</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ЛГ-06-09" date="2026-11-03" start="10:50" end="12:20">
+        <topic>Разметка ошибок</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ЛГ-06-10" date="2026-11-10" start="10:50" end="12:20">
+        <topic>Проверка согласованности</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ЛГ-06-11" date="2026-11-17" start="10:50" end="12:20">
+        <topic>Подготовка словаря</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ЛГ-06-12" date="2026-11-24" start="10:50" end="12:20">
+        <topic>Представление корпуса</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ЛГ-06-13" date="2026-12-01" start="10:50" end="12:20">
+        <topic>Состав корпуса</topic>
+        <purpose>Доработка по замечаниям и проверка результата</purpose>
+      </booking>
+    </group>
+    <group code="ЛГ-07" seats="29">
+      <booking id="ЛГ-07-01" date="2026-09-08" start="13:10" end="14:40">
+        <topic>Состав корпуса</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ЛГ-07-02" date="2026-09-15" start="13:10" end="14:40">
+        <topic>Разметка слов</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ЛГ-07-03" date="2026-09-22" start="13:10" end="14:40">
+        <topic>Частотный словарь</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ЛГ-07-04" date="2026-09-29" start="13:10" end="14:40">
+        <topic>Словосочетания</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ЛГ-07-05" date="2026-10-06" start="13:10" end="14:40">
+        <topic>Морфология</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ЛГ-07-06" date="2026-10-13" start="13:10" end="14:40">
+        <topic>Синтаксические роли</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ЛГ-07-07" date="2026-10-20" start="13:10" end="14:40">
+        <topic>Сопоставление жанров</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ЛГ-07-08" date="2026-10-27" start="13:10" end="14:40">
+        <topic>Варианты перевода</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ЛГ-07-09" date="2026-11-03" start="13:10" end="14:40">
+        <topic>Разметка ошибок</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ЛГ-07-10" date="2026-11-10" start="13:10" end="14:40">
+        <topic>Проверка согласованности</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ЛГ-07-11" date="2026-11-17" start="13:10" end="14:40">
+        <topic>Подготовка словаря</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ЛГ-07-12" date="2026-11-24" start="13:10" end="14:40">
+        <topic>Представление корпуса</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ЛГ-07-13" date="2026-12-01" start="13:10" end="14:40">
+        <topic>Состав корпуса</topic>
+        <purpose>Доработка по замечаниям и проверка результата</purpose>
+      </booking>
+    </group>
+    <group code="ЛГ-08" seats="28">
+      <booking id="ЛГ-08-01" date="2026-09-08" start="15:00" end="16:30">
+        <topic>Состав корпуса</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ЛГ-08-02" date="2026-09-15" start="15:00" end="16:30">
+        <topic>Разметка слов</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ЛГ-08-03" date="2026-09-22" start="15:00" end="16:30">
+        <topic>Частотный словарь</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ЛГ-08-04" date="2026-09-29" start="15:00" end="16:30">
+        <topic>Словосочетания</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ЛГ-08-05" date="2026-10-06" start="15:00" end="16:30">
+        <topic>Морфология</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ЛГ-08-06" date="2026-10-13" start="15:00" end="16:30">
+        <topic>Синтаксические роли</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ЛГ-08-07" date="2026-10-20" start="15:00" end="16:30">
+        <topic>Сопоставление жанров</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ЛГ-08-08" date="2026-10-27" start="15:00" end="16:30">
+        <topic>Варианты перевода</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ЛГ-08-09" date="2026-11-03" start="15:00" end="16:30">
+        <topic>Разметка ошибок</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ЛГ-08-10" date="2026-11-10" start="15:00" end="16:30">
+        <topic>Проверка согласованности</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ЛГ-08-11" date="2026-11-17" start="15:00" end="16:30">
+        <topic>Подготовка словаря</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ЛГ-08-12" date="2026-11-24" start="15:00" end="16:30">
+        <topic>Представление корпуса</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ЛГ-08-13" date="2026-12-01" start="15:00" end="16:30">
+        <topic>Состав корпуса</topic>
+        <purpose>Доработка по замечаниям и проверка результата</purpose>
+      </booking>
+    </group>
+    <group code="ЛГ-09" seats="31">
+      <booking id="ЛГ-09-01" date="2026-09-09" start="09:00" end="10:30">
+        <topic>Состав корпуса</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ЛГ-09-02" date="2026-09-16" start="09:00" end="10:30">
+        <topic>Разметка слов</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ЛГ-09-03" date="2026-09-23" start="09:00" end="10:30">
+        <topic>Частотный словарь</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ЛГ-09-04" date="2026-09-30" start="09:00" end="10:30">
+        <topic>Словосочетания</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ЛГ-09-05" date="2026-10-07" start="09:00" end="10:30">
+        <topic>Морфология</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ЛГ-09-06" date="2026-10-14" start="09:00" end="10:30">
+        <topic>Синтаксические роли</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ЛГ-09-07" date="2026-10-21" start="09:00" end="10:30">
+        <topic>Сопоставление жанров</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ЛГ-09-08" date="2026-10-28" start="09:00" end="10:30">
+        <topic>Варианты перевода</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ЛГ-09-09" date="2026-11-04" start="09:00" end="10:30">
+        <topic>Разметка ошибок</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ЛГ-09-10" date="2026-11-11" start="09:00" end="10:30">
+        <topic>Проверка согласованности</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ЛГ-09-11" date="2026-11-18" start="09:00" end="10:30">
+        <topic>Подготовка словаря</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ЛГ-09-12" date="2026-11-25" start="09:00" end="10:30">
+        <topic>Представление корпуса</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ЛГ-09-13" date="2026-12-02" start="09:00" end="10:30">
+        <topic>Состав корпуса</topic>
+        <purpose>Доработка по замечаниям и проверка результата</purpose>
+      </booking>
+    </group>
+    <group code="ЛГ-10" seats="30">
+      <booking id="ЛГ-10-01" date="2026-09-09" start="10:50" end="12:20">
+        <topic>Состав корпуса</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ЛГ-10-02" date="2026-09-16" start="10:50" end="12:20">
+        <topic>Разметка слов</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ЛГ-10-03" date="2026-09-23" start="10:50" end="12:20">
+        <topic>Частотный словарь</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ЛГ-10-04" date="2026-09-30" start="10:50" end="12:20">
+        <topic>Словосочетания</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ЛГ-10-05" date="2026-10-07" start="10:50" end="12:20">
+        <topic>Морфология</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ЛГ-10-06" date="2026-10-14" start="10:50" end="12:20">
+        <topic>Синтаксические роли</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ЛГ-10-07" date="2026-10-21" start="10:50" end="12:20">
+        <topic>Сопоставление жанров</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ЛГ-10-08" date="2026-10-28" start="10:50" end="12:20">
+        <topic>Варианты перевода</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ЛГ-10-09" date="2026-11-04" start="10:50" end="12:20">
+        <topic>Разметка ошибок</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ЛГ-10-10" date="2026-11-11" start="10:50" end="12:20">
+        <topic>Проверка согласованности</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ЛГ-10-11" date="2026-11-18" start="10:50" end="12:20">
+        <topic>Подготовка словаря</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ЛГ-10-12" date="2026-11-25" start="10:50" end="12:20">
+        <topic>Представление корпуса</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ЛГ-10-13" date="2026-12-02" start="10:50" end="12:20">
+        <topic>Состав корпуса</topic>
+        <purpose>Доработка по замечаниям и проверка результата</purpose>
+      </booking>
+    </group>
+    <group code="ЛГ-11" seats="29">
+      <booking id="ЛГ-11-01" date="2026-09-09" start="13:10" end="14:40">
+        <topic>Состав корпуса</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ЛГ-11-02" date="2026-09-16" start="13:10" end="14:40">
+        <topic>Разметка слов</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ЛГ-11-03" date="2026-09-23" start="13:10" end="14:40">
+        <topic>Частотный словарь</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ЛГ-11-04" date="2026-09-30" start="13:10" end="14:40">
+        <topic>Словосочетания</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ЛГ-11-05" date="2026-10-07" start="13:10" end="14:40">
+        <topic>Морфология</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ЛГ-11-06" date="2026-10-14" start="13:10" end="14:40">
+        <topic>Синтаксические роли</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ЛГ-11-07" date="2026-10-21" start="13:10" end="14:40">
+        <topic>Сопоставление жанров</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ЛГ-11-08" date="2026-10-28" start="13:10" end="14:40">
+        <topic>Варианты перевода</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ЛГ-11-09" date="2026-11-04" start="13:10" end="14:40">
+        <topic>Разметка ошибок</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ЛГ-11-10" date="2026-11-11" start="13:10" end="14:40">
+        <topic>Проверка согласованности</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ЛГ-11-11" date="2026-11-18" start="13:10" end="14:40">
+        <topic>Подготовка словаря</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ЛГ-11-12" date="2026-11-25" start="13:10" end="14:40">
+        <topic>Представление корпуса</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ЛГ-11-13" date="2026-12-02" start="13:10" end="14:40">
+        <topic>Состав корпуса</topic>
+        <purpose>Доработка по замечаниям и проверка результата</purpose>
+      </booking>
+    </group>
+    <group code="ЛГ-12" seats="28">
+      <booking id="ЛГ-12-01" date="2026-09-09" start="15:00" end="16:30">
+        <topic>Состав корпуса</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ЛГ-12-02" date="2026-09-16" start="15:00" end="16:30">
+        <topic>Разметка слов</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ЛГ-12-03" date="2026-09-23" start="15:00" end="16:30">
+        <topic>Частотный словарь</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ЛГ-12-04" date="2026-09-30" start="15:00" end="16:30">
+        <topic>Словосочетания</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ЛГ-12-05" date="2026-10-07" start="15:00" end="16:30">
+        <topic>Морфология</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ЛГ-12-06" date="2026-10-14" start="15:00" end="16:30">
+        <topic>Синтаксические роли</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ЛГ-12-07" date="2026-10-21" start="15:00" end="16:30">
+        <topic>Сопоставление жанров</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ЛГ-12-08" date="2026-10-28" start="15:00" end="16:30">
+        <topic>Варианты перевода</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ЛГ-12-09" date="2026-11-04" start="15:00" end="16:30">
+        <topic>Разметка ошибок</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ЛГ-12-10" date="2026-11-11" start="15:00" end="16:30">
+        <topic>Проверка согласованности</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ЛГ-12-11" date="2026-11-18" start="15:00" end="16:30">
+        <topic>Подготовка словаря</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ЛГ-12-12" date="2026-11-25" start="15:00" end="16:30">
+        <topic>Представление корпуса</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ЛГ-12-13" date="2026-12-02" start="15:00" end="16:30">
+        <topic>Состав корпуса</topic>
+        <purpose>Доработка по замечаниям и проверка результата</purpose>
+      </booking>
+    </group>
+    <group code="ЛГ-13" seats="31">
+      <booking id="ЛГ-13-01" date="2026-09-10" start="09:00" end="10:30">
+        <topic>Состав корпуса</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ЛГ-13-02" date="2026-09-17" start="09:00" end="10:30">
+        <topic>Разметка слов</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ЛГ-13-03" date="2026-09-24" start="09:00" end="10:30">
+        <topic>Частотный словарь</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ЛГ-13-04" date="2026-10-01" start="09:00" end="10:30">
+        <topic>Словосочетания</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ЛГ-13-05" date="2026-10-08" start="09:00" end="10:30">
+        <topic>Морфология</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ЛГ-13-06" date="2026-10-15" start="09:00" end="10:30">
+        <topic>Синтаксические роли</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ЛГ-13-07" date="2026-10-22" start="09:00" end="10:30">
+        <topic>Сопоставление жанров</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ЛГ-13-08" date="2026-10-29" start="09:00" end="10:30">
+        <topic>Варианты перевода</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ЛГ-13-09" date="2026-11-05" start="09:00" end="10:30">
+        <topic>Разметка ошибок</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ЛГ-13-10" date="2026-11-12" start="09:00" end="10:30">
+        <topic>Проверка согласованности</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ЛГ-13-11" date="2026-11-19" start="09:00" end="10:30">
+        <topic>Подготовка словаря</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ЛГ-13-12" date="2026-11-26" start="09:00" end="10:30">
+        <topic>Представление корпуса</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ЛГ-13-13" date="2026-12-03" start="09:00" end="10:30">
+        <topic>Состав корпуса</topic>
+        <purpose>Доработка по замечаниям и проверка результата</purpose>
+      </booking>
+    </group>
+    <group code="ЛГ-14" seats="30">
+      <booking id="ЛГ-14-01" date="2026-09-10" start="10:50" end="12:20">
+        <topic>Состав корпуса</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ЛГ-14-02" date="2026-09-17" start="10:50" end="12:20">
+        <topic>Разметка слов</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ЛГ-14-03" date="2026-09-24" start="10:50" end="12:20">
+        <topic>Частотный словарь</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ЛГ-14-04" date="2026-10-01" start="10:50" end="12:20">
+        <topic>Словосочетания</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ЛГ-14-05" date="2026-10-08" start="10:50" end="12:20">
+        <topic>Морфология</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ЛГ-14-06" date="2026-10-15" start="10:50" end="12:20">
+        <topic>Синтаксические роли</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ЛГ-14-07" date="2026-10-22" start="10:50" end="12:20">
+        <topic>Сопоставление жанров</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ЛГ-14-08" date="2026-10-29" start="10:50" end="12:20">
+        <topic>Варианты перевода</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ЛГ-14-09" date="2026-11-05" start="10:50" end="12:20">
+        <topic>Разметка ошибок</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ЛГ-14-10" date="2026-11-12" start="10:50" end="12:20">
+        <topic>Проверка согласованности</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ЛГ-14-11" date="2026-11-19" start="10:50" end="12:20">
+        <topic>Подготовка словаря</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ЛГ-14-12" date="2026-11-26" start="10:50" end="12:20">
+        <topic>Представление корпуса</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ЛГ-14-13" date="2026-12-03" start="10:50" end="12:20">
+        <topic>Состав корпуса</topic>
+        <purpose>Доработка по замечаниям и проверка результата</purpose>
+      </booking>
+    </group>
+    <group code="ЛГ-15" seats="29">
+      <booking id="ЛГ-15-01" date="2026-09-10" start="13:10" end="14:40">
+        <topic>Состав корпуса</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ЛГ-15-02" date="2026-09-17" start="13:10" end="14:40">
+        <topic>Разметка слов</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ЛГ-15-03" date="2026-09-24" start="13:10" end="14:40">
+        <topic>Частотный словарь</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ЛГ-15-04" date="2026-10-01" start="13:10" end="14:40">
+        <topic>Словосочетания</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ЛГ-15-05" date="2026-10-08" start="13:10" end="14:40">
+        <topic>Морфология</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ЛГ-15-06" date="2026-10-15" start="13:10" end="14:40">
+        <topic>Синтаксические роли</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ЛГ-15-07" date="2026-10-22" start="13:10" end="14:40">
+        <topic>Сопоставление жанров</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ЛГ-15-08" date="2026-10-29" start="13:10" end="14:40">
+        <topic>Варианты перевода</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ЛГ-15-09" date="2026-11-05" start="13:10" end="14:40">
+        <topic>Разметка ошибок</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ЛГ-15-10" date="2026-11-12" start="13:10" end="14:40">
+        <topic>Проверка согласованности</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ЛГ-15-11" date="2026-11-19" start="13:10" end="14:40">
+        <topic>Подготовка словаря</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ЛГ-15-12" date="2026-11-26" start="13:10" end="14:40">
+        <topic>Представление корпуса</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ЛГ-15-13" date="2026-12-03" start="13:10" end="14:40">
+        <topic>Состав корпуса</topic>
+        <purpose>Доработка по замечаниям и проверка результата</purpose>
+      </booking>
+    </group>
+    <group code="ЛГ-16" seats="28">
+      <booking id="ЛГ-16-01" date="2026-09-10" start="15:00" end="16:30">
+        <topic>Состав корпуса</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ЛГ-16-02" date="2026-09-17" start="15:00" end="16:30">
+        <topic>Разметка слов</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ЛГ-16-03" date="2026-09-24" start="15:00" end="16:30">
+        <topic>Частотный словарь</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ЛГ-16-04" date="2026-10-01" start="15:00" end="16:30">
+        <topic>Словосочетания</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ЛГ-16-05" date="2026-10-08" start="15:00" end="16:30">
+        <topic>Морфология</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ЛГ-16-06" date="2026-10-15" start="15:00" end="16:30">
+        <topic>Синтаксические роли</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ЛГ-16-07" date="2026-10-22" start="15:00" end="16:30">
+        <topic>Сопоставление жанров</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ЛГ-16-08" date="2026-10-29" start="15:00" end="16:30">
+        <topic>Варианты перевода</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ЛГ-16-09" date="2026-11-05" start="15:00" end="16:30">
+        <topic>Разметка ошибок</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ЛГ-16-10" date="2026-11-12" start="15:00" end="16:30">
+        <topic>Проверка согласованности</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ЛГ-16-11" date="2026-11-19" start="15:00" end="16:30">
+        <topic>Подготовка словаря</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ЛГ-16-12" date="2026-11-26" start="15:00" end="16:30">
+        <topic>Представление корпуса</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ЛГ-16-13" date="2026-12-03" start="15:00" end="16:30">
+        <topic>Состав корпуса</topic>
+        <purpose>Доработка по замечаниям и проверка результата</purpose>
+      </booking>
+    </group>
+    <group code="ЛГ-17" seats="31">
+      <booking id="ЛГ-17-01" date="2026-09-11" start="09:00" end="10:30">
+        <topic>Состав корпуса</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ЛГ-17-02" date="2026-09-18" start="09:00" end="10:30">
+        <topic>Разметка слов</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ЛГ-17-03" date="2026-09-25" start="09:00" end="10:30">
+        <topic>Частотный словарь</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ЛГ-17-04" date="2026-10-02" start="09:00" end="10:30">
+        <topic>Словосочетания</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ЛГ-17-05" date="2026-10-09" start="09:00" end="10:30">
+        <topic>Морфология</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ЛГ-17-06" date="2026-10-16" start="09:00" end="10:30">
+        <topic>Синтаксические роли</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ЛГ-17-07" date="2026-10-23" start="09:00" end="10:30">
+        <topic>Сопоставление жанров</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ЛГ-17-08" date="2026-10-30" start="09:00" end="10:30">
+        <topic>Варианты перевода</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ЛГ-17-09" date="2026-11-06" start="09:00" end="10:30">
+        <topic>Разметка ошибок</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ЛГ-17-10" date="2026-11-13" start="09:00" end="10:30">
+        <topic>Проверка согласованности</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ЛГ-17-11" date="2026-11-20" start="09:00" end="10:30">
+        <topic>Подготовка словаря</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ЛГ-17-12" date="2026-11-27" start="09:00" end="10:30">
+        <topic>Представление корпуса</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ЛГ-17-13" date="2026-12-04" start="09:00" end="10:30">
+        <topic>Состав корпуса</topic>
+        <purpose>Доработка по замечаниям и проверка результата</purpose>
+      </booking>
+    </group>
+    <group code="ЛГ-18" seats="30">
+      <booking id="ЛГ-18-01" date="2026-09-11" start="10:50" end="12:20">
+        <topic>Состав корпуса</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ЛГ-18-02" date="2026-09-18" start="10:50" end="12:20">
+        <topic>Разметка слов</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ЛГ-18-03" date="2026-09-25" start="10:50" end="12:20">
+        <topic>Частотный словарь</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ЛГ-18-04" date="2026-10-02" start="10:50" end="12:20">
+        <topic>Словосочетания</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ЛГ-18-05" date="2026-10-09" start="10:50" end="12:20">
+        <topic>Морфология</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ЛГ-18-06" date="2026-10-16" start="10:50" end="12:20">
+        <topic>Синтаксические роли</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ЛГ-18-07" date="2026-10-23" start="10:50" end="12:20">
+        <topic>Сопоставление жанров</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ЛГ-18-08" date="2026-10-30" start="10:50" end="12:20">
+        <topic>Варианты перевода</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ЛГ-18-09" date="2026-11-06" start="10:50" end="12:20">
+        <topic>Разметка ошибок</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ЛГ-18-10" date="2026-11-13" start="10:50" end="12:20">
+        <topic>Проверка согласованности</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ЛГ-18-11" date="2026-11-20" start="10:50" end="12:20">
+        <topic>Подготовка словаря</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ЛГ-18-12" date="2026-11-27" start="10:50" end="12:20">
+        <topic>Представление корпуса</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ЛГ-18-13" date="2026-12-04" start="10:50" end="12:20">
+        <topic>Состав корпуса</topic>
+        <purpose>Доработка по замечаниям и проверка результата</purpose>
+      </booking>
+    </group>
+    <group code="ЛГ-19" seats="29">
+      <booking id="ЛГ-19-01" date="2026-09-11" start="13:10" end="14:40">
+        <topic>Состав корпуса</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ЛГ-19-02" date="2026-09-18" start="13:10" end="14:40">
+        <topic>Разметка слов</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ЛГ-19-03" date="2026-09-25" start="13:10" end="14:40">
+        <topic>Частотный словарь</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ЛГ-19-04" date="2026-10-02" start="13:10" end="14:40">
+        <topic>Словосочетания</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ЛГ-19-05" date="2026-10-09" start="13:10" end="14:40">
+        <topic>Морфология</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ЛГ-19-06" date="2026-10-16" start="13:10" end="14:40">
+        <topic>Синтаксические роли</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ЛГ-19-07" date="2026-10-23" start="13:10" end="14:40">
+        <topic>Сопоставление жанров</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ЛГ-19-08" date="2026-10-30" start="13:10" end="14:40">
+        <topic>Варианты перевода</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ЛГ-19-09" date="2026-11-06" start="13:10" end="14:40">
+        <topic>Разметка ошибок</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ЛГ-19-10" date="2026-11-13" start="13:10" end="14:40">
+        <topic>Проверка согласованности</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ЛГ-19-11" date="2026-11-20" start="13:10" end="14:40">
+        <topic>Подготовка словаря</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ЛГ-19-12" date="2026-11-27" start="13:10" end="14:40">
+        <topic>Представление корпуса</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ЛГ-19-13" date="2026-12-04" start="13:10" end="14:40">
+        <topic>Состав корпуса</topic>
+        <purpose>Доработка по замечаниям и проверка результата</purpose>
+      </booking>
+    </group>
+    <group code="ЛГ-20" seats="28">
+      <booking id="ЛГ-20-01" date="2026-09-11" start="15:00" end="16:30">
+        <topic>Состав корпуса</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ЛГ-20-02" date="2026-09-18" start="15:00" end="16:30">
+        <topic>Разметка слов</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ЛГ-20-03" date="2026-09-25" start="15:00" end="16:30">
+        <topic>Частотный словарь</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ЛГ-20-04" date="2026-10-02" start="15:00" end="16:30">
+        <topic>Словосочетания</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ЛГ-20-05" date="2026-10-09" start="15:00" end="16:30">
+        <topic>Морфология</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ЛГ-20-06" date="2026-10-16" start="15:00" end="16:30">
+        <topic>Синтаксические роли</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ЛГ-20-07" date="2026-10-23" start="15:00" end="16:30">
+        <topic>Сопоставление жанров</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ЛГ-20-08" date="2026-10-30" start="15:00" end="16:30">
+        <topic>Варианты перевода</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ЛГ-20-09" date="2026-11-06" start="15:00" end="16:30">
+        <topic>Разметка ошибок</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ЛГ-20-10" date="2026-11-13" start="15:00" end="16:30">
+        <topic>Проверка согласованности</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ЛГ-20-11" date="2026-11-20" start="15:00" end="16:30">
+        <topic>Подготовка словаря</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ЛГ-20-12" date="2026-11-27" start="15:00" end="16:30">
+        <topic>Представление корпуса</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ЛГ-20-13" date="2026-12-04" start="15:00" end="16:30">
+        <topic>Состав корпуса</topic>
+        <purpose>Доработка по замечаниям и проверка результата</purpose>
+      </booking>
+    </group>
+  </schedule>
+</assignment>

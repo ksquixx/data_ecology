@@ -1,0 +1,223 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+CALSCALE:GREGORIAN
+PRODID:-//University Archive//Project Review//RU
+BEGIN:VEVENT
+UID:review-management-01@archive.example
+DTSTAMP:20261207T090000Z
+DTSTART:20270125T060000Z
+DTEND:20270125T064500Z
+SUMMARY:Защита проекта — МН-01
+LOCATION:Аудитория 211
+DESCRIPTION:Направление «Менеджмент». Тема пр
+ оверки — Риски. Черновик сдать до 22.01.2027.
+END:VEVENT
+BEGIN:VEVENT
+UID:review-management-02@archive.example
+DTSTAMP:20261207T090000Z
+DTSTART:20270125T070000Z
+DTEND:20270125T074500Z
+SUMMARY:Защита проекта — МН-02
+LOCATION:Аудитория 211
+DESCRIPTION:Направление «Менеджмент». Тема пр
+ оверки — Контроль сроков. Черновик сдат
+ ь до 22.01.2027.
+END:VEVENT
+BEGIN:VEVENT
+UID:review-management-03@archive.example
+DTSTAMP:20261207T090000Z
+DTSTART:20270125T080000Z
+DTEND:20270125T084500Z
+SUMMARY:Защита проекта — МН-03
+LOCATION:Аудитория 211
+DESCRIPTION:Направление «Менеджмент». Тема пр
+ оверки — Изменения плана. Черновик сдат
+ ь до 22.01.2027.
+END:VEVENT
+BEGIN:VEVENT
+UID:review-management-04@archive.example
+DTSTAMP:20261207T090000Z
+DTSTART:20270125T090000Z
+DTEND:20270125T094500Z
+SUMMARY:Защита проекта — МН-04
+LOCATION:Аудитория 211
+DESCRIPTION:Направление «Менеджмент». Тема пр
+ оверки — Итоговый отчёт. Черновик сдать 
+ до 22.01.2027.
+END:VEVENT
+BEGIN:VEVENT
+UID:review-management-05@archive.example
+DTSTAMP:20261207T090000Z
+DTSTART:20270126T060000Z
+DTEND:20270126T064500Z
+SUMMARY:Защита проекта — МН-05
+LOCATION:Аудитория 211
+DESCRIPTION:Направление «Менеджмент». Тема пр
+ оверки — Разбор результатов проекта. Че
+ рновик сдать до 23.01.2027.
+END:VEVENT
+BEGIN:VEVENT
+UID:review-management-06@archive.example
+DTSTAMP:20261207T090000Z
+DTSTART:20270126T070000Z
+DTEND:20270126T074500Z
+SUMMARY:Защита проекта — МН-06
+LOCATION:Аудитория 211
+DESCRIPTION:Направление «Менеджмент». Тема пр
+ оверки — Цели проекта. Черновик сдать до
+  23.01.2027.
+END:VEVENT
+BEGIN:VEVENT
+UID:review-management-07@archive.example
+DTSTAMP:20261207T090000Z
+DTSTART:20270126T080000Z
+DTEND:20270126T084500Z
+SUMMARY:Защита проекта — МН-07
+LOCATION:Аудитория 211
+DESCRIPTION:Направление «Менеджмент». Тема пр
+ оверки — Границы проекта. Черновик сдат
+ ь до 23.01.2027.
+END:VEVENT
+BEGIN:VEVENT
+UID:review-management-08@archive.example
+DTSTAMP:20261207T090000Z
+DTSTART:20270126T090000Z
+DTEND:20270126T094500Z
+SUMMARY:Защита проекта — МН-08
+LOCATION:Аудитория 211
+DESCRIPTION:Направление «Менеджмент». Тема пр
+ оверки — Роли команды. Черновик сдать до
+  23.01.2027.
+END:VEVENT
+BEGIN:VEVENT
+UID:review-management-09@archive.example
+DTSTAMP:20261207T090000Z
+DTSTART:20270127T060000Z
+DTEND:20270127T064500Z
+SUMMARY:Защита проекта — МН-09
+LOCATION:Аудитория 211
+DESCRIPTION:Направление «Менеджмент». Тема пр
+ оверки — План задач. Черновик сдать до 24.
+ 01.2027.
+END:VEVENT
+BEGIN:VEVENT
+UID:review-management-10@archive.example
+DTSTAMP:20261207T090000Z
+DTSTART:20270127T070000Z
+DTEND:20270127T074500Z
+SUMMARY:Защита проекта — МН-10
+LOCATION:Аудитория 211
+DESCRIPTION:Направление «Менеджмент». Тема пр
+ оверки — Календарный график. Черновик с
+ дать до 24.01.2027.
+END:VEVENT
+BEGIN:VEVENT
+UID:review-management-11@archive.example
+DTSTAMP:20261207T090000Z
+DTSTART:20270127T080000Z
+DTEND:20270127T084500Z
+SUMMARY:Защита проекта — МН-11
+LOCATION:Аудитория 211
+DESCRIPTION:Направление «Менеджмент». Тема пр
+ оверки — Распределение ресурсов. Чернов
+ ик сдать до 24.01.2027.
+END:VEVENT
+BEGIN:VEVENT
+UID:review-management-12@archive.example
+DTSTAMP:20261207T090000Z
+DTSTART:20270127T090000Z
+DTEND:20270127T094500Z
+SUMMARY:Защита проекта — МН-12
+LOCATION:Аудитория 211
+DESCRIPTION:Направление «Менеджмент». Тема пр
+ оверки — Коммуникации. Черновик сдать д
+ о 24.01.2027.
+END:VEVENT
+BEGIN:VEVENT
+UID:review-management-13@archive.example
+DTSTAMP:20261207T090000Z
+DTSTART:20270128T060000Z
+DTEND:20270128T064500Z
+SUMMARY:Защита проекта — МН-13
+LOCATION:Аудитория 211
+DESCRIPTION:Направление «Менеджмент». Тема пр
+ оверки — Цели проекта. Черновик сдать до
+  25.01.2027.
+END:VEVENT
+BEGIN:VEVENT
+UID:review-management-14@archive.example
+DTSTAMP:20261207T090000Z
+DTSTART:20270128T070000Z
+DTEND:20270128T074500Z
+SUMMARY:Защита проекта — МН-14
+LOCATION:Аудитория 211
+DESCRIPTION:Направление «Менеджмент». Тема пр
+ оверки — Границы проекта. Черновик сдат
+ ь до 25.01.2027.
+END:VEVENT
+BEGIN:VEVENT
+UID:review-management-15@archive.example
+DTSTAMP:20261207T090000Z
+DTSTART:20270128T080000Z
+DTEND:20270128T084500Z
+SUMMARY:Защита проекта — МН-15
+LOCATION:Аудитория 211
+DESCRIPTION:Направление «Менеджмент». Тема пр
+ оверки — Роли команды. Черновик сдать до
+  25.01.2027.
+END:VEVENT
+BEGIN:VEVENT
+UID:review-management-16@archive.example
+DTSTAMP:20261207T090000Z
+DTSTART:20270128T090000Z
+DTEND:20270128T094500Z
+SUMMARY:Защита проекта — МН-16
+LOCATION:Аудитория 211
+DESCRIPTION:Направление «Менеджмент». Тема пр
+ оверки — План задач. Черновик сдать до 25.
+ 01.2027.
+END:VEVENT
+BEGIN:VEVENT
+UID:review-management-17@archive.example
+DTSTAMP:20261207T090000Z
+DTSTART:20270129T060000Z
+DTEND:20270129T064500Z
+SUMMARY:Защита проекта — МН-17
+LOCATION:Аудитория 211
+DESCRIPTION:Направление «Менеджмент». Тема пр
+ оверки — Календарный график. Черновик с
+ дать до 26.01.2027.
+END:VEVENT
+BEGIN:VEVENT
+UID:review-management-18@archive.example
+DTSTAMP:20261207T090000Z
+DTSTART:20270129T070000Z
+DTEND:20270129T074500Z
+SUMMARY:Защита проекта — МН-18
+LOCATION:Аудитория 211
+DESCRIPTION:Направление «Менеджмент». Тема пр
+ оверки — Распределение ресурсов. Чернов
+ ик сдать до 26.01.2027.
+END:VEVENT
+BEGIN:VEVENT
+UID:review-management-19@archive.example
+DTSTAMP:20261207T090000Z
+DTSTART:20270129T080000Z
+DTEND:20270129T084500Z
+SUMMARY:Защита проекта — МН-19
+LOCATION:Аудитория 211
+DESCRIPTION:Направление «Менеджмент». Тема пр
+ оверки — Коммуникации. Черновик сдать д
+ о 26.01.2027.
+END:VEVENT
+BEGIN:VEVENT
+UID:review-management-20@archive.example
+DTSTAMP:20261207T090000Z
+DTSTART:20270129T090000Z
+DTEND:20270129T094500Z
+SUMMARY:Защита проекта — МН-20
+LOCATION:Аудитория 211
+DESCRIPTION:Направление «Менеджмент». Тема пр
+ оверки — Риски. Черновик сдать до 26.01.2027.
+END:VEVENT
+END:VCALENDAR

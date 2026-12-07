@@ -1,0 +1,316 @@
+﻿relative_path,owner,simulated_last_access,test_group
+administration/old_documents/old_document_01.txt,Деканат,2024-01-02,stale_candidate
+administration/old_documents/old_document_02.txt,Учебно-методический отдел,2025-01-15,stale_candidate
+administration/old_documents/old_document_03.txt,Кафедра информатики,2024-06-08,stale_candidate
+administration/old_documents/old_document_04.txt,Архив университета,2023-09-15,stale_candidate
+administration/old_documents/old_document_05.txt,Кафедра информатики,2024-11-19,stale_candidate
+administration/old_documents/old_document_06.txt,Деканат,2025-05-05,stale_candidate
+administration/old_documents/old_document_07.txt,Кафедра информатики,2025-05-30,stale_candidate
+administration/old_documents/old_document_08.txt,Кафедра информатики,2024-05-17,stale_candidate
+administration/old_documents/old_document_09.txt,Деканат,2025-04-25,stale_candidate
+administration/old_documents/old_document_10.txt,Кафедра информатики,2023-11-29,stale_candidate
+administration/old_documents/order_12_copy.txt,Деканат,2026-09-29,duplicate
+administration/old_documents/room_register_design.tsv,Отдел учебной работы,2024-06-17,stale_candidate
+administration/old_documents/room_register_economics.tsv,Деканат,2024-07-31,stale_candidate
+administration/old_documents/room_register_engineering.tsv,Учебно-методический отдел,2024-05-15,stale_candidate
+administration/old_documents/room_register_history.tsv,Архив университета,2024-05-26,stale_candidate
+administration/old_documents/room_register_informatics.tsv,Деканат,2024-08-11,stale_candidate
+administration/old_documents/room_register_law.tsv,Деканат,2024-06-06,stale_candidate
+administration/old_documents/room_register_linguistics.tsv,Отдел учебной работы,2024-06-28,stale_candidate
+administration/old_documents/room_register_management.tsv,Отдел учебной работы,2024-04-23,stale_candidate
+administration/old_documents/room_register_mathematics.tsv,Учебно-методический отдел,2024-07-20,stale_candidate
+administration/old_documents/room_register_physics.tsv,Учебно-методический отдел,2024-07-09,stale_candidate
+administration/old_documents/room_register_psychology.tsv,Деканат,2024-05-04,stale_candidate
+administration/old_documents/room_register_statistics.tsv,Кафедра информатики,2024-04-12,stale_candidate
+administration/old_documents/room_usage_review_design.txt,Архив университета,2024-04-23,stale_candidate
+administration/old_documents/room_usage_review_economics.txt,Архив университета,2024-04-15,stale_candidate
+administration/old_documents/room_usage_review_engineering.txt,Архив университета,2024-04-07,stale_candidate
+administration/old_documents/room_usage_review_history.txt,Архив университета,2024-03-30,stale_candidate
+administration/old_documents/room_usage_review_informatics.txt,Архив университета,2024-03-22,stale_candidate
+administration/old_documents/room_usage_review_law.txt,Архив университета,2024-03-14,stale_candidate
+administration/old_documents/room_usage_review_linguistics.txt,Архив университета,2024-03-06,stale_candidate
+administration/old_documents/room_usage_review_management.txt,Архив университета,2024-02-27,stale_candidate
+administration/old_documents/room_usage_review_mathematics.txt,Архив университета,2024-02-19,stale_candidate
+administration/old_documents/room_usage_review_physics.txt,Архив университета,2024-02-11,stale_candidate
+administration/old_documents/room_usage_review_psychology.txt,Архив университета,2024-02-03,stale_candidate
+administration/old_documents/room_usage_review_statistics.txt,Архив университета,2024-01-26,stale_candidate
+administration/orders/order_01.txt,Деканат,2026-08-22,ordinary
+administration/orders/order_02.txt,Отдел учебной работы,2026-08-05,ordinary
+administration/orders/order_03.txt,Деканат,2026-10-29,ordinary
+administration/orders/order_04.txt,Кафедра информатики,2026-07-28,ordinary
+administration/orders/order_05.txt,Деканат,2026-10-24,ordinary
+administration/orders/order_12.txt,Кафедра информатики,2026-10-14,duplicate
+administration/orders/project_review_design.xml,Отдел учебной работы,2026-11-27,duplicate
+administration/orders/project_review_economics.xml,Отдел учебной работы,2026-11-26,duplicate
+administration/orders/project_review_engineering.xml,Отдел учебной работы,2026-11-25,duplicate
+administration/orders/project_review_history.xml,Отдел учебной работы,2026-11-24,duplicate
+administration/orders/project_review_informatics.xml,Отдел учебной работы,2026-11-23,ordinary
+administration/orders/project_review_law.xml,Отдел учебной работы,2026-11-22,ordinary
+administration/orders/project_review_linguistics.xml,Отдел учебной работы,2026-11-21,ordinary
+administration/orders/project_review_management.xml,Отдел учебной работы,2026-11-20,ordinary
+administration/orders/project_review_mathematics.xml,Отдел учебной работы,2026-11-19,ordinary
+administration/orders/project_review_physics.xml,Отдел учебной работы,2026-11-18,ordinary
+administration/orders/project_review_psychology.xml,Отдел учебной работы,2026-11-17,ordinary
+administration/orders/project_review_statistics.xml,Отдел учебной работы,2026-11-16,ordinary
+administration/orders/room_assignment_design.xml,Отдел учебной работы,2026-09-30,ordinary
+administration/orders/room_assignment_economics.xml,Деканат,2026-10-04,ordinary
+administration/orders/room_assignment_engineering.xml,Учебно-методический отдел,2026-09-27,ordinary
+administration/orders/room_assignment_history.xml,Архив университета,2026-09-28,ordinary
+administration/orders/room_assignment_informatics.xml,Деканат,2026-10-05,ordinary
+administration/orders/room_assignment_law.xml,Деканат,2026-09-29,ordinary
+administration/orders/room_assignment_linguistics.xml,Отдел учебной работы,2026-10-01,ordinary
+administration/orders/room_assignment_management.xml,Отдел учебной работы,2026-09-25,ordinary
+administration/orders/room_assignment_mathematics.xml,Учебно-методический отдел,2026-10-03,ordinary
+administration/orders/room_assignment_physics.xml,Учебно-методический отдел,2026-10-02,ordinary
+administration/orders/room_assignment_psychology.xml,Деканат,2026-09-26,ordinary
+administration/orders/room_assignment_statistics.xml,Кафедра информатики,2026-09-24,ordinary
+administration/regulations/consultation_rules_design.md,Отдел учебной работы,2026-08-14,ordinary
+administration/regulations/consultation_rules_economics.md,Деканат,2026-08-26,ordinary
+administration/regulations/consultation_rules_engineering.md,Учебно-методический отдел,2026-08-05,ordinary
+administration/regulations/consultation_rules_history.md,Архив университета,2026-08-08,ordinary
+administration/regulations/consultation_rules_informatics.md,Деканат,2026-08-29,ordinary
+administration/regulations/consultation_rules_law.md,Деканат,2026-08-11,ordinary
+administration/regulations/consultation_rules_linguistics.md,Отдел учебной работы,2026-08-17,ordinary
+administration/regulations/consultation_rules_management.md,Отдел учебной работы,2026-07-30,ordinary
+administration/regulations/consultation_rules_mathematics.md,Учебно-методический отдел,2026-08-23,ordinary
+administration/regulations/consultation_rules_physics.md,Учебно-методический отдел,2026-08-20,ordinary
+administration/regulations/consultation_rules_psychology.md,Деканат,2026-08-02,ordinary
+administration/regulations/consultation_rules_statistics.md,Кафедра информатики,2026-07-27,ordinary
+administration/regulations/project_submission_design.md,Учебно-методический отдел,2026-11-10,ordinary
+administration/regulations/project_submission_economics.md,Учебно-методический отдел,2026-11-09,ordinary
+administration/regulations/project_submission_engineering.md,Учебно-методический отдел,2026-11-08,ordinary
+administration/regulations/project_submission_history.md,Учебно-методический отдел,2026-11-07,ordinary
+administration/regulations/project_submission_informatics.md,Учебно-методический отдел,2026-11-06,ordinary
+administration/regulations/project_submission_law.md,Учебно-методический отдел,2026-11-05,ordinary
+administration/regulations/project_submission_linguistics.md,Учебно-методический отдел,2026-11-04,ordinary
+administration/regulations/project_submission_management.md,Учебно-методический отдел,2026-11-03,ordinary
+administration/regulations/project_submission_mathematics.md,Учебно-методический отдел,2026-11-02,ordinary
+administration/regulations/project_submission_physics.md,Учебно-методический отдел,2026-11-01,ordinary
+administration/regulations/project_submission_psychology.md,Учебно-методический отдел,2026-10-31,ordinary
+administration/regulations/project_submission_statistics.md,Учебно-методический отдел,2026-10-30,ordinary
+backups/department_report_copy.txt,Кафедра информатики,2026-09-29,duplicate
+backups/project_review_design_copy.xml,Архив университета,2026-12-04,duplicate
+backups/project_review_economics_copy.xml,Архив университета,2026-12-03,duplicate
+backups/project_review_engineering_copy.xml,Архив университета,2026-12-02,duplicate
+backups/project_review_history_copy.xml,Архив университета,2026-12-01,duplicate
+backups/report_semester_backup.txt,Учебно-методический отдел,2026-09-29,duplicate
+backups/schedule_2026_copy.txt,Учебно-методический отдел,2026-09-29,duplicate
+backups/semester_review_design_copy.txt,Отдел учебной работы,2026-10-15,duplicate
+backups/semester_review_economics_copy.txt,Деканат,2026-10-19,duplicate
+backups/semester_review_engineering_2025.txt,Учебно-методический отдел,2025-11-26,versions
+backups/semester_review_history_2025.txt,Архив университета,2025-11-27,versions
+backups/semester_review_informatics_copy.txt,Деканат,2026-10-20,duplicate
+backups/semester_review_law_2025.txt,Деканат,2025-11-28,versions
+backups/semester_review_linguistics_copy.txt,Отдел учебной работы,2026-10-16,duplicate
+backups/semester_review_management_2025.txt,Отдел учебной работы,2025-11-24,versions
+backups/semester_review_mathematics_copy.txt,Учебно-методический отдел,2026-10-18,duplicate
+backups/semester_review_physics_copy.txt,Учебно-методический отдел,2026-10-17,duplicate
+backups/semester_review_psychology_2025.txt,Деканат,2025-11-25,versions
+backups/semester_review_statistics_2025.txt,Кафедра информатики,2025-11-23,versions
+students/applications/application_01.txt,Отдел учебной работы,2026-08-19,ordinary
+students/applications/application_02.txt,Кафедра информатики,2026-11-05,ordinary
+students/applications/application_03.txt,Деканат,2026-10-08,ordinary
+students/applications/application_04.txt,Отдел учебной работы,2026-10-22,ordinary
+students/applications/application_05.txt,Отдел учебной работы,2026-08-31,ordinary
+students/applications/application_06.txt,Учебно-методический отдел,2026-08-25,ordinary
+students/applications/application_07.txt,Отдел учебной работы,2026-11-04,ordinary
+students/applications/application_08.txt,Деканат,2026-10-28,ordinary
+students/applications/application_09.txt,Архив университета,2026-10-10,ordinary
+students/applications/application_10.txt,Отдел учебной работы,2026-08-23,ordinary
+students/applications/application_11.txt,Деканат,2026-08-29,ordinary
+students/applications/application_12.txt,Архив университета,2026-08-17,ordinary
+students/applications/application_13.txt,Деканат,2026-09-16,ordinary
+students/applications/application_14.txt,Архив университета,2026-09-12,ordinary
+students/applications/application_15.txt,Отдел учебной работы,2026-10-04,ordinary
+students/applications/application_16.txt,Учебно-методический отдел,2026-10-19,ordinary
+students/applications/application_17.txt,Кафедра информатики,2026-09-26,ordinary
+students/applications/application_18.txt,Деканат,2026-10-20,ordinary
+students/applications/application_19.txt,Отдел учебной работы,2026-09-26,ordinary
+students/applications/application_20.txt,Учебно-методический отдел,2026-10-28,ordinary
+students/applications/enrollment_design.txt,Отдел учебной работы,2026-11-29,ordinary
+students/applications/enrollment_economics.txt,Деканат,2026-12-03,ordinary
+students/applications/enrollment_engineering.txt,Учебно-методический отдел,2026-11-26,ordinary
+students/applications/enrollment_history.txt,Архив университета,2026-11-27,ordinary
+students/applications/enrollment_informatics.txt,Деканат,2026-12-04,ordinary
+students/applications/enrollment_law.txt,Деканат,2026-11-28,ordinary
+students/applications/enrollment_linguistics.txt,Отдел учебной работы,2026-11-30,ordinary
+students/applications/enrollment_management.txt,Отдел учебной работы,2026-11-24,ordinary
+students/applications/enrollment_mathematics.txt,Учебно-методический отдел,2026-12-02,ordinary
+students/applications/enrollment_physics.txt,Учебно-методический отдел,2026-12-01,ordinary
+students/applications/enrollment_psychology.txt,Деканат,2026-11-25,ordinary
+students/applications/enrollment_statistics.txt,Кафедра информатики,2026-11-23,ordinary
+students/applications/form_sample.txt,Деканат,2026-10-14,duplicate
+students/reports/attendance_design.csv,Отдел учебной работы,2026-11-19,ordinary
+students/reports/attendance_economics.csv,Деканат,2026-11-27,ordinary
+students/reports/attendance_engineering.csv,Учебно-методический отдел,2026-11-13,ordinary
+students/reports/attendance_history.csv,Архив университета,2026-11-15,ordinary
+students/reports/attendance_informatics.csv,Деканат,2026-11-29,ordinary
+students/reports/attendance_law.csv,Деканат,2026-11-17,ordinary
+students/reports/attendance_linguistics.csv,Отдел учебной работы,2026-11-21,ordinary
+students/reports/attendance_management.csv,Отдел учебной работы,2026-11-09,ordinary
+students/reports/attendance_mathematics.csv,Учебно-методический отдел,2026-11-25,ordinary
+students/reports/attendance_physics.csv,Учебно-методический отдел,2026-11-23,ordinary
+students/reports/attendance_psychology.csv,Деканат,2026-11-11,ordinary
+students/reports/attendance_statistics.csv,Кафедра информатики,2026-11-07,ordinary
+students/reports/project_progress_design.txt,Отдел учебной работы,2026-11-29,ordinary
+students/reports/project_progress_economics.txt,Деканат,2026-11-28,ordinary
+students/reports/project_progress_engineering.txt,Учебно-методический отдел,2026-11-27,ordinary
+students/reports/project_progress_history.txt,Архив университета,2026-11-26,ordinary
+students/reports/project_progress_informatics.txt,Деканат,2026-11-25,ordinary
+students/reports/project_progress_law.txt,Деканат,2026-11-24,ordinary
+students/reports/project_progress_linguistics.txt,Отдел учебной работы,2026-11-23,ordinary
+students/reports/project_progress_management.txt,Отдел учебной работы,2026-11-22,ordinary
+students/reports/project_progress_mathematics.txt,Учебно-методический отдел,2026-11-21,ordinary
+students/reports/project_progress_physics.txt,Учебно-методический отдел,2026-11-20,ordinary
+students/reports/project_progress_psychology.txt,Деканат,2026-11-19,ordinary
+students/reports/project_progress_statistics.txt,Кафедра информатики,2026-11-18,ordinary
+students/reports/report_semester.txt,Кафедра информатики,2026-10-14,duplicate
+students/reports/statistics_01.csv,Учебно-методический отдел,2026-08-19,ordinary
+students/reports/statistics_02.csv,Кафедра информатики,2026-08-28,ordinary
+students/reports/statistics_03.csv,Отдел учебной работы,2026-08-25,ordinary
+students/reports/statistics_04.csv,Отдел учебной работы,2026-08-08,ordinary
+students/reports/statistics_05.csv,Архив университета,2026-08-08,ordinary
+students/schedules/consultation_design.ics,Отдел учебной работы,2026-11-30,ordinary
+students/schedules/consultation_economics.ics,Деканат,2026-12-04,ordinary
+students/schedules/consultation_engineering.ics,Учебно-методический отдел,2026-11-27,ordinary
+students/schedules/consultation_history.ics,Архив университета,2026-11-28,ordinary
+students/schedules/consultation_informatics.ics,Деканат,2026-12-05,ordinary
+students/schedules/consultation_law.ics,Деканат,2026-11-29,ordinary
+students/schedules/consultation_linguistics.ics,Отдел учебной работы,2026-12-01,ordinary
+students/schedules/consultation_management.ics,Отдел учебной работы,2026-11-25,ordinary
+students/schedules/consultation_mathematics.ics,Учебно-методический отдел,2026-12-03,ordinary
+students/schedules/consultation_physics.ics,Учебно-методический отдел,2026-12-02,ordinary
+students/schedules/consultation_psychology.ics,Деканат,2026-11-26,ordinary
+students/schedules/consultation_statistics.ics,Кафедра информатики,2026-11-24,ordinary
+students/schedules/project_review_design.ics,Отдел учебной работы,2026-12-03,ordinary
+students/schedules/project_review_economics.ics,Деканат,2026-12-02,ordinary
+students/schedules/project_review_engineering.ics,Учебно-методический отдел,2026-12-01,ordinary
+students/schedules/project_review_history.ics,Архив университета,2026-11-30,ordinary
+students/schedules/project_review_informatics.ics,Деканат,2026-11-29,ordinary
+students/schedules/project_review_law.ics,Деканат,2026-11-28,ordinary
+students/schedules/project_review_linguistics.ics,Отдел учебной работы,2026-11-27,ordinary
+students/schedules/project_review_management.ics,Отдел учебной работы,2026-11-26,ordinary
+students/schedules/project_review_mathematics.ics,Учебно-методический отдел,2026-11-25,ordinary
+students/schedules/project_review_physics.ics,Учебно-методический отдел,2026-11-24,ordinary
+students/schedules/project_review_psychology.ics,Деканат,2026-11-23,ordinary
+students/schedules/project_review_statistics.ics,Кафедра информатики,2026-11-22,ordinary
+students/schedules/schedule_2024.txt,Отдел учебной работы,2024-12-13,versions
+students/schedules/schedule_2025.txt,Архив университета,2025-11-28,versions
+students/schedules/schedule_2026.txt,Отдел учебной работы,2026-10-14,duplicate
+students/schedules/schedule_2026_version.txt,Деканат,2026-10-24,versions
+teachers/materials/config_01.json,Кафедра информатики,2026-09-30,ordinary
+teachers/materials/config_02.json,Кафедра информатики,2026-10-20,ordinary
+teachers/materials/config_03.json,Деканат,2026-09-09,ordinary
+teachers/materials/config_04.json,Отдел учебной работы,2026-09-06,ordinary
+teachers/materials/config_05.json,Архив университета,2026-10-01,ordinary
+teachers/materials/course_profile_design.json,Отдел учебной работы,2026-11-13,ordinary
+teachers/materials/course_profile_economics.json,Деканат,2026-11-17,ordinary
+teachers/materials/course_profile_engineering.json,Учебно-методический отдел,2026-11-10,ordinary
+teachers/materials/course_profile_history.json,Архив университета,2026-11-11,ordinary
+teachers/materials/course_profile_informatics.json,Деканат,2026-11-18,ordinary
+teachers/materials/course_profile_law.json,Деканат,2026-11-12,ordinary
+teachers/materials/course_profile_linguistics.json,Отдел учебной работы,2026-11-14,ordinary
+teachers/materials/course_profile_management.json,Отдел учебной работы,2026-11-08,ordinary
+teachers/materials/course_profile_mathematics.json,Учебно-методический отдел,2026-11-16,ordinary
+teachers/materials/course_profile_physics.json,Учебно-методический отдел,2026-11-15,ordinary
+teachers/materials/course_profile_psychology.json,Деканат,2026-11-09,ordinary
+teachers/materials/course_profile_statistics.json,Кафедра информатики,2026-11-07,ordinary
+teachers/materials/material_01.txt,Кафедра информатики,2026-11-05,ordinary
+teachers/materials/material_02.txt,Кафедра информатики,2026-09-18,ordinary
+teachers/materials/material_03.txt,Кафедра информатики,2026-10-04,ordinary
+teachers/materials/material_04.txt,Отдел учебной работы,2026-09-21,ordinary
+teachers/materials/material_05.txt,Учебно-методический отдел,2026-09-26,ordinary
+teachers/materials/material_06.txt,Отдел учебной работы,2026-10-08,ordinary
+teachers/materials/material_07.txt,Отдел учебной работы,2026-10-18,ordinary
+teachers/materials/material_08.txt,Кафедра информатики,2026-10-07,ordinary
+teachers/materials/material_09.txt,Архив университета,2026-09-19,ordinary
+teachers/materials/material_10.txt,Кафедра информатики,2026-09-16,ordinary
+teachers/materials/project_assignments_design.md,Отдел учебной работы,2026-11-15,ordinary
+teachers/materials/project_assignments_economics.md,Деканат,2026-11-14,ordinary
+teachers/materials/project_assignments_engineering.md,Учебно-методический отдел,2026-11-13,ordinary
+teachers/materials/project_assignments_history.md,Архив университета,2026-11-12,ordinary
+teachers/materials/project_assignments_informatics.md,Деканат,2026-11-11,ordinary
+teachers/materials/project_assignments_law.md,Деканат,2026-11-10,ordinary
+teachers/materials/project_assignments_linguistics.md,Отдел учебной работы,2026-11-09,ordinary
+teachers/materials/project_assignments_management.md,Отдел учебной работы,2026-11-08,ordinary
+teachers/materials/project_assignments_mathematics.md,Учебно-методический отдел,2026-11-07,ordinary
+teachers/materials/project_assignments_physics.md,Учебно-методический отдел,2026-11-06,ordinary
+teachers/materials/project_assignments_psychology.md,Деканат,2026-11-05,ordinary
+teachers/materials/project_assignments_statistics.md,Кафедра информатики,2026-11-04,ordinary
+teachers/materials/workshop_design.md,Отдел учебной работы,2026-11-16,ordinary
+teachers/materials/workshop_economics.md,Деканат,2026-11-20,ordinary
+teachers/materials/workshop_engineering.md,Учебно-методический отдел,2026-11-13,ordinary
+teachers/materials/workshop_history.md,Архив университета,2026-11-14,ordinary
+teachers/materials/workshop_informatics.md,Деканат,2026-11-21,ordinary
+teachers/materials/workshop_law.md,Деканат,2026-11-15,ordinary
+teachers/materials/workshop_linguistics.md,Отдел учебной работы,2026-11-17,ordinary
+teachers/materials/workshop_management.md,Отдел учебной работы,2026-11-11,ordinary
+teachers/materials/workshop_mathematics.md,Учебно-методический отдел,2026-11-19,ordinary
+teachers/materials/workshop_physics.md,Учебно-методический отдел,2026-11-18,ordinary
+teachers/materials/workshop_psychology.md,Деканат,2026-11-12,ordinary
+teachers/materials/workshop_statistics.md,Кафедра информатики,2026-11-10,ordinary
+teachers/reports/department_report.txt,Кафедра информатики,2026-10-14,duplicate
+teachers/reports/project_assessments_design.json,Отдел учебной работы,2026-11-30,ordinary
+teachers/reports/project_assessments_economics.json,Деканат,2026-11-29,ordinary
+teachers/reports/project_assessments_engineering.json,Учебно-методический отдел,2026-11-28,ordinary
+teachers/reports/project_assessments_history.json,Архив университета,2026-11-27,ordinary
+teachers/reports/project_assessments_informatics.json,Деканат,2026-11-26,ordinary
+teachers/reports/project_assessments_law.json,Деканат,2026-11-25,ordinary
+teachers/reports/project_assessments_linguistics.json,Отдел учебной работы,2026-11-24,ordinary
+teachers/reports/project_assessments_management.json,Отдел учебной работы,2026-11-23,ordinary
+teachers/reports/project_assessments_mathematics.json,Учебно-методический отдел,2026-11-22,ordinary
+teachers/reports/project_assessments_physics.json,Учебно-методический отдел,2026-11-21,ordinary
+teachers/reports/project_assessments_psychology.json,Деканат,2026-11-20,ordinary
+teachers/reports/project_assessments_statistics.json,Кафедра информатики,2026-11-19,ordinary
+teachers/reports/semester_review_design.txt,Отдел учебной работы,2026-10-30,duplicate
+teachers/reports/semester_review_economics.txt,Деканат,2026-11-03,duplicate
+teachers/reports/semester_review_engineering.txt,Учебно-методический отдел,2026-10-27,ordinary
+teachers/reports/semester_review_history.txt,Архив университета,2026-10-28,ordinary
+teachers/reports/semester_review_informatics.txt,Деканат,2026-11-04,duplicate
+teachers/reports/semester_review_law.txt,Деканат,2026-10-29,ordinary
+teachers/reports/semester_review_linguistics.txt,Отдел учебной работы,2026-10-31,duplicate
+teachers/reports/semester_review_management.txt,Отдел учебной работы,2026-10-25,ordinary
+teachers/reports/semester_review_mathematics.txt,Учебно-методический отдел,2026-11-02,duplicate
+teachers/reports/semester_review_physics.txt,Учебно-методический отдел,2026-11-01,duplicate
+teachers/reports/semester_review_psychology.txt,Деканат,2026-10-26,ordinary
+teachers/reports/semester_review_statistics.txt,Кафедра информатики,2026-10-24,ordinary
+temporary/draft_design.tmp,Отдел учебной работы,2026-11-16,temporary
+temporary/draft_economics.tmp,Деканат,2026-11-24,temporary
+temporary/draft_engineering.tmp,Учебно-методический отдел,2026-11-10,temporary
+temporary/draft_history.tmp,Архив университета,2026-11-12,temporary
+temporary/draft_informatics.tmp,Деканат,2026-11-26,temporary
+temporary/draft_law.tmp,Деканат,2026-11-14,temporary
+temporary/draft_linguistics.tmp,Отдел учебной работы,2026-11-18,temporary
+temporary/draft_management.tmp,Отдел учебной работы,2026-11-06,temporary
+temporary/draft_mathematics.tmp,Учебно-методический отдел,2026-11-22,temporary
+temporary/draft_physics.tmp,Учебно-методический отдел,2026-11-20,temporary
+temporary/draft_project_review_design.tmp,Отдел учебной работы,2026-11-27,temporary
+temporary/draft_project_review_economics.tmp,Деканат,2026-11-25,temporary
+temporary/draft_project_review_engineering.tmp,Учебно-методический отдел,2026-11-23,temporary
+temporary/draft_project_review_history.tmp,Архив университета,2026-11-21,temporary
+temporary/draft_project_review_informatics.tmp,Деканат,2026-11-19,temporary
+temporary/draft_project_review_law.tmp,Деканат,2026-11-17,temporary
+temporary/draft_project_review_linguistics.tmp,Отдел учебной работы,2026-11-15,temporary
+temporary/draft_project_review_management.tmp,Отдел учебной работы,2026-11-13,temporary
+temporary/draft_project_review_mathematics.tmp,Учебно-методический отдел,2026-11-11,temporary
+temporary/draft_project_review_physics.tmp,Учебно-методический отдел,2026-11-09,temporary
+temporary/draft_project_review_psychology.tmp,Деканат,2026-11-07,temporary
+temporary/draft_project_review_statistics.tmp,Кафедра информатики,2026-11-05,temporary
+temporary/draft_psychology.tmp,Деканат,2026-11-08,temporary
+temporary/draft_statistics.tmp,Кафедра информатики,2026-11-04,temporary
+temporary/empty_file_01.txt,Учебно-методический отдел,2026-08-14,empty
+temporary/empty_file_02.txt,Отдел учебной работы,2024-06-17,empty
+temporary/empty_file_03.txt,Деканат,2025-02-11,empty
+temporary/empty_file_04.txt,Учебно-методический отдел,2025-03-15,empty
+temporary/empty_file_05.txt,Учебно-методический отдел,2025-10-21,empty
+temporary/form_sample_copy.txt,Кафедра информатики,2026-09-29,duplicate
+temporary/system_01.log,Кафедра информатики,2026-09-05,temporary
+temporary/system_02.log,Архив университета,2026-08-09,temporary
+temporary/system_03.log,Архив университета,2026-09-19,temporary
+temporary/system_04.log,Кафедра информатики,2026-09-22,temporary
+temporary/system_05.log,Деканат,2026-10-15,temporary
+temporary/temp_file_01.tmp,Учебно-методический отдел,2026-11-06,temporary
+temporary/temp_file_02.tmp,Учебно-методический отдел,2026-10-31,temporary
+temporary/temp_file_03.tmp,Кафедра информатики,2026-11-08,temporary
+temporary/temp_file_04.tmp,Деканат,2026-11-08,temporary
+temporary/temp_file_05.tmp,Архив университета,2026-10-20,temporary

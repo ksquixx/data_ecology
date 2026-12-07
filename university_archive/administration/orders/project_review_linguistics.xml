@@ -1,0 +1,167 @@
+<?xml version='1.0' encoding='utf-8'?>
+<reviewOrder department="Лингвистика" academicYear="2026/27">
+  <purpose>Проверка результатов проекта «анализ учебного корпуса текстов»</purpose>
+  <room>205</room>
+  <agenda>
+    <review id="review-linguistics-01" group="ЛГ-01" date="2027-01-25" startUtc="06:00" endUtc="06:45">
+      <focus>Сопоставление жанров</focus>
+      <criterion name="Постановка задачи" maxScore="15">Описать исходные условия, цель и критерий готовности.</criterion>
+      <criterion name="Метод работы" maxScore="25">Показать ход решения, исходные материалы и распределение обязанностей.</criterion>
+      <criterion name="Проверка результата" maxScore="30">Привести примеры проверок и объяснить выявленные ограничения.</criterion>
+      <criterion name="Документирование" maxScore="20">Оформить результаты так, чтобы их могла проверить другая группа.</criterion>
+      <criterion name="Ответы на вопросы" maxScore="10">Подготовить пояснения к спорным решениям и вариантам доработки.</criterion>
+    </review>
+    <review id="review-linguistics-02" group="ЛГ-02" date="2027-01-25" startUtc="07:00" endUtc="07:45">
+      <focus>Варианты перевода</focus>
+      <criterion name="Постановка задачи" maxScore="15">Описать исходные условия, цель и критерий готовности.</criterion>
+      <criterion name="Метод работы" maxScore="25">Показать ход решения, исходные материалы и распределение обязанностей.</criterion>
+      <criterion name="Проверка результата" maxScore="30">Привести примеры проверок и объяснить выявленные ограничения.</criterion>
+      <criterion name="Документирование" maxScore="20">Оформить результаты так, чтобы их могла проверить другая группа.</criterion>
+      <criterion name="Ответы на вопросы" maxScore="10">Подготовить пояснения к спорным решениям и вариантам доработки.</criterion>
+    </review>
+    <review id="review-linguistics-03" group="ЛГ-03" date="2027-01-25" startUtc="08:00" endUtc="08:45">
+      <focus>Разметка ошибок</focus>
+      <criterion name="Постановка задачи" maxScore="15">Описать исходные условия, цель и критерий готовности.</criterion>
+      <criterion name="Метод работы" maxScore="25">Показать ход решения, исходные материалы и распределение обязанностей.</criterion>
+      <criterion name="Проверка результата" maxScore="30">Привести примеры проверок и объяснить выявленные ограничения.</criterion>
+      <criterion name="Документирование" maxScore="20">Оформить результаты так, чтобы их могла проверить другая группа.</criterion>
+      <criterion name="Ответы на вопросы" maxScore="10">Подготовить пояснения к спорным решениям и вариантам доработки.</criterion>
+    </review>
+    <review id="review-linguistics-04" group="ЛГ-04" date="2027-01-25" startUtc="09:00" endUtc="09:45">
+      <focus>Проверка согласованности</focus>
+      <criterion name="Постановка задачи" maxScore="15">Описать исходные условия, цель и критерий готовности.</criterion>
+      <criterion name="Метод работы" maxScore="25">Показать ход решения, исходные материалы и распределение обязанностей.</criterion>
+      <criterion name="Проверка результата" maxScore="30">Привести примеры проверок и объяснить выявленные ограничения.</criterion>
+      <criterion name="Документирование" maxScore="20">Оформить результаты так, чтобы их могла проверить другая группа.</criterion>
+      <criterion name="Ответы на вопросы" maxScore="10">Подготовить пояснения к спорным решениям и вариантам доработки.</criterion>
+    </review>
+    <review id="review-linguistics-05" group="ЛГ-05" date="2027-01-26" startUtc="06:00" endUtc="06:45">
+      <focus>Подготовка словаря</focus>
+      <criterion name="Постановка задачи" maxScore="15">Описать исходные условия, цель и критерий готовности.</criterion>
+      <criterion name="Метод работы" maxScore="25">Показать ход решения, исходные материалы и распределение обязанностей.</criterion>
+      <criterion name="Проверка результата" maxScore="30">Привести примеры проверок и объяснить выявленные ограничения.</criterion>
+      <criterion name="Документирование" maxScore="20">Оформить результаты так, чтобы их могла проверить другая группа.</criterion>
+      <criterion name="Ответы на вопросы" maxScore="10">Подготовить пояснения к спорным решениям и вариантам доработки.</criterion>
+    </review>
+    <review id="review-linguistics-06" group="ЛГ-06" date="2027-01-26" startUtc="07:00" endUtc="07:45">
+      <focus>Представление корпуса</focus>
+      <criterion name="Постановка задачи" maxScore="15">Описать исходные условия, цель и критерий готовности.</criterion>
+      <criterion name="Метод работы" maxScore="25">Показать ход решения, исходные материалы и распределение обязанностей.</criterion>
+      <criterion name="Проверка результата" maxScore="30">Привести примеры проверок и объяснить выявленные ограничения.</criterion>
+      <criterion name="Документирование" maxScore="20">Оформить результаты так, чтобы их могла проверить другая группа.</criterion>
+      <criterion name="Ответы на вопросы" maxScore="10">Подготовить пояснения к спорным решениям и вариантам доработки.</criterion>
+    </review>
+    <review id="review-linguistics-07" group="ЛГ-07" date="2027-01-26" startUtc="08:00" endUtc="08:45">
+      <focus>Состав корпуса</focus>
+      <criterion name="Постановка задачи" maxScore="15">Описать исходные условия, цель и критерий готовности.</criterion>
+      <criterion name="Метод работы" maxScore="25">Показать ход решения, исходные материалы и распределение обязанностей.</criterion>
+      <criterion name="Проверка результата" maxScore="30">Привести примеры проверок и объяснить выявленные ограничения.</criterion>
+      <criterion name="Документирование" maxScore="20">Оформить результаты так, чтобы их могла проверить другая группа.</criterion>
+      <criterion name="Ответы на вопросы" maxScore="10">Подготовить пояснения к спорным решениям и вариантам доработки.</criterion>
+    </review>
+    <review id="review-linguistics-08" group="ЛГ-08" date="2027-01-26" startUtc="09:00" endUtc="09:45">
+      <focus>Состав корпуса</focus>
+      <criterion name="Постановка задачи" maxScore="15">Описать исходные условия, цель и критерий готовности.</criterion>
+      <criterion name="Метод работы" maxScore="25">Показать ход решения, исходные материалы и распределение обязанностей.</criterion>
+      <criterion name="Проверка результата" maxScore="30">Привести примеры проверок и объяснить выявленные ограничения.</criterion>
+      <criterion name="Документирование" maxScore="20">Оформить результаты так, чтобы их могла проверить другая группа.</criterion>
+      <criterion name="Ответы на вопросы" maxScore="10">Подготовить пояснения к спорным решениям и вариантам доработки.</criterion>
+    </review>
+    <review id="review-linguistics-09" group="ЛГ-09" date="2027-01-27" startUtc="06:00" endUtc="06:45">
+      <focus>Разметка слов</focus>
+      <criterion name="Постановка задачи" maxScore="15">Описать исходные условия, цель и критерий готовности.</criterion>
+      <criterion name="Метод работы" maxScore="25">Показать ход решения, исходные материалы и распределение обязанностей.</criterion>
+      <criterion name="Проверка результата" maxScore="30">Привести примеры проверок и объяснить выявленные ограничения.</criterion>
+      <criterion name="Документирование" maxScore="20">Оформить результаты так, чтобы их могла проверить другая группа.</criterion>
+      <criterion name="Ответы на вопросы" maxScore="10">Подготовить пояснения к спорным решениям и вариантам доработки.</criterion>
+    </review>
+    <review id="review-linguistics-10" group="ЛГ-10" date="2027-01-27" startUtc="07:00" endUtc="07:45">
+      <focus>Частотный словарь</focus>
+      <criterion name="Постановка задачи" maxScore="15">Описать исходные условия, цель и критерий готовности.</criterion>
+      <criterion name="Метод работы" maxScore="25">Показать ход решения, исходные материалы и распределение обязанностей.</criterion>
+      <criterion name="Проверка результата" maxScore="30">Привести примеры проверок и объяснить выявленные ограничения.</criterion>
+      <criterion name="Документирование" maxScore="20">Оформить результаты так, чтобы их могла проверить другая группа.</criterion>
+      <criterion name="Ответы на вопросы" maxScore="10">Подготовить пояснения к спорным решениям и вариантам доработки.</criterion>
+    </review>
+    <review id="review-linguistics-11" group="ЛГ-11" date="2027-01-27" startUtc="08:00" endUtc="08:45">
+      <focus>Словосочетания</focus>
+      <criterion name="Постановка задачи" maxScore="15">Описать исходные условия, цель и критерий готовности.</criterion>
+      <criterion name="Метод работы" maxScore="25">Показать ход решения, исходные материалы и распределение обязанностей.</criterion>
+      <criterion name="Проверка результата" maxScore="30">Привести примеры проверок и объяснить выявленные ограничения.</criterion>
+      <criterion name="Документирование" maxScore="20">Оформить результаты так, чтобы их могла проверить другая группа.</criterion>
+      <criterion name="Ответы на вопросы" maxScore="10">Подготовить пояснения к спорным решениям и вариантам доработки.</criterion>
+    </review>
+    <review id="review-linguistics-12" group="ЛГ-12" date="2027-01-27" startUtc="09:00" endUtc="09:45">
+      <focus>Морфология</focus>
+      <criterion name="Постановка задачи" maxScore="15">Описать исходные условия, цель и критерий готовности.</criterion>
+      <criterion name="Метод работы" maxScore="25">Показать ход решения, исходные материалы и распределение обязанностей.</criterion>
+      <criterion name="Проверка результата" maxScore="30">Привести примеры проверок и объяснить выявленные ограничения.</criterion>
+      <criterion name="Документирование" maxScore="20">Оформить результаты так, чтобы их могла проверить другая группа.</criterion>
+      <criterion name="Ответы на вопросы" maxScore="10">Подготовить пояснения к спорным решениям и вариантам доработки.</criterion>
+    </review>
+    <review id="review-linguistics-13" group="ЛГ-13" date="2027-01-28" startUtc="06:00" endUtc="06:45">
+      <focus>Синтаксические роли</focus>
+      <criterion name="Постановка задачи" maxScore="15">Описать исходные условия, цель и критерий готовности.</criterion>
+      <criterion name="Метод работы" maxScore="25">Показать ход решения, исходные материалы и распределение обязанностей.</criterion>
+      <criterion name="Проверка результата" maxScore="30">Привести примеры проверок и объяснить выявленные ограничения.</criterion>
+      <criterion name="Документирование" maxScore="20">Оформить результаты так, чтобы их могла проверить другая группа.</criterion>
+      <criterion name="Ответы на вопросы" maxScore="10">Подготовить пояснения к спорным решениям и вариантам доработки.</criterion>
+    </review>
+    <review id="review-linguistics-14" group="ЛГ-14" date="2027-01-28" startUtc="07:00" endUtc="07:45">
+      <focus>Сопоставление жанров</focus>
+      <criterion name="Постановка задачи" maxScore="15">Описать исходные условия, цель и критерий готовности.</criterion>
+      <criterion name="Метод работы" maxScore="25">Показать ход решения, исходные материалы и распределение обязанностей.</criterion>
+      <criterion name="Проверка результата" maxScore="30">Привести примеры проверок и объяснить выявленные ограничения.</criterion>
+      <criterion name="Документирование" maxScore="20">Оформить результаты так, чтобы их могла проверить другая группа.</criterion>
+      <criterion name="Ответы на вопросы" maxScore="10">Подготовить пояснения к спорным решениям и вариантам доработки.</criterion>
+    </review>
+    <review id="review-linguistics-15" group="ЛГ-15" date="2027-01-28" startUtc="08:00" endUtc="08:45">
+      <focus>Варианты перевода</focus>
+      <criterion name="Постановка задачи" maxScore="15">Описать исходные условия, цель и критерий готовности.</criterion>
+      <criterion name="Метод работы" maxScore="25">Показать ход решения, исходные материалы и распределение обязанностей.</criterion>
+      <criterion name="Проверка результата" maxScore="30">Привести примеры проверок и объяснить выявленные ограничения.</criterion>
+      <criterion name="Документирование" maxScore="20">Оформить результаты так, чтобы их могла проверить другая группа.</criterion>
+      <criterion name="Ответы на вопросы" maxScore="10">Подготовить пояснения к спорным решениям и вариантам доработки.</criterion>
+    </review>
+    <review id="review-linguistics-16" group="ЛГ-16" date="2027-01-28" startUtc="09:00" endUtc="09:45">
+      <focus>Разметка ошибок</focus>
+      <criterion name="Постановка задачи" maxScore="15">Описать исходные условия, цель и критерий готовности.</criterion>
+      <criterion name="Метод работы" maxScore="25">Показать ход решения, исходные материалы и распределение обязанностей.</criterion>
+      <criterion name="Проверка результата" maxScore="30">Привести примеры проверок и объяснить выявленные ограничения.</criterion>
+      <criterion name="Документирование" maxScore="20">Оформить результаты так, чтобы их могла проверить другая группа.</criterion>
+      <criterion name="Ответы на вопросы" maxScore="10">Подготовить пояснения к спорным решениям и вариантам доработки.</criterion>
+    </review>
+    <review id="review-linguistics-17" group="ЛГ-17" date="2027-01-29" startUtc="06:00" endUtc="06:45">
+      <focus>Проверка согласованности</focus>
+      <criterion name="Постановка задачи" maxScore="15">Описать исходные условия, цель и критерий готовности.</criterion>
+      <criterion name="Метод работы" maxScore="25">Показать ход решения, исходные материалы и распределение обязанностей.</criterion>
+      <criterion name="Проверка результата" maxScore="30">Привести примеры проверок и объяснить выявленные ограничения.</criterion>
+      <criterion name="Документирование" maxScore="20">Оформить результаты так, чтобы их могла проверить другая группа.</criterion>
+      <criterion name="Ответы на вопросы" maxScore="10">Подготовить пояснения к спорным решениям и вариантам доработки.</criterion>
+    </review>
+    <review id="review-linguistics-18" group="ЛГ-18" date="2027-01-29" startUtc="07:00" endUtc="07:45">
+      <focus>Подготовка словаря</focus>
+      <criterion name="Постановка задачи" maxScore="15">Описать исходные условия, цель и критерий готовности.</criterion>
+      <criterion name="Метод работы" maxScore="25">Показать ход решения, исходные материалы и распределение обязанностей.</criterion>
+      <criterion name="Проверка результата" maxScore="30">Привести примеры проверок и объяснить выявленные ограничения.</criterion>
+      <criterion name="Документирование" maxScore="20">Оформить результаты так, чтобы их могла проверить другая группа.</criterion>
+      <criterion name="Ответы на вопросы" maxScore="10">Подготовить пояснения к спорным решениям и вариантам доработки.</criterion>
+    </review>
+    <review id="review-linguistics-19" group="ЛГ-19" date="2027-01-29" startUtc="08:00" endUtc="08:45">
+      <focus>Представление корпуса</focus>
+      <criterion name="Постановка задачи" maxScore="15">Описать исходные условия, цель и критерий готовности.</criterion>
+      <criterion name="Метод работы" maxScore="25">Показать ход решения, исходные материалы и распределение обязанностей.</criterion>
+      <criterion name="Проверка результата" maxScore="30">Привести примеры проверок и объяснить выявленные ограничения.</criterion>
+      <criterion name="Документирование" maxScore="20">Оформить результаты так, чтобы их могла проверить другая группа.</criterion>
+      <criterion name="Ответы на вопросы" maxScore="10">Подготовить пояснения к спорным решениям и вариантам доработки.</criterion>
+    </review>
+    <review id="review-linguistics-20" group="ЛГ-20" date="2027-01-29" startUtc="09:00" endUtc="09:45">
+      <focus>Состав корпуса</focus>
+      <criterion name="Постановка задачи" maxScore="15">Описать исходные условия, цель и критерий готовности.</criterion>
+      <criterion name="Метод работы" maxScore="25">Показать ход решения, исходные материалы и распределение обязанностей.</criterion>
+      <criterion name="Проверка результата" maxScore="30">Привести примеры проверок и объяснить выявленные ограничения.</criterion>
+      <criterion name="Документирование" maxScore="20">Оформить результаты так, чтобы их могла проверить другая группа.</criterion>
+      <criterion name="Ответы на вопросы" maxScore="10">Подготовить пояснения к спорным решениям и вариантам доработки.</criterion>
+    </review>
+  </agenda>
+</reviewOrder>

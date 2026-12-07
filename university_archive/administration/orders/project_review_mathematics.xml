@@ -1,0 +1,167 @@
+<?xml version='1.0' encoding='utf-8'?>
+<reviewOrder department="Математика" academicYear="2026/27">
+  <purpose>Проверка результатов проекта «решение прикладных задач методами линейной алгебры»</purpose>
+  <room>203</room>
+  <agenda>
+    <review id="review-mathematics-01" group="МТ-01" date="2027-01-25" startUtc="06:00" endUtc="06:45">
+      <focus>Проекции</focus>
+      <criterion name="Постановка задачи" maxScore="15">Описать исходные условия, цель и критерий готовности.</criterion>
+      <criterion name="Метод работы" maxScore="25">Показать ход решения, исходные материалы и распределение обязанностей.</criterion>
+      <criterion name="Проверка результата" maxScore="30">Привести примеры проверок и объяснить выявленные ограничения.</criterion>
+      <criterion name="Документирование" maxScore="20">Оформить результаты так, чтобы их могла проверить другая группа.</criterion>
+      <criterion name="Ответы на вопросы" maxScore="10">Подготовить пояснения к спорным решениям и вариантам доработки.</criterion>
+    </review>
+    <review id="review-mathematics-02" group="МТ-02" date="2027-01-25" startUtc="07:00" endUtc="07:45">
+      <focus>Метод наименьших квадратов</focus>
+      <criterion name="Постановка задачи" maxScore="15">Описать исходные условия, цель и критерий готовности.</criterion>
+      <criterion name="Метод работы" maxScore="25">Показать ход решения, исходные материалы и распределение обязанностей.</criterion>
+      <criterion name="Проверка результата" maxScore="30">Привести примеры проверок и объяснить выявленные ограничения.</criterion>
+      <criterion name="Документирование" maxScore="20">Оформить результаты так, чтобы их могла проверить другая группа.</criterion>
+      <criterion name="Ответы на вопросы" maxScore="10">Подготовить пояснения к спорным решениям и вариантам доработки.</criterion>
+    </review>
+    <review id="review-mathematics-03" group="МТ-03" date="2027-01-25" startUtc="08:00" endUtc="08:45">
+      <focus>Проверка вычислений</focus>
+      <criterion name="Постановка задачи" maxScore="15">Описать исходные условия, цель и критерий готовности.</criterion>
+      <criterion name="Метод работы" maxScore="25">Показать ход решения, исходные материалы и распределение обязанностей.</criterion>
+      <criterion name="Проверка результата" maxScore="30">Привести примеры проверок и объяснить выявленные ограничения.</criterion>
+      <criterion name="Документирование" maxScore="20">Оформить результаты так, чтобы их могла проверить другая группа.</criterion>
+      <criterion name="Ответы на вопросы" maxScore="10">Подготовить пояснения к спорным решениям и вариантам доработки.</criterion>
+    </review>
+    <review id="review-mathematics-04" group="МТ-04" date="2027-01-25" startUtc="09:00" endUtc="09:45">
+      <focus>Матрицы</focus>
+      <criterion name="Постановка задачи" maxScore="15">Описать исходные условия, цель и критерий готовности.</criterion>
+      <criterion name="Метод работы" maxScore="25">Показать ход решения, исходные материалы и распределение обязанностей.</criterion>
+      <criterion name="Проверка результата" maxScore="30">Привести примеры проверок и объяснить выявленные ограничения.</criterion>
+      <criterion name="Документирование" maxScore="20">Оформить результаты так, чтобы их могла проверить другая группа.</criterion>
+      <criterion name="Ответы на вопросы" maxScore="10">Подготовить пояснения к спорным решениям и вариантам доработки.</criterion>
+    </review>
+    <review id="review-mathematics-05" group="МТ-05" date="2027-01-26" startUtc="06:00" endUtc="06:45">
+      <focus>Ранг</focus>
+      <criterion name="Постановка задачи" maxScore="15">Описать исходные условия, цель и критерий готовности.</criterion>
+      <criterion name="Метод работы" maxScore="25">Показать ход решения, исходные материалы и распределение обязанностей.</criterion>
+      <criterion name="Проверка результата" maxScore="30">Привести примеры проверок и объяснить выявленные ограничения.</criterion>
+      <criterion name="Документирование" maxScore="20">Оформить результаты так, чтобы их могла проверить другая группа.</criterion>
+      <criterion name="Ответы на вопросы" maxScore="10">Подготовить пояснения к спорным решениям и вариантам доработки.</criterion>
+    </review>
+    <review id="review-mathematics-06" group="МТ-06" date="2027-01-26" startUtc="07:00" endUtc="07:45">
+      <focus>Определители</focus>
+      <criterion name="Постановка задачи" maxScore="15">Описать исходные условия, цель и критерий готовности.</criterion>
+      <criterion name="Метод работы" maxScore="25">Показать ход решения, исходные материалы и распределение обязанностей.</criterion>
+      <criterion name="Проверка результата" maxScore="30">Привести примеры проверок и объяснить выявленные ограничения.</criterion>
+      <criterion name="Документирование" maxScore="20">Оформить результаты так, чтобы их могла проверить другая группа.</criterion>
+      <criterion name="Ответы на вопросы" maxScore="10">Подготовить пояснения к спорным решениям и вариантам доработки.</criterion>
+    </review>
+    <review id="review-mathematics-07" group="МТ-07" date="2027-01-26" startUtc="08:00" endUtc="08:45">
+      <focus>Системы уравнений</focus>
+      <criterion name="Постановка задачи" maxScore="15">Описать исходные условия, цель и критерий готовности.</criterion>
+      <criterion name="Метод работы" maxScore="25">Показать ход решения, исходные материалы и распределение обязанностей.</criterion>
+      <criterion name="Проверка результата" maxScore="30">Привести примеры проверок и объяснить выявленные ограничения.</criterion>
+      <criterion name="Документирование" maxScore="20">Оформить результаты так, чтобы их могла проверить другая группа.</criterion>
+      <criterion name="Ответы на вопросы" maxScore="10">Подготовить пояснения к спорным решениям и вариантам доработки.</criterion>
+    </review>
+    <review id="review-mathematics-08" group="МТ-08" date="2027-01-26" startUtc="09:00" endUtc="09:45">
+      <focus>Пространства</focus>
+      <criterion name="Постановка задачи" maxScore="15">Описать исходные условия, цель и критерий готовности.</criterion>
+      <criterion name="Метод работы" maxScore="25">Показать ход решения, исходные материалы и распределение обязанностей.</criterion>
+      <criterion name="Проверка результата" maxScore="30">Привести примеры проверок и объяснить выявленные ограничения.</criterion>
+      <criterion name="Документирование" maxScore="20">Оформить результаты так, чтобы их могла проверить другая группа.</criterion>
+      <criterion name="Ответы на вопросы" maxScore="10">Подготовить пояснения к спорным решениям и вариантам доработки.</criterion>
+    </review>
+    <review id="review-mathematics-09" group="МТ-09" date="2027-01-27" startUtc="06:00" endUtc="06:45">
+      <focus>Базисы</focus>
+      <criterion name="Постановка задачи" maxScore="15">Описать исходные условия, цель и критерий готовности.</criterion>
+      <criterion name="Метод работы" maxScore="25">Показать ход решения, исходные материалы и распределение обязанностей.</criterion>
+      <criterion name="Проверка результата" maxScore="30">Привести примеры проверок и объяснить выявленные ограничения.</criterion>
+      <criterion name="Документирование" maxScore="20">Оформить результаты так, чтобы их могла проверить другая группа.</criterion>
+      <criterion name="Ответы на вопросы" maxScore="10">Подготовить пояснения к спорным решениям и вариантам доработки.</criterion>
+    </review>
+    <review id="review-mathematics-10" group="МТ-10" date="2027-01-27" startUtc="07:00" endUtc="07:45">
+      <focus>Линейные отображения</focus>
+      <criterion name="Постановка задачи" maxScore="15">Описать исходные условия, цель и критерий готовности.</criterion>
+      <criterion name="Метод работы" maxScore="25">Показать ход решения, исходные материалы и распределение обязанностей.</criterion>
+      <criterion name="Проверка результата" maxScore="30">Привести примеры проверок и объяснить выявленные ограничения.</criterion>
+      <criterion name="Документирование" maxScore="20">Оформить результаты так, чтобы их могла проверить другая группа.</criterion>
+      <criterion name="Ответы на вопросы" maxScore="10">Подготовить пояснения к спорным решениям и вариантам доработки.</criterion>
+    </review>
+    <review id="review-mathematics-11" group="МТ-11" date="2027-01-27" startUtc="08:00" endUtc="08:45">
+      <focus>Собственные значения</focus>
+      <criterion name="Постановка задачи" maxScore="15">Описать исходные условия, цель и критерий готовности.</criterion>
+      <criterion name="Метод работы" maxScore="25">Показать ход решения, исходные материалы и распределение обязанностей.</criterion>
+      <criterion name="Проверка результата" maxScore="30">Привести примеры проверок и объяснить выявленные ограничения.</criterion>
+      <criterion name="Документирование" maxScore="20">Оформить результаты так, чтобы их могла проверить другая группа.</criterion>
+      <criterion name="Ответы на вопросы" maxScore="10">Подготовить пояснения к спорным решениям и вариантам доработки.</criterion>
+    </review>
+    <review id="review-mathematics-12" group="МТ-12" date="2027-01-27" startUtc="09:00" endUtc="09:45">
+      <focus>Проекции</focus>
+      <criterion name="Постановка задачи" maxScore="15">Описать исходные условия, цель и критерий готовности.</criterion>
+      <criterion name="Метод работы" maxScore="25">Показать ход решения, исходные материалы и распределение обязанностей.</criterion>
+      <criterion name="Проверка результата" maxScore="30">Привести примеры проверок и объяснить выявленные ограничения.</criterion>
+      <criterion name="Документирование" maxScore="20">Оформить результаты так, чтобы их могла проверить другая группа.</criterion>
+      <criterion name="Ответы на вопросы" maxScore="10">Подготовить пояснения к спорным решениям и вариантам доработки.</criterion>
+    </review>
+    <review id="review-mathematics-13" group="МТ-13" date="2027-01-28" startUtc="06:00" endUtc="06:45">
+      <focus>Метод наименьших квадратов</focus>
+      <criterion name="Постановка задачи" maxScore="15">Описать исходные условия, цель и критерий готовности.</criterion>
+      <criterion name="Метод работы" maxScore="25">Показать ход решения, исходные материалы и распределение обязанностей.</criterion>
+      <criterion name="Проверка результата" maxScore="30">Привести примеры проверок и объяснить выявленные ограничения.</criterion>
+      <criterion name="Документирование" maxScore="20">Оформить результаты так, чтобы их могла проверить другая группа.</criterion>
+      <criterion name="Ответы на вопросы" maxScore="10">Подготовить пояснения к спорным решениям и вариантам доработки.</criterion>
+    </review>
+    <review id="review-mathematics-14" group="МТ-14" date="2027-01-28" startUtc="07:00" endUtc="07:45">
+      <focus>Проверка вычислений</focus>
+      <criterion name="Постановка задачи" maxScore="15">Описать исходные условия, цель и критерий готовности.</criterion>
+      <criterion name="Метод работы" maxScore="25">Показать ход решения, исходные материалы и распределение обязанностей.</criterion>
+      <criterion name="Проверка результата" maxScore="30">Привести примеры проверок и объяснить выявленные ограничения.</criterion>
+      <criterion name="Документирование" maxScore="20">Оформить результаты так, чтобы их могла проверить другая группа.</criterion>
+      <criterion name="Ответы на вопросы" maxScore="10">Подготовить пояснения к спорным решениям и вариантам доработки.</criterion>
+    </review>
+    <review id="review-mathematics-15" group="МТ-15" date="2027-01-28" startUtc="08:00" endUtc="08:45">
+      <focus>Матрицы</focus>
+      <criterion name="Постановка задачи" maxScore="15">Описать исходные условия, цель и критерий готовности.</criterion>
+      <criterion name="Метод работы" maxScore="25">Показать ход решения, исходные материалы и распределение обязанностей.</criterion>
+      <criterion name="Проверка результата" maxScore="30">Привести примеры проверок и объяснить выявленные ограничения.</criterion>
+      <criterion name="Документирование" maxScore="20">Оформить результаты так, чтобы их могла проверить другая группа.</criterion>
+      <criterion name="Ответы на вопросы" maxScore="10">Подготовить пояснения к спорным решениям и вариантам доработки.</criterion>
+    </review>
+    <review id="review-mathematics-16" group="МТ-16" date="2027-01-28" startUtc="09:00" endUtc="09:45">
+      <focus>Ранг</focus>
+      <criterion name="Постановка задачи" maxScore="15">Описать исходные условия, цель и критерий готовности.</criterion>
+      <criterion name="Метод работы" maxScore="25">Показать ход решения, исходные материалы и распределение обязанностей.</criterion>
+      <criterion name="Проверка результата" maxScore="30">Привести примеры проверок и объяснить выявленные ограничения.</criterion>
+      <criterion name="Документирование" maxScore="20">Оформить результаты так, чтобы их могла проверить другая группа.</criterion>
+      <criterion name="Ответы на вопросы" maxScore="10">Подготовить пояснения к спорным решениям и вариантам доработки.</criterion>
+    </review>
+    <review id="review-mathematics-17" group="МТ-17" date="2027-01-29" startUtc="06:00" endUtc="06:45">
+      <focus>Определители</focus>
+      <criterion name="Постановка задачи" maxScore="15">Описать исходные условия, цель и критерий готовности.</criterion>
+      <criterion name="Метод работы" maxScore="25">Показать ход решения, исходные материалы и распределение обязанностей.</criterion>
+      <criterion name="Проверка результата" maxScore="30">Привести примеры проверок и объяснить выявленные ограничения.</criterion>
+      <criterion name="Документирование" maxScore="20">Оформить результаты так, чтобы их могла проверить другая группа.</criterion>
+      <criterion name="Ответы на вопросы" maxScore="10">Подготовить пояснения к спорным решениям и вариантам доработки.</criterion>
+    </review>
+    <review id="review-mathematics-18" group="МТ-18" date="2027-01-29" startUtc="07:00" endUtc="07:45">
+      <focus>Системы уравнений</focus>
+      <criterion name="Постановка задачи" maxScore="15">Описать исходные условия, цель и критерий готовности.</criterion>
+      <criterion name="Метод работы" maxScore="25">Показать ход решения, исходные материалы и распределение обязанностей.</criterion>
+      <criterion name="Проверка результата" maxScore="30">Привести примеры проверок и объяснить выявленные ограничения.</criterion>
+      <criterion name="Документирование" maxScore="20">Оформить результаты так, чтобы их могла проверить другая группа.</criterion>
+      <criterion name="Ответы на вопросы" maxScore="10">Подготовить пояснения к спорным решениям и вариантам доработки.</criterion>
+    </review>
+    <review id="review-mathematics-19" group="МТ-19" date="2027-01-29" startUtc="08:00" endUtc="08:45">
+      <focus>Пространства</focus>
+      <criterion name="Постановка задачи" maxScore="15">Описать исходные условия, цель и критерий готовности.</criterion>
+      <criterion name="Метод работы" maxScore="25">Показать ход решения, исходные материалы и распределение обязанностей.</criterion>
+      <criterion name="Проверка результата" maxScore="30">Привести примеры проверок и объяснить выявленные ограничения.</criterion>
+      <criterion name="Документирование" maxScore="20">Оформить результаты так, чтобы их могла проверить другая группа.</criterion>
+      <criterion name="Ответы на вопросы" maxScore="10">Подготовить пояснения к спорным решениям и вариантам доработки.</criterion>
+    </review>
+    <review id="review-mathematics-20" group="МТ-20" date="2027-01-29" startUtc="09:00" endUtc="09:45">
+      <focus>Базисы</focus>
+      <criterion name="Постановка задачи" maxScore="15">Описать исходные условия, цель и критерий готовности.</criterion>
+      <criterion name="Метод работы" maxScore="25">Показать ход решения, исходные материалы и распределение обязанностей.</criterion>
+      <criterion name="Проверка результата" maxScore="30">Привести примеры проверок и объяснить выявленные ограничения.</criterion>
+      <criterion name="Документирование" maxScore="20">Оформить результаты так, чтобы их могла проверить другая группа.</criterion>
+      <criterion name="Ответы на вопросы" maxScore="10">Подготовить пояснения к спорным решениям и вариантам доработки.</criterion>
+    </review>
+  </agenda>
+</reviewOrder>

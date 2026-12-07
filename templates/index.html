@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Экология данных</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f3f5f7;
+            margin: 0;
+            color: #263238;
+        }
+
+        header {
+            background: #245b50;
+            color: white;
+            padding: 25px 40px;
+        }
+
+        main {
+            max-width: 1000px;
+            margin: 30px auto;
+            padding: 0 20px;
+        }
+
+        .card {
+            background: white;
+            padding: 25px;
+            margin-bottom: 20px;
+            border-radius: 10px;
+        }
+
+        button {
+            background: #245b50;
+            color: white;
+            border: none;
+            padding: 12px 20px;
+            border-radius: 6px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #347968;
+        }
+
+
+        .statistics {
+            display: flex;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        .stat-box {
+            background: #eaf3f0;
+            padding: 20px;
+            border-radius: 8px;
+            flex: 1;
+            min-width: 180px;
+        }
+
+        .stat-box p {
+            font-size: 28px;
+            font-weight: bold;
+            color: #245b50;
+        }
+
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>Экология данных</h1>
+    <p>Система классификации данных архива вуза</p>
+</header>
+
+<main>
+
+    {% with messages = get_flashed_messages() %}
+        {% for message in messages %}
+            <div class="card">
+                {{ message }}
+            </div>
+        {% endfor %}
+    {% endwith %}
+
+
+    <div class="card">
+        <h2>Статистика архива</h2>
+
+        <div class="statistics">
+            <div class="stat-box">
+                <h3>Всего файлов</h3>
+                <p>{{ stats.total_files }}</p>
+            </div>
+
+            <div class="stat-box">
+                <h3>Объём архива</h3>
+                <p>{{ stats.total_size }} МБ</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="card">
+        <h2>Сканирование архива</h2>
+        <p>Сбор информации о файлах и сохранение метаданных.</p>
+        <form action="/scan" method="POST">
+            <button type="submit">Сканировать архив</button>
+        </form>
+    </div>
+
+    <div class="card">
+        <h2>Классификация данных</h2>
+        <p>Поиск дубликатов, устаревших и тривиальных файлов.</p>
+        <form action="/analyze" method="POST">
+            <button type="submit">Запустить анализ</button>
+        </form>
+    </div>
+
+    <div class="card">
+        <h2>Архив файлов</h2>
+        <p>Просмотр информации о документах, хранящихся в системе.</p>
+        <form action="{{ url_for('archive') }}" method="GET">
+            <button type="submit">Открыть архив</button>
+        </form>
+    </div>
+
+
+    <div class="card">
+        <h2>История анализа</h2>
+        <p>Результаты предыдущих запусков, сохранённые в MongoDB.</p>
+
+        <form action="{{ url_for('history') }}" method="GET">
+            <button type="submit">Открыть историю</button>
+        </form>
+    </div>
+
+
+    {% if results %}
+
+    <div class="card">
+        <h2>Результаты классификации</h2>
+
+        <h3>Без обращений более года: {{ results.dark_data|length }}</h3>
+
+        <p>
+            Кандидаты на проверку: отсутствие обращений само по себе
+            не означает, что файл можно удалить.
+        </p>
+
+        {% for file in results.dark_data %}
+            <p>
+                {{ file.path }} —
+                последнее обращение: {{ file.last_access }},
+                размер: {{ file.size }} байт
+            </p>
+        {% else %}
+            <p>Файлов по этому критерию не найдено.</p>
+        {% endfor %}
+
+        <h3>Дубликаты: {{ results.duplicates|length }} групп</h3>
+        {% for group in results.duplicates %}
+            <details>
+                <summary>Группа файлов ({{ group.count }})</summary>
+                {% for file in group.files %}
+                    <p>{{ file.path }} — {{ file.size }} байт</p>
+                {% endfor %}
+            </details>
+        {% endfor %}
+
+        <h3>Кандидаты на устаревание: {{ results.outdated|length }}</h3>
+        {% for file in results.outdated %}
+            <p>{{ file.path }} — изменён: {{ file.modified }}</p>
+        {% endfor %}
+
+        <h3>Тривиальные файлы: {{ results.trivial|length }}</h3>
+        {% for file in results.trivial %}
+            <p>{{ file.path }} — {{ file.size }} байт</p>
+        {% endfor %}
+    </div>
+
+    {% endif %}
+
+
+
+</main>
+
+</body>
+</html>

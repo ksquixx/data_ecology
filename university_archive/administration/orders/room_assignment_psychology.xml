@@ -1,0 +1,1488 @@
+<?xml version='1.0' encoding='utf-8'?>
+<assignment>
+  <department>Психология</department>
+  <room>210</room>
+  <capacity>46</capacity>
+  <schedule academicYear="2026/27">
+    <group code="ПС-01" seats="46">
+      <booking id="ПС-01-01" date="2026-09-07" start="09:00" end="10:30">
+        <topic>Исследовательский вопрос</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ПС-01-02" date="2026-09-14" start="09:00" end="10:30">
+        <topic>Гипотеза</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ПС-01-03" date="2026-09-21" start="09:00" end="10:30">
+        <topic>Шкалы наблюдения</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ПС-01-04" date="2026-09-28" start="09:00" end="10:30">
+        <topic>План эксперимента</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ПС-01-05" date="2026-10-05" start="09:00" end="10:30">
+        <topic>Инструкция участникам</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ПС-01-06" date="2026-10-12" start="09:00" end="10:30">
+        <topic>Наблюдение</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ПС-01-07" date="2026-10-19" start="09:00" end="10:30">
+        <topic>Кодирование ответов</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ПС-01-08" date="2026-10-26" start="09:00" end="10:30">
+        <topic>Согласованность наблюдателей</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ПС-01-09" date="2026-11-02" start="09:00" end="10:30">
+        <topic>Интерпретация результатов</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ПС-01-10" date="2026-11-09" start="09:00" end="10:30">
+        <topic>Ограничения исследования</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ПС-01-11" date="2026-11-16" start="09:00" end="10:30">
+        <topic>Структура отчёта</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ПС-01-12" date="2026-11-23" start="09:00" end="10:30">
+        <topic>Обсуждение выводов</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ПС-01-13" date="2026-11-30" start="09:00" end="10:30">
+        <topic>Исследовательский вопрос</topic>
+        <purpose>Доработка по замечаниям и проверка результата</purpose>
+      </booking>
+      <booking id="ПС-01-14" date="2026-12-07" start="09:00" end="10:30">
+        <topic>Гипотеза</topic>
+        <purpose>Доработка по замечаниям и проверка результата</purpose>
+      </booking>
+      <booking id="ПС-01-15" date="2026-12-14" start="09:00" end="10:30">
+        <topic>Шкалы наблюдения</topic>
+        <purpose>Доработка по замечаниям и проверка результата</purpose>
+      </booking>
+      <booking id="ПС-01-16" date="2026-12-21" start="09:00" end="10:30">
+        <topic>План эксперимента</topic>
+        <purpose>Доработка по замечаниям и проверка результата</purpose>
+      </booking>
+      <booking id="ПС-01-17" date="2027-01-11" start="09:00" end="10:30">
+        <topic>Инструкция участникам</topic>
+        <purpose>Доработка по замечаниям и проверка результата</purpose>
+      </booking>
+      <booking id="ПС-01-18" date="2027-01-18" start="09:00" end="10:30">
+        <topic>Наблюдение</topic>
+        <purpose>Доработка по замечаниям и проверка результата</purpose>
+      </booking>
+    </group>
+    <group code="ПС-02" seats="45">
+      <booking id="ПС-02-01" date="2026-09-07" start="10:50" end="12:20">
+        <topic>Исследовательский вопрос</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ПС-02-02" date="2026-09-14" start="10:50" end="12:20">
+        <topic>Гипотеза</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ПС-02-03" date="2026-09-21" start="10:50" end="12:20">
+        <topic>Шкалы наблюдения</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ПС-02-04" date="2026-09-28" start="10:50" end="12:20">
+        <topic>План эксперимента</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ПС-02-05" date="2026-10-05" start="10:50" end="12:20">
+        <topic>Инструкция участникам</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ПС-02-06" date="2026-10-12" start="10:50" end="12:20">
+        <topic>Наблюдение</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ПС-02-07" date="2026-10-19" start="10:50" end="12:20">
+        <topic>Кодирование ответов</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ПС-02-08" date="2026-10-26" start="10:50" end="12:20">
+        <topic>Согласованность наблюдателей</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ПС-02-09" date="2026-11-02" start="10:50" end="12:20">
+        <topic>Интерпретация результатов</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ПС-02-10" date="2026-11-09" start="10:50" end="12:20">
+        <topic>Ограничения исследования</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ПС-02-11" date="2026-11-16" start="10:50" end="12:20">
+        <topic>Структура отчёта</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ПС-02-12" date="2026-11-23" start="10:50" end="12:20">
+        <topic>Обсуждение выводов</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ПС-02-13" date="2026-11-30" start="10:50" end="12:20">
+        <topic>Исследовательский вопрос</topic>
+        <purpose>Доработка по замечаниям и проверка результата</purpose>
+      </booking>
+      <booking id="ПС-02-14" date="2026-12-07" start="10:50" end="12:20">
+        <topic>Гипотеза</topic>
+        <purpose>Доработка по замечаниям и проверка результата</purpose>
+      </booking>
+      <booking id="ПС-02-15" date="2026-12-14" start="10:50" end="12:20">
+        <topic>Шкалы наблюдения</topic>
+        <purpose>Доработка по замечаниям и проверка результата</purpose>
+      </booking>
+      <booking id="ПС-02-16" date="2026-12-21" start="10:50" end="12:20">
+        <topic>План эксперимента</topic>
+        <purpose>Доработка по замечаниям и проверка результата</purpose>
+      </booking>
+      <booking id="ПС-02-17" date="2027-01-11" start="10:50" end="12:20">
+        <topic>Инструкция участникам</topic>
+        <purpose>Доработка по замечаниям и проверка результата</purpose>
+      </booking>
+      <booking id="ПС-02-18" date="2027-01-18" start="10:50" end="12:20">
+        <topic>Наблюдение</topic>
+        <purpose>Доработка по замечаниям и проверка результата</purpose>
+      </booking>
+    </group>
+    <group code="ПС-03" seats="44">
+      <booking id="ПС-03-01" date="2026-09-07" start="13:10" end="14:40">
+        <topic>Исследовательский вопрос</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ПС-03-02" date="2026-09-14" start="13:10" end="14:40">
+        <topic>Гипотеза</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ПС-03-03" date="2026-09-21" start="13:10" end="14:40">
+        <topic>Шкалы наблюдения</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ПС-03-04" date="2026-09-28" start="13:10" end="14:40">
+        <topic>План эксперимента</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ПС-03-05" date="2026-10-05" start="13:10" end="14:40">
+        <topic>Инструкция участникам</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ПС-03-06" date="2026-10-12" start="13:10" end="14:40">
+        <topic>Наблюдение</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ПС-03-07" date="2026-10-19" start="13:10" end="14:40">
+        <topic>Кодирование ответов</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ПС-03-08" date="2026-10-26" start="13:10" end="14:40">
+        <topic>Согласованность наблюдателей</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ПС-03-09" date="2026-11-02" start="13:10" end="14:40">
+        <topic>Интерпретация результатов</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ПС-03-10" date="2026-11-09" start="13:10" end="14:40">
+        <topic>Ограничения исследования</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ПС-03-11" date="2026-11-16" start="13:10" end="14:40">
+        <topic>Структура отчёта</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ПС-03-12" date="2026-11-23" start="13:10" end="14:40">
+        <topic>Обсуждение выводов</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ПС-03-13" date="2026-11-30" start="13:10" end="14:40">
+        <topic>Исследовательский вопрос</topic>
+        <purpose>Доработка по замечаниям и проверка результата</purpose>
+      </booking>
+      <booking id="ПС-03-14" date="2026-12-07" start="13:10" end="14:40">
+        <topic>Гипотеза</topic>
+        <purpose>Доработка по замечаниям и проверка результата</purpose>
+      </booking>
+      <booking id="ПС-03-15" date="2026-12-14" start="13:10" end="14:40">
+        <topic>Шкалы наблюдения</topic>
+        <purpose>Доработка по замечаниям и проверка результата</purpose>
+      </booking>
+      <booking id="ПС-03-16" date="2026-12-21" start="13:10" end="14:40">
+        <topic>План эксперимента</topic>
+        <purpose>Доработка по замечаниям и проверка результата</purpose>
+      </booking>
+      <booking id="ПС-03-17" date="2027-01-11" start="13:10" end="14:40">
+        <topic>Инструкция участникам</topic>
+        <purpose>Доработка по замечаниям и проверка результата</purpose>
+      </booking>
+      <booking id="ПС-03-18" date="2027-01-18" start="13:10" end="14:40">
+        <topic>Наблюдение</topic>
+        <purpose>Доработка по замечаниям и проверка результата</purpose>
+      </booking>
+    </group>
+    <group code="ПС-04" seats="43">
+      <booking id="ПС-04-01" date="2026-09-07" start="15:00" end="16:30">
+        <topic>Исследовательский вопрос</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ПС-04-02" date="2026-09-14" start="15:00" end="16:30">
+        <topic>Гипотеза</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ПС-04-03" date="2026-09-21" start="15:00" end="16:30">
+        <topic>Шкалы наблюдения</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ПС-04-04" date="2026-09-28" start="15:00" end="16:30">
+        <topic>План эксперимента</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ПС-04-05" date="2026-10-05" start="15:00" end="16:30">
+        <topic>Инструкция участникам</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ПС-04-06" date="2026-10-12" start="15:00" end="16:30">
+        <topic>Наблюдение</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ПС-04-07" date="2026-10-19" start="15:00" end="16:30">
+        <topic>Кодирование ответов</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ПС-04-08" date="2026-10-26" start="15:00" end="16:30">
+        <topic>Согласованность наблюдателей</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ПС-04-09" date="2026-11-02" start="15:00" end="16:30">
+        <topic>Интерпретация результатов</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ПС-04-10" date="2026-11-09" start="15:00" end="16:30">
+        <topic>Ограничения исследования</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ПС-04-11" date="2026-11-16" start="15:00" end="16:30">
+        <topic>Структура отчёта</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ПС-04-12" date="2026-11-23" start="15:00" end="16:30">
+        <topic>Обсуждение выводов</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ПС-04-13" date="2026-11-30" start="15:00" end="16:30">
+        <topic>Исследовательский вопрос</topic>
+        <purpose>Доработка по замечаниям и проверка результата</purpose>
+      </booking>
+      <booking id="ПС-04-14" date="2026-12-07" start="15:00" end="16:30">
+        <topic>Гипотеза</topic>
+        <purpose>Доработка по замечаниям и проверка результата</purpose>
+      </booking>
+      <booking id="ПС-04-15" date="2026-12-14" start="15:00" end="16:30">
+        <topic>Шкалы наблюдения</topic>
+        <purpose>Доработка по замечаниям и проверка результата</purpose>
+      </booking>
+      <booking id="ПС-04-16" date="2026-12-21" start="15:00" end="16:30">
+        <topic>План эксперимента</topic>
+        <purpose>Доработка по замечаниям и проверка результата</purpose>
+      </booking>
+      <booking id="ПС-04-17" date="2027-01-11" start="15:00" end="16:30">
+        <topic>Инструкция участникам</topic>
+        <purpose>Доработка по замечаниям и проверка результата</purpose>
+      </booking>
+      <booking id="ПС-04-18" date="2027-01-18" start="15:00" end="16:30">
+        <topic>Наблюдение</topic>
+        <purpose>Доработка по замечаниям и проверка результата</purpose>
+      </booking>
+    </group>
+    <group code="ПС-05" seats="46">
+      <booking id="ПС-05-01" date="2026-09-08" start="09:00" end="10:30">
+        <topic>Исследовательский вопрос</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ПС-05-02" date="2026-09-15" start="09:00" end="10:30">
+        <topic>Гипотеза</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ПС-05-03" date="2026-09-22" start="09:00" end="10:30">
+        <topic>Шкалы наблюдения</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ПС-05-04" date="2026-09-29" start="09:00" end="10:30">
+        <topic>План эксперимента</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ПС-05-05" date="2026-10-06" start="09:00" end="10:30">
+        <topic>Инструкция участникам</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ПС-05-06" date="2026-10-13" start="09:00" end="10:30">
+        <topic>Наблюдение</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ПС-05-07" date="2026-10-20" start="09:00" end="10:30">
+        <topic>Кодирование ответов</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ПС-05-08" date="2026-10-27" start="09:00" end="10:30">
+        <topic>Согласованность наблюдателей</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ПС-05-09" date="2026-11-03" start="09:00" end="10:30">
+        <topic>Интерпретация результатов</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ПС-05-10" date="2026-11-10" start="09:00" end="10:30">
+        <topic>Ограничения исследования</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ПС-05-11" date="2026-11-17" start="09:00" end="10:30">
+        <topic>Структура отчёта</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ПС-05-12" date="2026-11-24" start="09:00" end="10:30">
+        <topic>Обсуждение выводов</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ПС-05-13" date="2026-12-01" start="09:00" end="10:30">
+        <topic>Исследовательский вопрос</topic>
+        <purpose>Доработка по замечаниям и проверка результата</purpose>
+      </booking>
+      <booking id="ПС-05-14" date="2026-12-08" start="09:00" end="10:30">
+        <topic>Гипотеза</topic>
+        <purpose>Доработка по замечаниям и проверка результата</purpose>
+      </booking>
+      <booking id="ПС-05-15" date="2026-12-15" start="09:00" end="10:30">
+        <topic>Шкалы наблюдения</topic>
+        <purpose>Доработка по замечаниям и проверка результата</purpose>
+      </booking>
+      <booking id="ПС-05-16" date="2026-12-22" start="09:00" end="10:30">
+        <topic>План эксперимента</topic>
+        <purpose>Доработка по замечаниям и проверка результата</purpose>
+      </booking>
+      <booking id="ПС-05-17" date="2027-01-12" start="09:00" end="10:30">
+        <topic>Инструкция участникам</topic>
+        <purpose>Доработка по замечаниям и проверка результата</purpose>
+      </booking>
+      <booking id="ПС-05-18" date="2027-01-19" start="09:00" end="10:30">
+        <topic>Наблюдение</topic>
+        <purpose>Доработка по замечаниям и проверка результата</purpose>
+      </booking>
+    </group>
+    <group code="ПС-06" seats="45">
+      <booking id="ПС-06-01" date="2026-09-08" start="10:50" end="12:20">
+        <topic>Исследовательский вопрос</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ПС-06-02" date="2026-09-15" start="10:50" end="12:20">
+        <topic>Гипотеза</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ПС-06-03" date="2026-09-22" start="10:50" end="12:20">
+        <topic>Шкалы наблюдения</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ПС-06-04" date="2026-09-29" start="10:50" end="12:20">
+        <topic>План эксперимента</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ПС-06-05" date="2026-10-06" start="10:50" end="12:20">
+        <topic>Инструкция участникам</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ПС-06-06" date="2026-10-13" start="10:50" end="12:20">
+        <topic>Наблюдение</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ПС-06-07" date="2026-10-20" start="10:50" end="12:20">
+        <topic>Кодирование ответов</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ПС-06-08" date="2026-10-27" start="10:50" end="12:20">
+        <topic>Согласованность наблюдателей</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ПС-06-09" date="2026-11-03" start="10:50" end="12:20">
+        <topic>Интерпретация результатов</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ПС-06-10" date="2026-11-10" start="10:50" end="12:20">
+        <topic>Ограничения исследования</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ПС-06-11" date="2026-11-17" start="10:50" end="12:20">
+        <topic>Структура отчёта</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ПС-06-12" date="2026-11-24" start="10:50" end="12:20">
+        <topic>Обсуждение выводов</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ПС-06-13" date="2026-12-01" start="10:50" end="12:20">
+        <topic>Исследовательский вопрос</topic>
+        <purpose>Доработка по замечаниям и проверка результата</purpose>
+      </booking>
+      <booking id="ПС-06-14" date="2026-12-08" start="10:50" end="12:20">
+        <topic>Гипотеза</topic>
+        <purpose>Доработка по замечаниям и проверка результата</purpose>
+      </booking>
+      <booking id="ПС-06-15" date="2026-12-15" start="10:50" end="12:20">
+        <topic>Шкалы наблюдения</topic>
+        <purpose>Доработка по замечаниям и проверка результата</purpose>
+      </booking>
+      <booking id="ПС-06-16" date="2026-12-22" start="10:50" end="12:20">
+        <topic>План эксперимента</topic>
+        <purpose>Доработка по замечаниям и проверка результата</purpose>
+      </booking>
+      <booking id="ПС-06-17" date="2027-01-12" start="10:50" end="12:20">
+        <topic>Инструкция участникам</topic>
+        <purpose>Доработка по замечаниям и проверка результата</purpose>
+      </booking>
+      <booking id="ПС-06-18" date="2027-01-19" start="10:50" end="12:20">
+        <topic>Наблюдение</topic>
+        <purpose>Доработка по замечаниям и проверка результата</purpose>
+      </booking>
+    </group>
+    <group code="ПС-07" seats="44">
+      <booking id="ПС-07-01" date="2026-09-08" start="13:10" end="14:40">
+        <topic>Исследовательский вопрос</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ПС-07-02" date="2026-09-15" start="13:10" end="14:40">
+        <topic>Гипотеза</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ПС-07-03" date="2026-09-22" start="13:10" end="14:40">
+        <topic>Шкалы наблюдения</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ПС-07-04" date="2026-09-29" start="13:10" end="14:40">
+        <topic>План эксперимента</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ПС-07-05" date="2026-10-06" start="13:10" end="14:40">
+        <topic>Инструкция участникам</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ПС-07-06" date="2026-10-13" start="13:10" end="14:40">
+        <topic>Наблюдение</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ПС-07-07" date="2026-10-20" start="13:10" end="14:40">
+        <topic>Кодирование ответов</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ПС-07-08" date="2026-10-27" start="13:10" end="14:40">
+        <topic>Согласованность наблюдателей</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ПС-07-09" date="2026-11-03" start="13:10" end="14:40">
+        <topic>Интерпретация результатов</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ПС-07-10" date="2026-11-10" start="13:10" end="14:40">
+        <topic>Ограничения исследования</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ПС-07-11" date="2026-11-17" start="13:10" end="14:40">
+        <topic>Структура отчёта</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ПС-07-12" date="2026-11-24" start="13:10" end="14:40">
+        <topic>Обсуждение выводов</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ПС-07-13" date="2026-12-01" start="13:10" end="14:40">
+        <topic>Исследовательский вопрос</topic>
+        <purpose>Доработка по замечаниям и проверка результата</purpose>
+      </booking>
+      <booking id="ПС-07-14" date="2026-12-08" start="13:10" end="14:40">
+        <topic>Гипотеза</topic>
+        <purpose>Доработка по замечаниям и проверка результата</purpose>
+      </booking>
+      <booking id="ПС-07-15" date="2026-12-15" start="13:10" end="14:40">
+        <topic>Шкалы наблюдения</topic>
+        <purpose>Доработка по замечаниям и проверка результата</purpose>
+      </booking>
+      <booking id="ПС-07-16" date="2026-12-22" start="13:10" end="14:40">
+        <topic>План эксперимента</topic>
+        <purpose>Доработка по замечаниям и проверка результата</purpose>
+      </booking>
+      <booking id="ПС-07-17" date="2027-01-12" start="13:10" end="14:40">
+        <topic>Инструкция участникам</topic>
+        <purpose>Доработка по замечаниям и проверка результата</purpose>
+      </booking>
+      <booking id="ПС-07-18" date="2027-01-19" start="13:10" end="14:40">
+        <topic>Наблюдение</topic>
+        <purpose>Доработка по замечаниям и проверка результата</purpose>
+      </booking>
+    </group>
+    <group code="ПС-08" seats="43">
+      <booking id="ПС-08-01" date="2026-09-08" start="15:00" end="16:30">
+        <topic>Исследовательский вопрос</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ПС-08-02" date="2026-09-15" start="15:00" end="16:30">
+        <topic>Гипотеза</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ПС-08-03" date="2026-09-22" start="15:00" end="16:30">
+        <topic>Шкалы наблюдения</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ПС-08-04" date="2026-09-29" start="15:00" end="16:30">
+        <topic>План эксперимента</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ПС-08-05" date="2026-10-06" start="15:00" end="16:30">
+        <topic>Инструкция участникам</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ПС-08-06" date="2026-10-13" start="15:00" end="16:30">
+        <topic>Наблюдение</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ПС-08-07" date="2026-10-20" start="15:00" end="16:30">
+        <topic>Кодирование ответов</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ПС-08-08" date="2026-10-27" start="15:00" end="16:30">
+        <topic>Согласованность наблюдателей</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ПС-08-09" date="2026-11-03" start="15:00" end="16:30">
+        <topic>Интерпретация результатов</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ПС-08-10" date="2026-11-10" start="15:00" end="16:30">
+        <topic>Ограничения исследования</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ПС-08-11" date="2026-11-17" start="15:00" end="16:30">
+        <topic>Структура отчёта</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ПС-08-12" date="2026-11-24" start="15:00" end="16:30">
+        <topic>Обсуждение выводов</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ПС-08-13" date="2026-12-01" start="15:00" end="16:30">
+        <topic>Исследовательский вопрос</topic>
+        <purpose>Доработка по замечаниям и проверка результата</purpose>
+      </booking>
+      <booking id="ПС-08-14" date="2026-12-08" start="15:00" end="16:30">
+        <topic>Гипотеза</topic>
+        <purpose>Доработка по замечаниям и проверка результата</purpose>
+      </booking>
+      <booking id="ПС-08-15" date="2026-12-15" start="15:00" end="16:30">
+        <topic>Шкалы наблюдения</topic>
+        <purpose>Доработка по замечаниям и проверка результата</purpose>
+      </booking>
+      <booking id="ПС-08-16" date="2026-12-22" start="15:00" end="16:30">
+        <topic>План эксперимента</topic>
+        <purpose>Доработка по замечаниям и проверка результата</purpose>
+      </booking>
+      <booking id="ПС-08-17" date="2027-01-12" start="15:00" end="16:30">
+        <topic>Инструкция участникам</topic>
+        <purpose>Доработка по замечаниям и проверка результата</purpose>
+      </booking>
+      <booking id="ПС-08-18" date="2027-01-19" start="15:00" end="16:30">
+        <topic>Наблюдение</topic>
+        <purpose>Доработка по замечаниям и проверка результата</purpose>
+      </booking>
+    </group>
+    <group code="ПС-09" seats="46">
+      <booking id="ПС-09-01" date="2026-09-09" start="09:00" end="10:30">
+        <topic>Исследовательский вопрос</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ПС-09-02" date="2026-09-16" start="09:00" end="10:30">
+        <topic>Гипотеза</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ПС-09-03" date="2026-09-23" start="09:00" end="10:30">
+        <topic>Шкалы наблюдения</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ПС-09-04" date="2026-09-30" start="09:00" end="10:30">
+        <topic>План эксперимента</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ПС-09-05" date="2026-10-07" start="09:00" end="10:30">
+        <topic>Инструкция участникам</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ПС-09-06" date="2026-10-14" start="09:00" end="10:30">
+        <topic>Наблюдение</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ПС-09-07" date="2026-10-21" start="09:00" end="10:30">
+        <topic>Кодирование ответов</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ПС-09-08" date="2026-10-28" start="09:00" end="10:30">
+        <topic>Согласованность наблюдателей</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ПС-09-09" date="2026-11-04" start="09:00" end="10:30">
+        <topic>Интерпретация результатов</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ПС-09-10" date="2026-11-11" start="09:00" end="10:30">
+        <topic>Ограничения исследования</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ПС-09-11" date="2026-11-18" start="09:00" end="10:30">
+        <topic>Структура отчёта</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ПС-09-12" date="2026-11-25" start="09:00" end="10:30">
+        <topic>Обсуждение выводов</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ПС-09-13" date="2026-12-02" start="09:00" end="10:30">
+        <topic>Исследовательский вопрос</topic>
+        <purpose>Доработка по замечаниям и проверка результата</purpose>
+      </booking>
+      <booking id="ПС-09-14" date="2026-12-09" start="09:00" end="10:30">
+        <topic>Гипотеза</topic>
+        <purpose>Доработка по замечаниям и проверка результата</purpose>
+      </booking>
+      <booking id="ПС-09-15" date="2026-12-16" start="09:00" end="10:30">
+        <topic>Шкалы наблюдения</topic>
+        <purpose>Доработка по замечаниям и проверка результата</purpose>
+      </booking>
+      <booking id="ПС-09-16" date="2026-12-23" start="09:00" end="10:30">
+        <topic>План эксперимента</topic>
+        <purpose>Доработка по замечаниям и проверка результата</purpose>
+      </booking>
+      <booking id="ПС-09-17" date="2027-01-13" start="09:00" end="10:30">
+        <topic>Инструкция участникам</topic>
+        <purpose>Доработка по замечаниям и проверка результата</purpose>
+      </booking>
+      <booking id="ПС-09-18" date="2027-01-20" start="09:00" end="10:30">
+        <topic>Наблюдение</topic>
+        <purpose>Доработка по замечаниям и проверка результата</purpose>
+      </booking>
+    </group>
+    <group code="ПС-10" seats="45">
+      <booking id="ПС-10-01" date="2026-09-09" start="10:50" end="12:20">
+        <topic>Исследовательский вопрос</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ПС-10-02" date="2026-09-16" start="10:50" end="12:20">
+        <topic>Гипотеза</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ПС-10-03" date="2026-09-23" start="10:50" end="12:20">
+        <topic>Шкалы наблюдения</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ПС-10-04" date="2026-09-30" start="10:50" end="12:20">
+        <topic>План эксперимента</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ПС-10-05" date="2026-10-07" start="10:50" end="12:20">
+        <topic>Инструкция участникам</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ПС-10-06" date="2026-10-14" start="10:50" end="12:20">
+        <topic>Наблюдение</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ПС-10-07" date="2026-10-21" start="10:50" end="12:20">
+        <topic>Кодирование ответов</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ПС-10-08" date="2026-10-28" start="10:50" end="12:20">
+        <topic>Согласованность наблюдателей</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ПС-10-09" date="2026-11-04" start="10:50" end="12:20">
+        <topic>Интерпретация результатов</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ПС-10-10" date="2026-11-11" start="10:50" end="12:20">
+        <topic>Ограничения исследования</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ПС-10-11" date="2026-11-18" start="10:50" end="12:20">
+        <topic>Структура отчёта</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ПС-10-12" date="2026-11-25" start="10:50" end="12:20">
+        <topic>Обсуждение выводов</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ПС-10-13" date="2026-12-02" start="10:50" end="12:20">
+        <topic>Исследовательский вопрос</topic>
+        <purpose>Доработка по замечаниям и проверка результата</purpose>
+      </booking>
+      <booking id="ПС-10-14" date="2026-12-09" start="10:50" end="12:20">
+        <topic>Гипотеза</topic>
+        <purpose>Доработка по замечаниям и проверка результата</purpose>
+      </booking>
+      <booking id="ПС-10-15" date="2026-12-16" start="10:50" end="12:20">
+        <topic>Шкалы наблюдения</topic>
+        <purpose>Доработка по замечаниям и проверка результата</purpose>
+      </booking>
+      <booking id="ПС-10-16" date="2026-12-23" start="10:50" end="12:20">
+        <topic>План эксперимента</topic>
+        <purpose>Доработка по замечаниям и проверка результата</purpose>
+      </booking>
+      <booking id="ПС-10-17" date="2027-01-13" start="10:50" end="12:20">
+        <topic>Инструкция участникам</topic>
+        <purpose>Доработка по замечаниям и проверка результата</purpose>
+      </booking>
+      <booking id="ПС-10-18" date="2027-01-20" start="10:50" end="12:20">
+        <topic>Наблюдение</topic>
+        <purpose>Доработка по замечаниям и проверка результата</purpose>
+      </booking>
+    </group>
+    <group code="ПС-11" seats="44">
+      <booking id="ПС-11-01" date="2026-09-09" start="13:10" end="14:40">
+        <topic>Исследовательский вопрос</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ПС-11-02" date="2026-09-16" start="13:10" end="14:40">
+        <topic>Гипотеза</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ПС-11-03" date="2026-09-23" start="13:10" end="14:40">
+        <topic>Шкалы наблюдения</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ПС-11-04" date="2026-09-30" start="13:10" end="14:40">
+        <topic>План эксперимента</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ПС-11-05" date="2026-10-07" start="13:10" end="14:40">
+        <topic>Инструкция участникам</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ПС-11-06" date="2026-10-14" start="13:10" end="14:40">
+        <topic>Наблюдение</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ПС-11-07" date="2026-10-21" start="13:10" end="14:40">
+        <topic>Кодирование ответов</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ПС-11-08" date="2026-10-28" start="13:10" end="14:40">
+        <topic>Согласованность наблюдателей</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ПС-11-09" date="2026-11-04" start="13:10" end="14:40">
+        <topic>Интерпретация результатов</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ПС-11-10" date="2026-11-11" start="13:10" end="14:40">
+        <topic>Ограничения исследования</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ПС-11-11" date="2026-11-18" start="13:10" end="14:40">
+        <topic>Структура отчёта</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ПС-11-12" date="2026-11-25" start="13:10" end="14:40">
+        <topic>Обсуждение выводов</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ПС-11-13" date="2026-12-02" start="13:10" end="14:40">
+        <topic>Исследовательский вопрос</topic>
+        <purpose>Доработка по замечаниям и проверка результата</purpose>
+      </booking>
+      <booking id="ПС-11-14" date="2026-12-09" start="13:10" end="14:40">
+        <topic>Гипотеза</topic>
+        <purpose>Доработка по замечаниям и проверка результата</purpose>
+      </booking>
+      <booking id="ПС-11-15" date="2026-12-16" start="13:10" end="14:40">
+        <topic>Шкалы наблюдения</topic>
+        <purpose>Доработка по замечаниям и проверка результата</purpose>
+      </booking>
+      <booking id="ПС-11-16" date="2026-12-23" start="13:10" end="14:40">
+        <topic>План эксперимента</topic>
+        <purpose>Доработка по замечаниям и проверка результата</purpose>
+      </booking>
+      <booking id="ПС-11-17" date="2027-01-13" start="13:10" end="14:40">
+        <topic>Инструкция участникам</topic>
+        <purpose>Доработка по замечаниям и проверка результата</purpose>
+      </booking>
+      <booking id="ПС-11-18" date="2027-01-20" start="13:10" end="14:40">
+        <topic>Наблюдение</topic>
+        <purpose>Доработка по замечаниям и проверка результата</purpose>
+      </booking>
+    </group>
+    <group code="ПС-12" seats="43">
+      <booking id="ПС-12-01" date="2026-09-09" start="15:00" end="16:30">
+        <topic>Исследовательский вопрос</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ПС-12-02" date="2026-09-16" start="15:00" end="16:30">
+        <topic>Гипотеза</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ПС-12-03" date="2026-09-23" start="15:00" end="16:30">
+        <topic>Шкалы наблюдения</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ПС-12-04" date="2026-09-30" start="15:00" end="16:30">
+        <topic>План эксперимента</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ПС-12-05" date="2026-10-07" start="15:00" end="16:30">
+        <topic>Инструкция участникам</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ПС-12-06" date="2026-10-14" start="15:00" end="16:30">
+        <topic>Наблюдение</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ПС-12-07" date="2026-10-21" start="15:00" end="16:30">
+        <topic>Кодирование ответов</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ПС-12-08" date="2026-10-28" start="15:00" end="16:30">
+        <topic>Согласованность наблюдателей</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ПС-12-09" date="2026-11-04" start="15:00" end="16:30">
+        <topic>Интерпретация результатов</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ПС-12-10" date="2026-11-11" start="15:00" end="16:30">
+        <topic>Ограничения исследования</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ПС-12-11" date="2026-11-18" start="15:00" end="16:30">
+        <topic>Структура отчёта</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ПС-12-12" date="2026-11-25" start="15:00" end="16:30">
+        <topic>Обсуждение выводов</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ПС-12-13" date="2026-12-02" start="15:00" end="16:30">
+        <topic>Исследовательский вопрос</topic>
+        <purpose>Доработка по замечаниям и проверка результата</purpose>
+      </booking>
+      <booking id="ПС-12-14" date="2026-12-09" start="15:00" end="16:30">
+        <topic>Гипотеза</topic>
+        <purpose>Доработка по замечаниям и проверка результата</purpose>
+      </booking>
+      <booking id="ПС-12-15" date="2026-12-16" start="15:00" end="16:30">
+        <topic>Шкалы наблюдения</topic>
+        <purpose>Доработка по замечаниям и проверка результата</purpose>
+      </booking>
+      <booking id="ПС-12-16" date="2026-12-23" start="15:00" end="16:30">
+        <topic>План эксперимента</topic>
+        <purpose>Доработка по замечаниям и проверка результата</purpose>
+      </booking>
+      <booking id="ПС-12-17" date="2027-01-13" start="15:00" end="16:30">
+        <topic>Инструкция участникам</topic>
+        <purpose>Доработка по замечаниям и проверка результата</purpose>
+      </booking>
+      <booking id="ПС-12-18" date="2027-01-20" start="15:00" end="16:30">
+        <topic>Наблюдение</topic>
+        <purpose>Доработка по замечаниям и проверка результата</purpose>
+      </booking>
+    </group>
+    <group code="ПС-13" seats="46">
+      <booking id="ПС-13-01" date="2026-09-10" start="09:00" end="10:30">
+        <topic>Исследовательский вопрос</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ПС-13-02" date="2026-09-17" start="09:00" end="10:30">
+        <topic>Гипотеза</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ПС-13-03" date="2026-09-24" start="09:00" end="10:30">
+        <topic>Шкалы наблюдения</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ПС-13-04" date="2026-10-01" start="09:00" end="10:30">
+        <topic>План эксперимента</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ПС-13-05" date="2026-10-08" start="09:00" end="10:30">
+        <topic>Инструкция участникам</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ПС-13-06" date="2026-10-15" start="09:00" end="10:30">
+        <topic>Наблюдение</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ПС-13-07" date="2026-10-22" start="09:00" end="10:30">
+        <topic>Кодирование ответов</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ПС-13-08" date="2026-10-29" start="09:00" end="10:30">
+        <topic>Согласованность наблюдателей</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ПС-13-09" date="2026-11-05" start="09:00" end="10:30">
+        <topic>Интерпретация результатов</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ПС-13-10" date="2026-11-12" start="09:00" end="10:30">
+        <topic>Ограничения исследования</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ПС-13-11" date="2026-11-19" start="09:00" end="10:30">
+        <topic>Структура отчёта</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ПС-13-12" date="2026-11-26" start="09:00" end="10:30">
+        <topic>Обсуждение выводов</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ПС-13-13" date="2026-12-03" start="09:00" end="10:30">
+        <topic>Исследовательский вопрос</topic>
+        <purpose>Доработка по замечаниям и проверка результата</purpose>
+      </booking>
+      <booking id="ПС-13-14" date="2026-12-10" start="09:00" end="10:30">
+        <topic>Гипотеза</topic>
+        <purpose>Доработка по замечаниям и проверка результата</purpose>
+      </booking>
+      <booking id="ПС-13-15" date="2026-12-17" start="09:00" end="10:30">
+        <topic>Шкалы наблюдения</topic>
+        <purpose>Доработка по замечаниям и проверка результата</purpose>
+      </booking>
+      <booking id="ПС-13-16" date="2026-12-24" start="09:00" end="10:30">
+        <topic>План эксперимента</topic>
+        <purpose>Доработка по замечаниям и проверка результата</purpose>
+      </booking>
+      <booking id="ПС-13-17" date="2027-01-14" start="09:00" end="10:30">
+        <topic>Инструкция участникам</topic>
+        <purpose>Доработка по замечаниям и проверка результата</purpose>
+      </booking>
+      <booking id="ПС-13-18" date="2027-01-21" start="09:00" end="10:30">
+        <topic>Наблюдение</topic>
+        <purpose>Доработка по замечаниям и проверка результата</purpose>
+      </booking>
+    </group>
+    <group code="ПС-14" seats="45">
+      <booking id="ПС-14-01" date="2026-09-10" start="10:50" end="12:20">
+        <topic>Исследовательский вопрос</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ПС-14-02" date="2026-09-17" start="10:50" end="12:20">
+        <topic>Гипотеза</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ПС-14-03" date="2026-09-24" start="10:50" end="12:20">
+        <topic>Шкалы наблюдения</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ПС-14-04" date="2026-10-01" start="10:50" end="12:20">
+        <topic>План эксперимента</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ПС-14-05" date="2026-10-08" start="10:50" end="12:20">
+        <topic>Инструкция участникам</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ПС-14-06" date="2026-10-15" start="10:50" end="12:20">
+        <topic>Наблюдение</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ПС-14-07" date="2026-10-22" start="10:50" end="12:20">
+        <topic>Кодирование ответов</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ПС-14-08" date="2026-10-29" start="10:50" end="12:20">
+        <topic>Согласованность наблюдателей</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ПС-14-09" date="2026-11-05" start="10:50" end="12:20">
+        <topic>Интерпретация результатов</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ПС-14-10" date="2026-11-12" start="10:50" end="12:20">
+        <topic>Ограничения исследования</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ПС-14-11" date="2026-11-19" start="10:50" end="12:20">
+        <topic>Структура отчёта</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ПС-14-12" date="2026-11-26" start="10:50" end="12:20">
+        <topic>Обсуждение выводов</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ПС-14-13" date="2026-12-03" start="10:50" end="12:20">
+        <topic>Исследовательский вопрос</topic>
+        <purpose>Доработка по замечаниям и проверка результата</purpose>
+      </booking>
+      <booking id="ПС-14-14" date="2026-12-10" start="10:50" end="12:20">
+        <topic>Гипотеза</topic>
+        <purpose>Доработка по замечаниям и проверка результата</purpose>
+      </booking>
+      <booking id="ПС-14-15" date="2026-12-17" start="10:50" end="12:20">
+        <topic>Шкалы наблюдения</topic>
+        <purpose>Доработка по замечаниям и проверка результата</purpose>
+      </booking>
+      <booking id="ПС-14-16" date="2026-12-24" start="10:50" end="12:20">
+        <topic>План эксперимента</topic>
+        <purpose>Доработка по замечаниям и проверка результата</purpose>
+      </booking>
+      <booking id="ПС-14-17" date="2027-01-14" start="10:50" end="12:20">
+        <topic>Инструкция участникам</topic>
+        <purpose>Доработка по замечаниям и проверка результата</purpose>
+      </booking>
+      <booking id="ПС-14-18" date="2027-01-21" start="10:50" end="12:20">
+        <topic>Наблюдение</topic>
+        <purpose>Доработка по замечаниям и проверка результата</purpose>
+      </booking>
+    </group>
+    <group code="ПС-15" seats="44">
+      <booking id="ПС-15-01" date="2026-09-10" start="13:10" end="14:40">
+        <topic>Исследовательский вопрос</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ПС-15-02" date="2026-09-17" start="13:10" end="14:40">
+        <topic>Гипотеза</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ПС-15-03" date="2026-09-24" start="13:10" end="14:40">
+        <topic>Шкалы наблюдения</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ПС-15-04" date="2026-10-01" start="13:10" end="14:40">
+        <topic>План эксперимента</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ПС-15-05" date="2026-10-08" start="13:10" end="14:40">
+        <topic>Инструкция участникам</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ПС-15-06" date="2026-10-15" start="13:10" end="14:40">
+        <topic>Наблюдение</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ПС-15-07" date="2026-10-22" start="13:10" end="14:40">
+        <topic>Кодирование ответов</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ПС-15-08" date="2026-10-29" start="13:10" end="14:40">
+        <topic>Согласованность наблюдателей</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ПС-15-09" date="2026-11-05" start="13:10" end="14:40">
+        <topic>Интерпретация результатов</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ПС-15-10" date="2026-11-12" start="13:10" end="14:40">
+        <topic>Ограничения исследования</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ПС-15-11" date="2026-11-19" start="13:10" end="14:40">
+        <topic>Структура отчёта</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ПС-15-12" date="2026-11-26" start="13:10" end="14:40">
+        <topic>Обсуждение выводов</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ПС-15-13" date="2026-12-03" start="13:10" end="14:40">
+        <topic>Исследовательский вопрос</topic>
+        <purpose>Доработка по замечаниям и проверка результата</purpose>
+      </booking>
+      <booking id="ПС-15-14" date="2026-12-10" start="13:10" end="14:40">
+        <topic>Гипотеза</topic>
+        <purpose>Доработка по замечаниям и проверка результата</purpose>
+      </booking>
+      <booking id="ПС-15-15" date="2026-12-17" start="13:10" end="14:40">
+        <topic>Шкалы наблюдения</topic>
+        <purpose>Доработка по замечаниям и проверка результата</purpose>
+      </booking>
+      <booking id="ПС-15-16" date="2026-12-24" start="13:10" end="14:40">
+        <topic>План эксперимента</topic>
+        <purpose>Доработка по замечаниям и проверка результата</purpose>
+      </booking>
+      <booking id="ПС-15-17" date="2027-01-14" start="13:10" end="14:40">
+        <topic>Инструкция участникам</topic>
+        <purpose>Доработка по замечаниям и проверка результата</purpose>
+      </booking>
+      <booking id="ПС-15-18" date="2027-01-21" start="13:10" end="14:40">
+        <topic>Наблюдение</topic>
+        <purpose>Доработка по замечаниям и проверка результата</purpose>
+      </booking>
+    </group>
+    <group code="ПС-16" seats="43">
+      <booking id="ПС-16-01" date="2026-09-10" start="15:00" end="16:30">
+        <topic>Исследовательский вопрос</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ПС-16-02" date="2026-09-17" start="15:00" end="16:30">
+        <topic>Гипотеза</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ПС-16-03" date="2026-09-24" start="15:00" end="16:30">
+        <topic>Шкалы наблюдения</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ПС-16-04" date="2026-10-01" start="15:00" end="16:30">
+        <topic>План эксперимента</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ПС-16-05" date="2026-10-08" start="15:00" end="16:30">
+        <topic>Инструкция участникам</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ПС-16-06" date="2026-10-15" start="15:00" end="16:30">
+        <topic>Наблюдение</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ПС-16-07" date="2026-10-22" start="15:00" end="16:30">
+        <topic>Кодирование ответов</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ПС-16-08" date="2026-10-29" start="15:00" end="16:30">
+        <topic>Согласованность наблюдателей</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ПС-16-09" date="2026-11-05" start="15:00" end="16:30">
+        <topic>Интерпретация результатов</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ПС-16-10" date="2026-11-12" start="15:00" end="16:30">
+        <topic>Ограничения исследования</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ПС-16-11" date="2026-11-19" start="15:00" end="16:30">
+        <topic>Структура отчёта</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ПС-16-12" date="2026-11-26" start="15:00" end="16:30">
+        <topic>Обсуждение выводов</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ПС-16-13" date="2026-12-03" start="15:00" end="16:30">
+        <topic>Исследовательский вопрос</topic>
+        <purpose>Доработка по замечаниям и проверка результата</purpose>
+      </booking>
+      <booking id="ПС-16-14" date="2026-12-10" start="15:00" end="16:30">
+        <topic>Гипотеза</topic>
+        <purpose>Доработка по замечаниям и проверка результата</purpose>
+      </booking>
+      <booking id="ПС-16-15" date="2026-12-17" start="15:00" end="16:30">
+        <topic>Шкалы наблюдения</topic>
+        <purpose>Доработка по замечаниям и проверка результата</purpose>
+      </booking>
+      <booking id="ПС-16-16" date="2026-12-24" start="15:00" end="16:30">
+        <topic>План эксперимента</topic>
+        <purpose>Доработка по замечаниям и проверка результата</purpose>
+      </booking>
+      <booking id="ПС-16-17" date="2027-01-14" start="15:00" end="16:30">
+        <topic>Инструкция участникам</topic>
+        <purpose>Доработка по замечаниям и проверка результата</purpose>
+      </booking>
+      <booking id="ПС-16-18" date="2027-01-21" start="15:00" end="16:30">
+        <topic>Наблюдение</topic>
+        <purpose>Доработка по замечаниям и проверка результата</purpose>
+      </booking>
+    </group>
+    <group code="ПС-17" seats="46">
+      <booking id="ПС-17-01" date="2026-09-11" start="09:00" end="10:30">
+        <topic>Исследовательский вопрос</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ПС-17-02" date="2026-09-18" start="09:00" end="10:30">
+        <topic>Гипотеза</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ПС-17-03" date="2026-09-25" start="09:00" end="10:30">
+        <topic>Шкалы наблюдения</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ПС-17-04" date="2026-10-02" start="09:00" end="10:30">
+        <topic>План эксперимента</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ПС-17-05" date="2026-10-09" start="09:00" end="10:30">
+        <topic>Инструкция участникам</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ПС-17-06" date="2026-10-16" start="09:00" end="10:30">
+        <topic>Наблюдение</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ПС-17-07" date="2026-10-23" start="09:00" end="10:30">
+        <topic>Кодирование ответов</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ПС-17-08" date="2026-10-30" start="09:00" end="10:30">
+        <topic>Согласованность наблюдателей</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ПС-17-09" date="2026-11-06" start="09:00" end="10:30">
+        <topic>Интерпретация результатов</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ПС-17-10" date="2026-11-13" start="09:00" end="10:30">
+        <topic>Ограничения исследования</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ПС-17-11" date="2026-11-20" start="09:00" end="10:30">
+        <topic>Структура отчёта</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ПС-17-12" date="2026-11-27" start="09:00" end="10:30">
+        <topic>Обсуждение выводов</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ПС-17-13" date="2026-12-04" start="09:00" end="10:30">
+        <topic>Исследовательский вопрос</topic>
+        <purpose>Доработка по замечаниям и проверка результата</purpose>
+      </booking>
+      <booking id="ПС-17-14" date="2026-12-11" start="09:00" end="10:30">
+        <topic>Гипотеза</topic>
+        <purpose>Доработка по замечаниям и проверка результата</purpose>
+      </booking>
+      <booking id="ПС-17-15" date="2026-12-18" start="09:00" end="10:30">
+        <topic>Шкалы наблюдения</topic>
+        <purpose>Доработка по замечаниям и проверка результата</purpose>
+      </booking>
+      <booking id="ПС-17-16" date="2026-12-25" start="09:00" end="10:30">
+        <topic>План эксперимента</topic>
+        <purpose>Доработка по замечаниям и проверка результата</purpose>
+      </booking>
+      <booking id="ПС-17-17" date="2027-01-15" start="09:00" end="10:30">
+        <topic>Инструкция участникам</topic>
+        <purpose>Доработка по замечаниям и проверка результата</purpose>
+      </booking>
+      <booking id="ПС-17-18" date="2027-01-22" start="09:00" end="10:30">
+        <topic>Наблюдение</topic>
+        <purpose>Доработка по замечаниям и проверка результата</purpose>
+      </booking>
+    </group>
+    <group code="ПС-18" seats="45">
+      <booking id="ПС-18-01" date="2026-09-11" start="10:50" end="12:20">
+        <topic>Исследовательский вопрос</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ПС-18-02" date="2026-09-18" start="10:50" end="12:20">
+        <topic>Гипотеза</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ПС-18-03" date="2026-09-25" start="10:50" end="12:20">
+        <topic>Шкалы наблюдения</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ПС-18-04" date="2026-10-02" start="10:50" end="12:20">
+        <topic>План эксперимента</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ПС-18-05" date="2026-10-09" start="10:50" end="12:20">
+        <topic>Инструкция участникам</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ПС-18-06" date="2026-10-16" start="10:50" end="12:20">
+        <topic>Наблюдение</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ПС-18-07" date="2026-10-23" start="10:50" end="12:20">
+        <topic>Кодирование ответов</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ПС-18-08" date="2026-10-30" start="10:50" end="12:20">
+        <topic>Согласованность наблюдателей</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ПС-18-09" date="2026-11-06" start="10:50" end="12:20">
+        <topic>Интерпретация результатов</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ПС-18-10" date="2026-11-13" start="10:50" end="12:20">
+        <topic>Ограничения исследования</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ПС-18-11" date="2026-11-20" start="10:50" end="12:20">
+        <topic>Структура отчёта</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ПС-18-12" date="2026-11-27" start="10:50" end="12:20">
+        <topic>Обсуждение выводов</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ПС-18-13" date="2026-12-04" start="10:50" end="12:20">
+        <topic>Исследовательский вопрос</topic>
+        <purpose>Доработка по замечаниям и проверка результата</purpose>
+      </booking>
+      <booking id="ПС-18-14" date="2026-12-11" start="10:50" end="12:20">
+        <topic>Гипотеза</topic>
+        <purpose>Доработка по замечаниям и проверка результата</purpose>
+      </booking>
+      <booking id="ПС-18-15" date="2026-12-18" start="10:50" end="12:20">
+        <topic>Шкалы наблюдения</topic>
+        <purpose>Доработка по замечаниям и проверка результата</purpose>
+      </booking>
+      <booking id="ПС-18-16" date="2026-12-25" start="10:50" end="12:20">
+        <topic>План эксперимента</topic>
+        <purpose>Доработка по замечаниям и проверка результата</purpose>
+      </booking>
+      <booking id="ПС-18-17" date="2027-01-15" start="10:50" end="12:20">
+        <topic>Инструкция участникам</topic>
+        <purpose>Доработка по замечаниям и проверка результата</purpose>
+      </booking>
+      <booking id="ПС-18-18" date="2027-01-22" start="10:50" end="12:20">
+        <topic>Наблюдение</topic>
+        <purpose>Доработка по замечаниям и проверка результата</purpose>
+      </booking>
+    </group>
+    <group code="ПС-19" seats="44">
+      <booking id="ПС-19-01" date="2026-09-11" start="13:10" end="14:40">
+        <topic>Исследовательский вопрос</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ПС-19-02" date="2026-09-18" start="13:10" end="14:40">
+        <topic>Гипотеза</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ПС-19-03" date="2026-09-25" start="13:10" end="14:40">
+        <topic>Шкалы наблюдения</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ПС-19-04" date="2026-10-02" start="13:10" end="14:40">
+        <topic>План эксперимента</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ПС-19-05" date="2026-10-09" start="13:10" end="14:40">
+        <topic>Инструкция участникам</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ПС-19-06" date="2026-10-16" start="13:10" end="14:40">
+        <topic>Наблюдение</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ПС-19-07" date="2026-10-23" start="13:10" end="14:40">
+        <topic>Кодирование ответов</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ПС-19-08" date="2026-10-30" start="13:10" end="14:40">
+        <topic>Согласованность наблюдателей</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ПС-19-09" date="2026-11-06" start="13:10" end="14:40">
+        <topic>Интерпретация результатов</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ПС-19-10" date="2026-11-13" start="13:10" end="14:40">
+        <topic>Ограничения исследования</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ПС-19-11" date="2026-11-20" start="13:10" end="14:40">
+        <topic>Структура отчёта</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ПС-19-12" date="2026-11-27" start="13:10" end="14:40">
+        <topic>Обсуждение выводов</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ПС-19-13" date="2026-12-04" start="13:10" end="14:40">
+        <topic>Исследовательский вопрос</topic>
+        <purpose>Доработка по замечаниям и проверка результата</purpose>
+      </booking>
+      <booking id="ПС-19-14" date="2026-12-11" start="13:10" end="14:40">
+        <topic>Гипотеза</topic>
+        <purpose>Доработка по замечаниям и проверка результата</purpose>
+      </booking>
+      <booking id="ПС-19-15" date="2026-12-18" start="13:10" end="14:40">
+        <topic>Шкалы наблюдения</topic>
+        <purpose>Доработка по замечаниям и проверка результата</purpose>
+      </booking>
+      <booking id="ПС-19-16" date="2026-12-25" start="13:10" end="14:40">
+        <topic>План эксперимента</topic>
+        <purpose>Доработка по замечаниям и проверка результата</purpose>
+      </booking>
+      <booking id="ПС-19-17" date="2027-01-15" start="13:10" end="14:40">
+        <topic>Инструкция участникам</topic>
+        <purpose>Доработка по замечаниям и проверка результата</purpose>
+      </booking>
+      <booking id="ПС-19-18" date="2027-01-22" start="13:10" end="14:40">
+        <topic>Наблюдение</topic>
+        <purpose>Доработка по замечаниям и проверка результата</purpose>
+      </booking>
+    </group>
+    <group code="ПС-20" seats="43">
+      <booking id="ПС-20-01" date="2026-09-11" start="15:00" end="16:30">
+        <topic>Исследовательский вопрос</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ПС-20-02" date="2026-09-18" start="15:00" end="16:30">
+        <topic>Гипотеза</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ПС-20-03" date="2026-09-25" start="15:00" end="16:30">
+        <topic>Шкалы наблюдения</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ПС-20-04" date="2026-10-02" start="15:00" end="16:30">
+        <topic>План эксперимента</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ПС-20-05" date="2026-10-09" start="15:00" end="16:30">
+        <topic>Инструкция участникам</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ПС-20-06" date="2026-10-16" start="15:00" end="16:30">
+        <topic>Наблюдение</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ПС-20-07" date="2026-10-23" start="15:00" end="16:30">
+        <topic>Кодирование ответов</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ПС-20-08" date="2026-10-30" start="15:00" end="16:30">
+        <topic>Согласованность наблюдателей</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ПС-20-09" date="2026-11-06" start="15:00" end="16:30">
+        <topic>Интерпретация результатов</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ПС-20-10" date="2026-11-13" start="15:00" end="16:30">
+        <topic>Ограничения исследования</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ПС-20-11" date="2026-11-20" start="15:00" end="16:30">
+        <topic>Структура отчёта</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ПС-20-12" date="2026-11-27" start="15:00" end="16:30">
+        <topic>Обсуждение выводов</topic>
+        <purpose>Разбор и практическое задание</purpose>
+      </booking>
+      <booking id="ПС-20-13" date="2026-12-04" start="15:00" end="16:30">
+        <topic>Исследовательский вопрос</topic>
+        <purpose>Доработка по замечаниям и проверка результата</purpose>
+      </booking>
+      <booking id="ПС-20-14" date="2026-12-11" start="15:00" end="16:30">
+        <topic>Гипотеза</topic>
+        <purpose>Доработка по замечаниям и проверка результата</purpose>
+      </booking>
+      <booking id="ПС-20-15" date="2026-12-18" start="15:00" end="16:30">
+        <topic>Шкалы наблюдения</topic>
+        <purpose>Доработка по замечаниям и проверка результата</purpose>
+      </booking>
+      <booking id="ПС-20-16" date="2026-12-25" start="15:00" end="16:30">
+        <topic>План эксперимента</topic>
+        <purpose>Доработка по замечаниям и проверка результата</purpose>
+      </booking>
+      <booking id="ПС-20-17" date="2027-01-15" start="15:00" end="16:30">
+        <topic>Инструкция участникам</topic>
+        <purpose>Доработка по замечаниям и проверка результата</purpose>
+      </booking>
+      <booking id="ПС-20-18" date="2027-01-22" start="15:00" end="16:30">
+        <topic>Наблюдение</topic>
+        <purpose>Доработка по замечаниям и проверка результата</purpose>
+      </booking>
+    </group>
+  </schedule>
+</assignment>

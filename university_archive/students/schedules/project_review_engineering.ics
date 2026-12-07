@@ -1,0 +1,225 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+CALSCALE:GREGORIAN
+PRODID:-//University Archive//Project Review//RU
+BEGIN:VEVENT
+UID:review-engineering-01@archive.example
+DTSTAMP:20261207T090000Z
+DTSTART:20270125T060000Z
+DTEND:20270125T064500Z
+SUMMARY:Защита проекта — ИН-01
+LOCATION:Аудитория 209
+DESCRIPTION:Направление «Инженерия». Тема про
+ верки — Выбор материалов. Черновик сдат
+ ь до 22.01.2027.
+END:VEVENT
+BEGIN:VEVENT
+UID:review-engineering-02@archive.example
+DTSTAMP:20261207T090000Z
+DTSTART:20270125T070000Z
+DTEND:20270125T074500Z
+SUMMARY:Защита проекта — ИН-02
+LOCATION:Аудитория 209
+DESCRIPTION:Направление «Инженерия». Тема про
+ верки — Сборочный чертёж. Черновик сдат
+ ь до 22.01.2027.
+END:VEVENT
+BEGIN:VEVENT
+UID:review-engineering-03@archive.example
+DTSTAMP:20261207T090000Z
+DTSTART:20270125T080000Z
+DTEND:20270125T084500Z
+SUMMARY:Защита проекта — ИН-03
+LOCATION:Аудитория 209
+DESCRIPTION:Направление «Инженерия». Тема про
+ верки — Размеры и допуски. Черновик сдат
+ ь до 22.01.2027.
+END:VEVENT
+BEGIN:VEVENT
+UID:review-engineering-04@archive.example
+DTSTAMP:20261207T090000Z
+DTSTART:20270125T090000Z
+DTEND:20270125T094500Z
+SUMMARY:Защита проекта — ИН-04
+LOCATION:Аудитория 209
+DESCRIPTION:Направление «Инженерия». Тема про
+ верки — Спецификация. Черновик сдать до 
+ 22.01.2027.
+END:VEVENT
+BEGIN:VEVENT
+UID:review-engineering-05@archive.example
+DTSTAMP:20261207T090000Z
+DTSTART:20270126T060000Z
+DTEND:20270126T064500Z
+SUMMARY:Защита проекта — ИН-05
+LOCATION:Аудитория 209
+DESCRIPTION:Направление «Инженерия». Тема про
+ верки — Подготовка деталей. Черновик сд
+ ать до 23.01.2027.
+END:VEVENT
+BEGIN:VEVENT
+UID:review-engineering-06@archive.example
+DTSTAMP:20261207T090000Z
+DTSTART:20270126T070000Z
+DTEND:20270126T074500Z
+SUMMARY:Защита проекта — ИН-06
+LOCATION:Аудитория 209
+DESCRIPTION:Направление «Инженерия». Тема про
+ верки — Сборка макета. Черновик сдать до
+  23.01.2027.
+END:VEVENT
+BEGIN:VEVENT
+UID:review-engineering-07@archive.example
+DTSTAMP:20261207T090000Z
+DTSTART:20270126T080000Z
+DTEND:20270126T084500Z
+SUMMARY:Защита проекта — ИН-07
+LOCATION:Аудитория 209
+DESCRIPTION:Направление «Инженерия». Тема про
+ верки — Контроль размеров. Черновик сда
+ ть до 23.01.2027.
+END:VEVENT
+BEGIN:VEVENT
+UID:review-engineering-08@archive.example
+DTSTAMP:20261207T090000Z
+DTSTART:20270126T090000Z
+DTEND:20270126T094500Z
+SUMMARY:Защита проекта — ИН-08
+LOCATION:Аудитория 209
+DESCRIPTION:Направление «Инженерия». Тема про
+ верки — Протокол испытаний. Черновик сд
+ ать до 23.01.2027.
+END:VEVENT
+BEGIN:VEVENT
+UID:review-engineering-09@archive.example
+DTSTAMP:20261207T090000Z
+DTSTART:20270127T060000Z
+DTEND:20270127T064500Z
+SUMMARY:Защита проекта — ИН-09
+LOCATION:Аудитория 209
+DESCRIPTION:Направление «Инженерия». Тема про
+ верки — Устранение дефектов. Черновик с
+ дать до 24.01.2027.
+END:VEVENT
+BEGIN:VEVENT
+UID:review-engineering-10@archive.example
+DTSTAMP:20261207T090000Z
+DTSTART:20270127T070000Z
+DTEND:20270127T074500Z
+SUMMARY:Защита проекта — ИН-10
+LOCATION:Аудитория 209
+DESCRIPTION:Направление «Инженерия». Тема про
+ верки — Приёмка макета. Черновик сдать д
+ о 24.01.2027.
+END:VEVENT
+BEGIN:VEVENT
+UID:review-engineering-11@archive.example
+DTSTAMP:20261207T090000Z
+DTSTART:20270127T080000Z
+DTEND:20270127T084500Z
+SUMMARY:Защита проекта — ИН-11
+LOCATION:Аудитория 209
+DESCRIPTION:Направление «Инженерия». Тема про
+ верки — Требования к макету. Черновик сд
+ ать до 24.01.2027.
+END:VEVENT
+BEGIN:VEVENT
+UID:review-engineering-12@archive.example
+DTSTAMP:20261207T090000Z
+DTSTART:20270127T090000Z
+DTEND:20270127T094500Z
+SUMMARY:Защита проекта — ИН-12
+LOCATION:Аудитория 209
+DESCRIPTION:Направление «Инженерия». Тема про
+ верки — Структурная схема. Черновик сда
+ ть до 24.01.2027.
+END:VEVENT
+BEGIN:VEVENT
+UID:review-engineering-13@archive.example
+DTSTAMP:20261207T090000Z
+DTSTART:20270128T060000Z
+DTEND:20270128T064500Z
+SUMMARY:Защита проекта — ИН-13
+LOCATION:Аудитория 209
+DESCRIPTION:Направление «Инженерия». Тема про
+ верки — Выбор материалов. Черновик сдат
+ ь до 25.01.2027.
+END:VEVENT
+BEGIN:VEVENT
+UID:review-engineering-14@archive.example
+DTSTAMP:20261207T090000Z
+DTSTART:20270128T070000Z
+DTEND:20270128T074500Z
+SUMMARY:Защита проекта — ИН-14
+LOCATION:Аудитория 209
+DESCRIPTION:Направление «Инженерия». Тема про
+ верки — Сборочный чертёж. Черновик сдат
+ ь до 25.01.2027.
+END:VEVENT
+BEGIN:VEVENT
+UID:review-engineering-15@archive.example
+DTSTAMP:20261207T090000Z
+DTSTART:20270128T080000Z
+DTEND:20270128T084500Z
+SUMMARY:Защита проекта — ИН-15
+LOCATION:Аудитория 209
+DESCRIPTION:Направление «Инженерия». Тема про
+ верки — Размеры и допуски. Черновик сдат
+ ь до 25.01.2027.
+END:VEVENT
+BEGIN:VEVENT
+UID:review-engineering-16@archive.example
+DTSTAMP:20261207T090000Z
+DTSTART:20270128T090000Z
+DTEND:20270128T094500Z
+SUMMARY:Защита проекта — ИН-16
+LOCATION:Аудитория 209
+DESCRIPTION:Направление «Инженерия». Тема про
+ верки — Требования к макету. Черновик сд
+ ать до 25.01.2027.
+END:VEVENT
+BEGIN:VEVENT
+UID:review-engineering-17@archive.example
+DTSTAMP:20261207T090000Z
+DTSTART:20270129T060000Z
+DTEND:20270129T064500Z
+SUMMARY:Защита проекта — ИН-17
+LOCATION:Аудитория 209
+DESCRIPTION:Направление «Инженерия». Тема про
+ верки — Структурная схема. Черновик сда
+ ть до 26.01.2027.
+END:VEVENT
+BEGIN:VEVENT
+UID:review-engineering-18@archive.example
+DTSTAMP:20261207T090000Z
+DTSTART:20270129T070000Z
+DTEND:20270129T074500Z
+SUMMARY:Защита проекта — ИН-18
+LOCATION:Аудитория 209
+DESCRIPTION:Направление «Инженерия». Тема про
+ верки — Выбор материалов. Черновик сдат
+ ь до 26.01.2027.
+END:VEVENT
+BEGIN:VEVENT
+UID:review-engineering-19@archive.example
+DTSTAMP:20261207T090000Z
+DTSTART:20270129T080000Z
+DTEND:20270129T084500Z
+SUMMARY:Защита проекта — ИН-19
+LOCATION:Аудитория 209
+DESCRIPTION:Направление «Инженерия». Тема про
+ верки — Сборочный чертёж. Черновик сдат
+ ь до 26.01.2027.
+END:VEVENT
+BEGIN:VEVENT
+UID:review-engineering-20@archive.example
+DTSTAMP:20261207T090000Z
+DTSTART:20270129T090000Z
+DTEND:20270129T094500Z
+SUMMARY:Защита проекта — ИН-20
+LOCATION:Аудитория 209
+DESCRIPTION:Направление «Инженерия». Тема про
+ верки — Размеры и допуски. Черновик сдат
+ ь до 26.01.2027.
+END:VEVENT
+END:VCALENDAR

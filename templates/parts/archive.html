@@ -1,0 +1,43 @@
+{% set can_select = user.role != 'auditor' %}
+{% set confirm_bulk = user.role == 'admin' and request.args.get('status') == 'pending_deletion' %}
+{% macro archive_return() %}
+  {{ token() }}<input type="hidden" name="archive_query" value="{{ request.args.to_dict()|urlencode }}">
+{% endmacro %}
+<section class="filters card"><div class="card-heading"><div><span class="eyebrow">Каталог документов</span><h2>Найти нужные файлы</h2></div><span class="tag">{{ total }} по условиям поиска</span></div>
+<form method="get" class="filter-form"><div class="filter-grid"><label class="search-field">Поиск<input name="q" placeholder="Название, путь или владелец" value="{{ request.args.get('q','') }}"></label><label>Статус<select name="status"><option value="">Все статусы</option>{% for key,label in [('active','Рабочие'),('archived','Архивные'),('missing','Отсутствуют'),('pending_deletion','Запрошено удаление')] %}<option value="{{ key }}" {% if request.args.get('status')==key %}selected{% endif %}>{{ label }}</option>{% endfor %}</select></label><label>Категория хранения<select name="category"><option value="">Все категории</option>{% for key in categories %}<option value="{{ key }}" {% if request.args.get('category')==key %}selected{% endif %}>{{ category_labels.get(key,key) }}</option>{% endfor %}</select></label><label>Тип файла<input name="extension" placeholder="Например, .txt" value="{{ request.args.get('extension','') }}"></label><label>Размер от, байт<input type="number" min="0" name="min_size" placeholder="0" value="{{ request.args.get('min_size','') }}"></label><label>Размер до, байт<input type="number" min="0" name="max_size" placeholder="Без ограничения" value="{{ request.args.get('max_size','') }}"></label><label>Обращение до<input type="date" name="access_before" value="{{ request.args.get('access_before','') }}"></label><label>Сортировка<select name="sort">{% for key,label in [('name','По названию'),('size','Сначала большие'),('modified','Недавно изменённые'),('access','Давно не использовались')] %}<option value="{{ key }}" {% if request.args.get('sort')==key %}selected{% endif %}>{{ label }}</option>{% endfor %}</select></label><label>Файлов на странице<select name="per_page">{% for n in [10,20,50] %}<option value="{{ n }}" {% if per_page==n %}selected{% endif %}>{{ n }}</option>{% endfor %}</select></label></div><div class="filter-footer"><p class="hint">Категория определяет срок хранения: основные, временные документы или резервные копии.</p><div class="actions"><a class="button secondary" href="/archive">Сбросить</a><button>Применить фильтры</button></div></div></form></section>
+<div id="archive-notice" class="archive-notice" role="status" aria-atomic="true"></div>
+<div id="archive-results">
+<div class="toolbar"><div class="actions">{% if user.role != 'auditor' %}<a class="button light" href="/files/new">＋ Загрузить документ</a>{% endif %}{% if user.role in ['admin','steward'] %}<form action="/scan" method="post">{{ token() }}<button class="outline">Обновить инвентаризацию</button></form>{% endif %}{% if user.role=='admin' %}<a class="button outline" href="{{ url_for('archive',status='pending_deletion') }}">Запросы на удаление</a><form action="/lifecycle" method="post">{{ token() }}<button class="outline">Применить сроки хранения</button></form>{% endif %}</div><span>{{ total }} файлов · страница {{ current_page }} / {{ pages }}</span></div>
+<section class="table-card">
+{% if can_select and rows %}
+<form id="archive-bulk-delete" class="archive-bulk" method="post" data-archive-action
+      action="{{ url_for('bulk_delete' if confirm_bulk else 'request_bulk_delete') }}">
+  {{ archive_return() }}
+  <span class="archive-selection" aria-live="polite"></span>
+  {% if confirm_bulk %}
+    <label>Подтверждение<input name="confirm" placeholder="Введите DELETE" required></label>
+  {% endif %}
+  <button class="{{ 'danger' if confirm_bulk else 'secondary' }}">{{ 'Удалить выбранные' if confirm_bulk else 'Запросить удаление выбранных' }}</button>
+  {% if user.role == 'admin' and not confirm_bulk %}
+    <button class="secondary" formaction="{{ url_for('bulk_archive_files') }}" data-bulk-archive>Архивировать выбранные</button>
+  {% endif %}
+</form>
+{% endif %}
+<div class="scroll"><table><tr>{% if can_select %}<th class="archive-check">
+  <input type="checkbox" class="archive-select-all" aria-label="Выбрать все доступные файлы на странице" hidden>
+</th>{% endif %}<th>Файл / путь</th><th>Байт / тип</th><th>Владелец / категория</th><th>Даты</th><th>Статус</th><th>Действия</th></tr>{% for f in rows %}<tr id="archive-file-{{ f.id }}">
+{% if can_select %}<td class="archive-check">
+  {% if (f.deletion_requested if confirm_bulk else not f.deletion_requested) %}
+    <input type="checkbox" name="file_ids" value="{{ f.id }}" form="archive-bulk-delete"{% if f.status == 'active' %} data-archivable{% endif %} aria-label="Выбрать {{ f.name }}">
+  {% endif %}
+</td>{% endif %}<td><a href="{{ url_for('file_view',rid=f.id) }}" target="_blank" rel="noopener">{{ f.name }}</a><small>{{ f.path }}</small></td><td>{{ f.size }}<small>{{ f.extension }}</small></td><td>{{ f.owner or 'Не указан' }}<small>{{ category_labels.get(f.category,f.category) }}</small></td><td>
+  <dl class="archive-dates">
+    {% for label, date in [('Создан', f.created), ('Изменён', f.modified), ('Обращение', f.last_access)] %}
+      <dt>{{ label }}</dt>
+      <dd>{{ date.strftime('%d.%m.%Y %H:%M') if date else 'Не указано' }}</dd>
+    {% endfor %}
+  </dl>
+</td><td><span class="status-badge {{ f.status }}">{{ status_labels.get(f.status,f.status) }}</span>{% if f.deletion_requested %}<small class="pending">Запрошено удаление<br>Инициатор: {{ f.deletion_requested }}</small>{% endif %}</td><td><details class="row-actions"><summary>Действия</summary>{% if user.role != 'auditor' %}<a href="/files/{{ f.id }}/edit">Метаданные</a>{% if not f.deletion_requested %}<form method="post" data-archive-action action="{{ url_for('request_delete', rid=f.id) }}">{{ archive_return() }}<button>Запросить удаление</button></form>{% endif %}{% endif %}{% if user.role == 'admin' and f.deletion_requested %}<small>Запрос: {{ f.deletion_requested }}</small><form method="post" data-archive-action action="{{ url_for('delete', rid=f.id) }}">{{ archive_return() }}<input name="confirm" placeholder="Введите DELETE" required><button class="danger">Подтвердить удаление</button></form><form method="post" data-archive-action action="{{ url_for('reject_delete', rid=f.id) }}">{{ archive_return() }}<button>Отклонить удаление</button></form>{% endif %}</details></td></tr>{% else %}<tr><td colspan="{{ 7 if can_select else 6 }}">Записей нет.</td></tr>{% endfor %}</table></div>
+
+<div class="pagination"><span>{% if total %}Показаны {{ (current_page-1)*per_page+1 }}–{{ [current_page*per_page,total]|min }} из {{ total }}{% else %}По вашему запросу файлов нет{% endif %}</span><nav aria-label="Страницы архива">{% if current_page>1 %}<a href="{{ page_links[current_page-1] }}" aria-label="Предыдущая страница">←</a>{% endif %}{% for n in range(1,pages+1) %}{% if n==1 or n==pages or (n-current_page)|abs<=2 %}<a href="{{ page_links[n] }}" {% if n==current_page %}class="selected" aria-current="page"{% endif %}>{{ n }}</a>{% elif n==current_page-3 or n==current_page+3 %}<span>…</span>{% endif %}{% endfor %}{% if current_page<pages %}<a href="{{ page_links[current_page+1] }}" aria-label="Следующая страница">→</a>{% endif %}</nav></div></section>
+</div>

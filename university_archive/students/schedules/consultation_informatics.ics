@@ -1,0 +1,975 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//University Archive//Consultations//RU
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:consultation-informatics-20261209@archive.example
+DTSTAMP:20261118T090000Z
+DTSTART:20261209T120000Z
+DTEND:20261209T130000Z
+SUMMARY:Консультация — Информатика
+LOCATION:Аудитория 201
+DESCRIPTION:Общая консультация по направлению
+  «Информатика».
+END:VEVENT
+BEGIN:VEVENT
+UID:informatics-20260914-01@archive.example
+DTSTAMP:20261118T090000Z
+DTSTART:20260914T050000Z
+DTEND:20260914T054500Z
+SUMMARY:Консультация группы ИТ-01 — Информат
+ ика
+LOCATION:Аудитория 201
+DESCRIPTION:Проект «проектирование университ
+ етского каталога». Подготовить вопросы 
+ по заданию и материалы к обсуждению.
+END:VEVENT
+BEGIN:VEVENT
+UID:informatics-20260914-02@archive.example
+DTSTAMP:20261118T090000Z
+DTSTART:20260914T060000Z
+DTEND:20260914T064500Z
+SUMMARY:Консультация группы ИТ-02 — Информат
+ ика
+LOCATION:Аудитория 201
+DESCRIPTION:Проект «проектирование университ
+ етского каталога». Подготовить вопросы 
+ по заданию и материалы к обсуждению.
+END:VEVENT
+BEGIN:VEVENT
+UID:informatics-20260914-03@archive.example
+DTSTAMP:20261118T090000Z
+DTSTART:20260914T070000Z
+DTEND:20260914T074500Z
+SUMMARY:Консультация группы ИТ-03 — Информат
+ ика
+LOCATION:Аудитория 201
+DESCRIPTION:Проект «проектирование университ
+ етского каталога». Подготовить вопросы 
+ по заданию и материалы к обсуждению.
+END:VEVENT
+BEGIN:VEVENT
+UID:informatics-20260914-04@archive.example
+DTSTAMP:20261118T090000Z
+DTSTART:20260914T080000Z
+DTEND:20260914T084500Z
+SUMMARY:Консультация группы ИТ-04 — Информат
+ ика
+LOCATION:Аудитория 201
+DESCRIPTION:Проект «проектирование университ
+ етского каталога». Подготовить вопросы 
+ по заданию и материалы к обсуждению.
+END:VEVENT
+BEGIN:VEVENT
+UID:informatics-20260915-05@archive.example
+DTSTAMP:20261118T090000Z
+DTSTART:20260915T050000Z
+DTEND:20260915T054500Z
+SUMMARY:Консультация группы ИТ-05 — Информат
+ ика
+LOCATION:Аудитория 201
+DESCRIPTION:Проект «проектирование университ
+ етского каталога». Подготовить вопросы 
+ по заданию и материалы к обсуждению.
+END:VEVENT
+BEGIN:VEVENT
+UID:informatics-20260915-06@archive.example
+DTSTAMP:20261118T090000Z
+DTSTART:20260915T060000Z
+DTEND:20260915T064500Z
+SUMMARY:Консультация группы ИТ-06 — Информат
+ ика
+LOCATION:Аудитория 201
+DESCRIPTION:Проект «проектирование университ
+ етского каталога». Подготовить вопросы 
+ по заданию и материалы к обсуждению.
+END:VEVENT
+BEGIN:VEVENT
+UID:informatics-20260915-07@archive.example
+DTSTAMP:20261118T090000Z
+DTSTART:20260915T070000Z
+DTEND:20260915T074500Z
+SUMMARY:Консультация группы ИТ-07 — Информат
+ ика
+LOCATION:Аудитория 201
+DESCRIPTION:Проект «проектирование университ
+ етского каталога». Подготовить вопросы 
+ по заданию и материалы к обсуждению.
+END:VEVENT
+BEGIN:VEVENT
+UID:informatics-20260915-08@archive.example
+DTSTAMP:20261118T090000Z
+DTSTART:20260915T080000Z
+DTEND:20260915T084500Z
+SUMMARY:Консультация группы ИТ-08 — Информат
+ ика
+LOCATION:Аудитория 201
+DESCRIPTION:Проект «проектирование университ
+ етского каталога». Подготовить вопросы 
+ по заданию и материалы к обсуждению.
+END:VEVENT
+BEGIN:VEVENT
+UID:informatics-20260916-09@archive.example
+DTSTAMP:20261118T090000Z
+DTSTART:20260916T050000Z
+DTEND:20260916T054500Z
+SUMMARY:Консультация группы ИТ-09 — Информат
+ ика
+LOCATION:Аудитория 201
+DESCRIPTION:Проект «проектирование университ
+ етского каталога». Подготовить вопросы 
+ по заданию и материалы к обсуждению.
+END:VEVENT
+BEGIN:VEVENT
+UID:informatics-20260916-10@archive.example
+DTSTAMP:20261118T090000Z
+DTSTART:20260916T060000Z
+DTEND:20260916T064500Z
+SUMMARY:Консультация группы ИТ-10 — Информат
+ ика
+LOCATION:Аудитория 201
+DESCRIPTION:Проект «проектирование университ
+ етского каталога». Подготовить вопросы 
+ по заданию и материалы к обсуждению.
+END:VEVENT
+BEGIN:VEVENT
+UID:informatics-20260916-11@archive.example
+DTSTAMP:20261118T090000Z
+DTSTART:20260916T070000Z
+DTEND:20260916T074500Z
+SUMMARY:Консультация группы ИТ-11 — Информат
+ ика
+LOCATION:Аудитория 201
+DESCRIPTION:Проект «проектирование университ
+ етского каталога». Подготовить вопросы 
+ по заданию и материалы к обсуждению.
+END:VEVENT
+BEGIN:VEVENT
+UID:informatics-20260916-12@archive.example
+DTSTAMP:20261118T090000Z
+DTSTART:20260916T080000Z
+DTEND:20260916T084500Z
+SUMMARY:Консультация группы ИТ-12 — Информат
+ ика
+LOCATION:Аудитория 201
+DESCRIPTION:Проект «проектирование университ
+ етского каталога». Подготовить вопросы 
+ по заданию и материалы к обсуждению.
+END:VEVENT
+BEGIN:VEVENT
+UID:informatics-20260917-13@archive.example
+DTSTAMP:20261118T090000Z
+DTSTART:20260917T050000Z
+DTEND:20260917T054500Z
+SUMMARY:Консультация группы ИТ-13 — Информат
+ ика
+LOCATION:Аудитория 201
+DESCRIPTION:Проект «проектирование университ
+ етского каталога». Подготовить вопросы 
+ по заданию и материалы к обсуждению.
+END:VEVENT
+BEGIN:VEVENT
+UID:informatics-20260917-14@archive.example
+DTSTAMP:20261118T090000Z
+DTSTART:20260917T060000Z
+DTEND:20260917T064500Z
+SUMMARY:Консультация группы ИТ-14 — Информат
+ ика
+LOCATION:Аудитория 201
+DESCRIPTION:Проект «проектирование университ
+ етского каталога». Подготовить вопросы 
+ по заданию и материалы к обсуждению.
+END:VEVENT
+BEGIN:VEVENT
+UID:informatics-20260917-15@archive.example
+DTSTAMP:20261118T090000Z
+DTSTART:20260917T070000Z
+DTEND:20260917T074500Z
+SUMMARY:Консультация группы ИТ-15 — Информат
+ ика
+LOCATION:Аудитория 201
+DESCRIPTION:Проект «проектирование университ
+ етского каталога». Подготовить вопросы 
+ по заданию и материалы к обсуждению.
+END:VEVENT
+BEGIN:VEVENT
+UID:informatics-20260917-16@archive.example
+DTSTAMP:20261118T090000Z
+DTSTART:20260917T080000Z
+DTEND:20260917T084500Z
+SUMMARY:Консультация группы ИТ-16 — Информат
+ ика
+LOCATION:Аудитория 201
+DESCRIPTION:Проект «проектирование университ
+ етского каталога». Подготовить вопросы 
+ по заданию и материалы к обсуждению.
+END:VEVENT
+BEGIN:VEVENT
+UID:informatics-20260918-17@archive.example
+DTSTAMP:20261118T090000Z
+DTSTART:20260918T050000Z
+DTEND:20260918T054500Z
+SUMMARY:Консультация группы ИТ-17 — Информат
+ ика
+LOCATION:Аудитория 201
+DESCRIPTION:Проект «проектирование университ
+ етского каталога». Подготовить вопросы 
+ по заданию и материалы к обсуждению.
+END:VEVENT
+BEGIN:VEVENT
+UID:informatics-20260918-18@archive.example
+DTSTAMP:20261118T090000Z
+DTSTART:20260918T060000Z
+DTEND:20260918T064500Z
+SUMMARY:Консультация группы ИТ-18 — Информат
+ ика
+LOCATION:Аудитория 201
+DESCRIPTION:Проект «проектирование университ
+ етского каталога». Подготовить вопросы 
+ по заданию и материалы к обсуждению.
+END:VEVENT
+BEGIN:VEVENT
+UID:informatics-20260918-19@archive.example
+DTSTAMP:20261118T090000Z
+DTSTART:20260918T070000Z
+DTEND:20260918T074500Z
+SUMMARY:Консультация группы ИТ-19 — Информат
+ ика
+LOCATION:Аудитория 201
+DESCRIPTION:Проект «проектирование университ
+ етского каталога». Подготовить вопросы 
+ по заданию и материалы к обсуждению.
+END:VEVENT
+BEGIN:VEVENT
+UID:informatics-20260918-20@archive.example
+DTSTAMP:20261118T090000Z
+DTSTART:20260918T080000Z
+DTEND:20260918T084500Z
+SUMMARY:Консультация группы ИТ-20 — Информат
+ ика
+LOCATION:Аудитория 201
+DESCRIPTION:Проект «проектирование университ
+ етского каталога». Подготовить вопросы 
+ по заданию и материалы к обсуждению.
+END:VEVENT
+BEGIN:VEVENT
+UID:informatics-20261012-01@archive.example
+DTSTAMP:20261118T090000Z
+DTSTART:20261012T050000Z
+DTEND:20261012T054500Z
+SUMMARY:Консультация группы ИТ-01 — Информат
+ ика
+LOCATION:Аудитория 201
+DESCRIPTION:Проект «проектирование университ
+ етского каталога». Подготовить вопросы 
+ по заданию и материалы к обсуждению.
+END:VEVENT
+BEGIN:VEVENT
+UID:informatics-20261012-02@archive.example
+DTSTAMP:20261118T090000Z
+DTSTART:20261012T060000Z
+DTEND:20261012T064500Z
+SUMMARY:Консультация группы ИТ-02 — Информат
+ ика
+LOCATION:Аудитория 201
+DESCRIPTION:Проект «проектирование университ
+ етского каталога». Подготовить вопросы 
+ по заданию и материалы к обсуждению.
+END:VEVENT
+BEGIN:VEVENT
+UID:informatics-20261012-03@archive.example
+DTSTAMP:20261118T090000Z
+DTSTART:20261012T070000Z
+DTEND:20261012T074500Z
+SUMMARY:Консультация группы ИТ-03 — Информат
+ ика
+LOCATION:Аудитория 201
+DESCRIPTION:Проект «проектирование университ
+ етского каталога». Подготовить вопросы 
+ по заданию и материалы к обсуждению.
+END:VEVENT
+BEGIN:VEVENT
+UID:informatics-20261012-04@archive.example
+DTSTAMP:20261118T090000Z
+DTSTART:20261012T080000Z
+DTEND:20261012T084500Z
+SUMMARY:Консультация группы ИТ-04 — Информат
+ ика
+LOCATION:Аудитория 201
+DESCRIPTION:Проект «проектирование университ
+ етского каталога». Подготовить вопросы 
+ по заданию и материалы к обсуждению.
+END:VEVENT
+BEGIN:VEVENT
+UID:informatics-20261013-05@archive.example
+DTSTAMP:20261118T090000Z
+DTSTART:20261013T050000Z
+DTEND:20261013T054500Z
+SUMMARY:Консультация группы ИТ-05 — Информат
+ ика
+LOCATION:Аудитория 201
+DESCRIPTION:Проект «проектирование университ
+ етского каталога». Подготовить вопросы 
+ по заданию и материалы к обсуждению.
+END:VEVENT
+BEGIN:VEVENT
+UID:informatics-20261013-06@archive.example
+DTSTAMP:20261118T090000Z
+DTSTART:20261013T060000Z
+DTEND:20261013T064500Z
+SUMMARY:Консультация группы ИТ-06 — Информат
+ ика
+LOCATION:Аудитория 201
+DESCRIPTION:Проект «проектирование университ
+ етского каталога». Подготовить вопросы 
+ по заданию и материалы к обсуждению.
+END:VEVENT
+BEGIN:VEVENT
+UID:informatics-20261013-07@archive.example
+DTSTAMP:20261118T090000Z
+DTSTART:20261013T070000Z
+DTEND:20261013T074500Z
+SUMMARY:Консультация группы ИТ-07 — Информат
+ ика
+LOCATION:Аудитория 201
+DESCRIPTION:Проект «проектирование университ
+ етского каталога». Подготовить вопросы 
+ по заданию и материалы к обсуждению.
+END:VEVENT
+BEGIN:VEVENT
+UID:informatics-20261013-08@archive.example
+DTSTAMP:20261118T090000Z
+DTSTART:20261013T080000Z
+DTEND:20261013T084500Z
+SUMMARY:Консультация группы ИТ-08 — Информат
+ ика
+LOCATION:Аудитория 201
+DESCRIPTION:Проект «проектирование университ
+ етского каталога». Подготовить вопросы 
+ по заданию и материалы к обсуждению.
+END:VEVENT
+BEGIN:VEVENT
+UID:informatics-20261014-09@archive.example
+DTSTAMP:20261118T090000Z
+DTSTART:20261014T050000Z
+DTEND:20261014T054500Z
+SUMMARY:Консультация группы ИТ-09 — Информат
+ ика
+LOCATION:Аудитория 201
+DESCRIPTION:Проект «проектирование университ
+ етского каталога». Подготовить вопросы 
+ по заданию и материалы к обсуждению.
+END:VEVENT
+BEGIN:VEVENT
+UID:informatics-20261014-10@archive.example
+DTSTAMP:20261118T090000Z
+DTSTART:20261014T060000Z
+DTEND:20261014T064500Z
+SUMMARY:Консультация группы ИТ-10 — Информат
+ ика
+LOCATION:Аудитория 201
+DESCRIPTION:Проект «проектирование университ
+ етского каталога». Подготовить вопросы 
+ по заданию и материалы к обсуждению.
+END:VEVENT
+BEGIN:VEVENT
+UID:informatics-20261014-11@archive.example
+DTSTAMP:20261118T090000Z
+DTSTART:20261014T070000Z
+DTEND:20261014T074500Z
+SUMMARY:Консультация группы ИТ-11 — Информат
+ ика
+LOCATION:Аудитория 201
+DESCRIPTION:Проект «проектирование университ
+ етского каталога». Подготовить вопросы 
+ по заданию и материалы к обсуждению.
+END:VEVENT
+BEGIN:VEVENT
+UID:informatics-20261014-12@archive.example
+DTSTAMP:20261118T090000Z
+DTSTART:20261014T080000Z
+DTEND:20261014T084500Z
+SUMMARY:Консультация группы ИТ-12 — Информат
+ ика
+LOCATION:Аудитория 201
+DESCRIPTION:Проект «проектирование университ
+ етского каталога». Подготовить вопросы 
+ по заданию и материалы к обсуждению.
+END:VEVENT
+BEGIN:VEVENT
+UID:informatics-20261015-13@archive.example
+DTSTAMP:20261118T090000Z
+DTSTART:20261015T050000Z
+DTEND:20261015T054500Z
+SUMMARY:Консультация группы ИТ-13 — Информат
+ ика
+LOCATION:Аудитория 201
+DESCRIPTION:Проект «проектирование университ
+ етского каталога». Подготовить вопросы 
+ по заданию и материалы к обсуждению.
+END:VEVENT
+BEGIN:VEVENT
+UID:informatics-20261015-14@archive.example
+DTSTAMP:20261118T090000Z
+DTSTART:20261015T060000Z
+DTEND:20261015T064500Z
+SUMMARY:Консультация группы ИТ-14 — Информат
+ ика
+LOCATION:Аудитория 201
+DESCRIPTION:Проект «проектирование университ
+ етского каталога». Подготовить вопросы 
+ по заданию и материалы к обсуждению.
+END:VEVENT
+BEGIN:VEVENT
+UID:informatics-20261015-15@archive.example
+DTSTAMP:20261118T090000Z
+DTSTART:20261015T070000Z
+DTEND:20261015T074500Z
+SUMMARY:Консультация группы ИТ-15 — Информат
+ ика
+LOCATION:Аудитория 201
+DESCRIPTION:Проект «проектирование университ
+ етского каталога». Подготовить вопросы 
+ по заданию и материалы к обсуждению.
+END:VEVENT
+BEGIN:VEVENT
+UID:informatics-20261015-16@archive.example
+DTSTAMP:20261118T090000Z
+DTSTART:20261015T080000Z
+DTEND:20261015T084500Z
+SUMMARY:Консультация группы ИТ-16 — Информат
+ ика
+LOCATION:Аудитория 201
+DESCRIPTION:Проект «проектирование университ
+ етского каталога». Подготовить вопросы 
+ по заданию и материалы к обсуждению.
+END:VEVENT
+BEGIN:VEVENT
+UID:informatics-20261016-17@archive.example
+DTSTAMP:20261118T090000Z
+DTSTART:20261016T050000Z
+DTEND:20261016T054500Z
+SUMMARY:Консультация группы ИТ-17 — Информат
+ ика
+LOCATION:Аудитория 201
+DESCRIPTION:Проект «проектирование университ
+ етского каталога». Подготовить вопросы 
+ по заданию и материалы к обсуждению.
+END:VEVENT
+BEGIN:VEVENT
+UID:informatics-20261016-18@archive.example
+DTSTAMP:20261118T090000Z
+DTSTART:20261016T060000Z
+DTEND:20261016T064500Z
+SUMMARY:Консультация группы ИТ-18 — Информат
+ ика
+LOCATION:Аудитория 201
+DESCRIPTION:Проект «проектирование университ
+ етского каталога». Подготовить вопросы 
+ по заданию и материалы к обсуждению.
+END:VEVENT
+BEGIN:VEVENT
+UID:informatics-20261016-19@archive.example
+DTSTAMP:20261118T090000Z
+DTSTART:20261016T070000Z
+DTEND:20261016T074500Z
+SUMMARY:Консультация группы ИТ-19 — Информат
+ ика
+LOCATION:Аудитория 201
+DESCRIPTION:Проект «проектирование университ
+ етского каталога». Подготовить вопросы 
+ по заданию и материалы к обсуждению.
+END:VEVENT
+BEGIN:VEVENT
+UID:informatics-20261016-20@archive.example
+DTSTAMP:20261118T090000Z
+DTSTART:20261016T080000Z
+DTEND:20261016T084500Z
+SUMMARY:Консультация группы ИТ-20 — Информат
+ ика
+LOCATION:Аудитория 201
+DESCRIPTION:Проект «проектирование университ
+ етского каталога». Подготовить вопросы 
+ по заданию и материалы к обсуждению.
+END:VEVENT
+BEGIN:VEVENT
+UID:informatics-20261116-01@archive.example
+DTSTAMP:20261118T090000Z
+DTSTART:20261116T050000Z
+DTEND:20261116T054500Z
+SUMMARY:Консультация группы ИТ-01 — Информат
+ ика
+LOCATION:Аудитория 201
+DESCRIPTION:Проект «проектирование университ
+ етского каталога». Подготовить вопросы 
+ по заданию и материалы к обсуждению.
+END:VEVENT
+BEGIN:VEVENT
+UID:informatics-20261116-02@archive.example
+DTSTAMP:20261118T090000Z
+DTSTART:20261116T060000Z
+DTEND:20261116T064500Z
+SUMMARY:Консультация группы ИТ-02 — Информат
+ ика
+LOCATION:Аудитория 201
+DESCRIPTION:Проект «проектирование университ
+ етского каталога». Подготовить вопросы 
+ по заданию и материалы к обсуждению.
+END:VEVENT
+BEGIN:VEVENT
+UID:informatics-20261116-03@archive.example
+DTSTAMP:20261118T090000Z
+DTSTART:20261116T070000Z
+DTEND:20261116T074500Z
+SUMMARY:Консультация группы ИТ-03 — Информат
+ ика
+LOCATION:Аудитория 201
+DESCRIPTION:Проект «проектирование университ
+ етского каталога». Подготовить вопросы 
+ по заданию и материалы к обсуждению.
+END:VEVENT
+BEGIN:VEVENT
+UID:informatics-20261116-04@archive.example
+DTSTAMP:20261118T090000Z
+DTSTART:20261116T080000Z
+DTEND:20261116T084500Z
+SUMMARY:Консультация группы ИТ-04 — Информат
+ ика
+LOCATION:Аудитория 201
+DESCRIPTION:Проект «проектирование университ
+ етского каталога». Подготовить вопросы 
+ по заданию и материалы к обсуждению.
+END:VEVENT
+BEGIN:VEVENT
+UID:informatics-20261117-05@archive.example
+DTSTAMP:20261118T090000Z
+DTSTART:20261117T050000Z
+DTEND:20261117T054500Z
+SUMMARY:Консультация группы ИТ-05 — Информат
+ ика
+LOCATION:Аудитория 201
+DESCRIPTION:Проект «проектирование университ
+ етского каталога». Подготовить вопросы 
+ по заданию и материалы к обсуждению.
+END:VEVENT
+BEGIN:VEVENT
+UID:informatics-20261117-06@archive.example
+DTSTAMP:20261118T090000Z
+DTSTART:20261117T060000Z
+DTEND:20261117T064500Z
+SUMMARY:Консультация группы ИТ-06 — Информат
+ ика
+LOCATION:Аудитория 201
+DESCRIPTION:Проект «проектирование университ
+ етского каталога». Подготовить вопросы 
+ по заданию и материалы к обсуждению.
+END:VEVENT
+BEGIN:VEVENT
+UID:informatics-20261117-07@archive.example
+DTSTAMP:20261118T090000Z
+DTSTART:20261117T070000Z
+DTEND:20261117T074500Z
+SUMMARY:Консультация группы ИТ-07 — Информат
+ ика
+LOCATION:Аудитория 201
+DESCRIPTION:Проект «проектирование университ
+ етского каталога». Подготовить вопросы 
+ по заданию и материалы к обсуждению.
+END:VEVENT
+BEGIN:VEVENT
+UID:informatics-20261117-08@archive.example
+DTSTAMP:20261118T090000Z
+DTSTART:20261117T080000Z
+DTEND:20261117T084500Z
+SUMMARY:Консультация группы ИТ-08 — Информат
+ ика
+LOCATION:Аудитория 201
+DESCRIPTION:Проект «проектирование университ
+ етского каталога». Подготовить вопросы 
+ по заданию и материалы к обсуждению.
+END:VEVENT
+BEGIN:VEVENT
+UID:informatics-20261118-09@archive.example
+DTSTAMP:20261118T090000Z
+DTSTART:20261118T050000Z
+DTEND:20261118T054500Z
+SUMMARY:Консультация группы ИТ-09 — Информат
+ ика
+LOCATION:Аудитория 201
+DESCRIPTION:Проект «проектирование университ
+ етского каталога». Подготовить вопросы 
+ по заданию и материалы к обсуждению.
+END:VEVENT
+BEGIN:VEVENT
+UID:informatics-20261118-10@archive.example
+DTSTAMP:20261118T090000Z
+DTSTART:20261118T060000Z
+DTEND:20261118T064500Z
+SUMMARY:Консультация группы ИТ-10 — Информат
+ ика
+LOCATION:Аудитория 201
+DESCRIPTION:Проект «проектирование университ
+ етского каталога». Подготовить вопросы 
+ по заданию и материалы к обсуждению.
+END:VEVENT
+BEGIN:VEVENT
+UID:informatics-20261118-11@archive.example
+DTSTAMP:20261118T090000Z
+DTSTART:20261118T070000Z
+DTEND:20261118T074500Z
+SUMMARY:Консультация группы ИТ-11 — Информат
+ ика
+LOCATION:Аудитория 201
+DESCRIPTION:Проект «проектирование университ
+ етского каталога». Подготовить вопросы 
+ по заданию и материалы к обсуждению.
+END:VEVENT
+BEGIN:VEVENT
+UID:informatics-20261118-12@archive.example
+DTSTAMP:20261118T090000Z
+DTSTART:20261118T080000Z
+DTEND:20261118T084500Z
+SUMMARY:Консультация группы ИТ-12 — Информат
+ ика
+LOCATION:Аудитория 201
+DESCRIPTION:Проект «проектирование университ
+ етского каталога». Подготовить вопросы 
+ по заданию и материалы к обсуждению.
+END:VEVENT
+BEGIN:VEVENT
+UID:informatics-20261119-13@archive.example
+DTSTAMP:20261118T090000Z
+DTSTART:20261119T050000Z
+DTEND:20261119T054500Z
+SUMMARY:Консультация группы ИТ-13 — Информат
+ ика
+LOCATION:Аудитория 201
+DESCRIPTION:Проект «проектирование университ
+ етского каталога». Подготовить вопросы 
+ по заданию и материалы к обсуждению.
+END:VEVENT
+BEGIN:VEVENT
+UID:informatics-20261119-14@archive.example
+DTSTAMP:20261118T090000Z
+DTSTART:20261119T060000Z
+DTEND:20261119T064500Z
+SUMMARY:Консультация группы ИТ-14 — Информат
+ ика
+LOCATION:Аудитория 201
+DESCRIPTION:Проект «проектирование университ
+ етского каталога». Подготовить вопросы 
+ по заданию и материалы к обсуждению.
+END:VEVENT
+BEGIN:VEVENT
+UID:informatics-20261119-15@archive.example
+DTSTAMP:20261118T090000Z
+DTSTART:20261119T070000Z
+DTEND:20261119T074500Z
+SUMMARY:Консультация группы ИТ-15 — Информат
+ ика
+LOCATION:Аудитория 201
+DESCRIPTION:Проект «проектирование университ
+ етского каталога». Подготовить вопросы 
+ по заданию и материалы к обсуждению.
+END:VEVENT
+BEGIN:VEVENT
+UID:informatics-20261119-16@archive.example
+DTSTAMP:20261118T090000Z
+DTSTART:20261119T080000Z
+DTEND:20261119T084500Z
+SUMMARY:Консультация группы ИТ-16 — Информат
+ ика
+LOCATION:Аудитория 201
+DESCRIPTION:Проект «проектирование университ
+ етского каталога». Подготовить вопросы 
+ по заданию и материалы к обсуждению.
+END:VEVENT
+BEGIN:VEVENT
+UID:informatics-20261120-17@archive.example
+DTSTAMP:20261118T090000Z
+DTSTART:20261120T050000Z
+DTEND:20261120T054500Z
+SUMMARY:Консультация группы ИТ-17 — Информат
+ ика
+LOCATION:Аудитория 201
+DESCRIPTION:Проект «проектирование университ
+ етского каталога». Подготовить вопросы 
+ по заданию и материалы к обсуждению.
+END:VEVENT
+BEGIN:VEVENT
+UID:informatics-20261120-18@archive.example
+DTSTAMP:20261118T090000Z
+DTSTART:20261120T060000Z
+DTEND:20261120T064500Z
+SUMMARY:Консультация группы ИТ-18 — Информат
+ ика
+LOCATION:Аудитория 201
+DESCRIPTION:Проект «проектирование университ
+ етского каталога». Подготовить вопросы 
+ по заданию и материалы к обсуждению.
+END:VEVENT
+BEGIN:VEVENT
+UID:informatics-20261120-19@archive.example
+DTSTAMP:20261118T090000Z
+DTSTART:20261120T070000Z
+DTEND:20261120T074500Z
+SUMMARY:Консультация группы ИТ-19 — Информат
+ ика
+LOCATION:Аудитория 201
+DESCRIPTION:Проект «проектирование университ
+ етского каталога». Подготовить вопросы 
+ по заданию и материалы к обсуждению.
+END:VEVENT
+BEGIN:VEVENT
+UID:informatics-20261120-20@archive.example
+DTSTAMP:20261118T090000Z
+DTSTART:20261120T080000Z
+DTEND:20261120T084500Z
+SUMMARY:Консультация группы ИТ-20 — Информат
+ ика
+LOCATION:Аудитория 201
+DESCRIPTION:Проект «проектирование университ
+ етского каталога». Подготовить вопросы 
+ по заданию и материалы к обсуждению.
+END:VEVENT
+BEGIN:VEVENT
+UID:informatics-20261214-01@archive.example
+DTSTAMP:20261118T090000Z
+DTSTART:20261214T050000Z
+DTEND:20261214T054500Z
+SUMMARY:Консультация группы ИТ-01 — Информат
+ ика
+LOCATION:Аудитория 201
+DESCRIPTION:Проект «проектирование университ
+ етского каталога». Подготовить вопросы 
+ по заданию и материалы к обсуждению.
+END:VEVENT
+BEGIN:VEVENT
+UID:informatics-20261214-02@archive.example
+DTSTAMP:20261118T090000Z
+DTSTART:20261214T060000Z
+DTEND:20261214T064500Z
+SUMMARY:Консультация группы ИТ-02 — Информат
+ ика
+LOCATION:Аудитория 201
+DESCRIPTION:Проект «проектирование университ
+ етского каталога». Подготовить вопросы 
+ по заданию и материалы к обсуждению.
+END:VEVENT
+BEGIN:VEVENT
+UID:informatics-20261214-03@archive.example
+DTSTAMP:20261118T090000Z
+DTSTART:20261214T070000Z
+DTEND:20261214T074500Z
+SUMMARY:Консультация группы ИТ-03 — Информат
+ ика
+LOCATION:Аудитория 201
+DESCRIPTION:Проект «проектирование университ
+ етского каталога». Подготовить вопросы 
+ по заданию и материалы к обсуждению.
+END:VEVENT
+BEGIN:VEVENT
+UID:informatics-20261214-04@archive.example
+DTSTAMP:20261118T090000Z
+DTSTART:20261214T080000Z
+DTEND:20261214T084500Z
+SUMMARY:Консультация группы ИТ-04 — Информат
+ ика
+LOCATION:Аудитория 201
+DESCRIPTION:Проект «проектирование университ
+ етского каталога». Подготовить вопросы 
+ по заданию и материалы к обсуждению.
+END:VEVENT
+BEGIN:VEVENT
+UID:informatics-20261215-05@archive.example
+DTSTAMP:20261118T090000Z
+DTSTART:20261215T050000Z
+DTEND:20261215T054500Z
+SUMMARY:Консультация группы ИТ-05 — Информат
+ ика
+LOCATION:Аудитория 201
+DESCRIPTION:Проект «проектирование университ
+ етского каталога». Подготовить вопросы 
+ по заданию и материалы к обсуждению.
+END:VEVENT
+BEGIN:VEVENT
+UID:informatics-20261215-06@archive.example
+DTSTAMP:20261118T090000Z
+DTSTART:20261215T060000Z
+DTEND:20261215T064500Z
+SUMMARY:Консультация группы ИТ-06 — Информат
+ ика
+LOCATION:Аудитория 201
+DESCRIPTION:Проект «проектирование университ
+ етского каталога». Подготовить вопросы 
+ по заданию и материалы к обсуждению.
+END:VEVENT
+BEGIN:VEVENT
+UID:informatics-20261215-07@archive.example
+DTSTAMP:20261118T090000Z
+DTSTART:20261215T070000Z
+DTEND:20261215T074500Z
+SUMMARY:Консультация группы ИТ-07 — Информат
+ ика
+LOCATION:Аудитория 201
+DESCRIPTION:Проект «проектирование университ
+ етского каталога». Подготовить вопросы 
+ по заданию и материалы к обсуждению.
+END:VEVENT
+BEGIN:VEVENT
+UID:informatics-20261215-08@archive.example
+DTSTAMP:20261118T090000Z
+DTSTART:20261215T080000Z
+DTEND:20261215T084500Z
+SUMMARY:Консультация группы ИТ-08 — Информат
+ ика
+LOCATION:Аудитория 201
+DESCRIPTION:Проект «проектирование университ
+ етского каталога». Подготовить вопросы 
+ по заданию и материалы к обсуждению.
+END:VEVENT
+BEGIN:VEVENT
+UID:informatics-20261216-09@archive.example
+DTSTAMP:20261118T090000Z
+DTSTART:20261216T050000Z
+DTEND:20261216T054500Z
+SUMMARY:Консультация группы ИТ-09 — Информат
+ ика
+LOCATION:Аудитория 201
+DESCRIPTION:Проект «проектирование университ
+ етского каталога». Подготовить вопросы 
+ по заданию и материалы к обсуждению.
+END:VEVENT
+BEGIN:VEVENT
+UID:informatics-20261216-10@archive.example
+DTSTAMP:20261118T090000Z
+DTSTART:20261216T060000Z
+DTEND:20261216T064500Z
+SUMMARY:Консультация группы ИТ-10 — Информат
+ ика
+LOCATION:Аудитория 201
+DESCRIPTION:Проект «проектирование университ
+ етского каталога». Подготовить вопросы 
+ по заданию и материалы к обсуждению.
+END:VEVENT
+BEGIN:VEVENT
+UID:informatics-20261216-11@archive.example
+DTSTAMP:20261118T090000Z
+DTSTART:20261216T070000Z
+DTEND:20261216T074500Z
+SUMMARY:Консультация группы ИТ-11 — Информат
+ ика
+LOCATION:Аудитория 201
+DESCRIPTION:Проект «проектирование университ
+ етского каталога». Подготовить вопросы 
+ по заданию и материалы к обсуждению.
+END:VEVENT
+BEGIN:VEVENT
+UID:informatics-20261216-12@archive.example
+DTSTAMP:20261118T090000Z
+DTSTART:20261216T080000Z
+DTEND:20261216T084500Z
+SUMMARY:Консультация группы ИТ-12 — Информат
+ ика
+LOCATION:Аудитория 201
+DESCRIPTION:Проект «проектирование университ
+ етского каталога». Подготовить вопросы 
+ по заданию и материалы к обсуждению.
+END:VEVENT
+BEGIN:VEVENT
+UID:informatics-20261217-13@archive.example
+DTSTAMP:20261118T090000Z
+DTSTART:20261217T050000Z
+DTEND:20261217T054500Z
+SUMMARY:Консультация группы ИТ-13 — Информат
+ ика
+LOCATION:Аудитория 201
+DESCRIPTION:Проект «проектирование университ
+ етского каталога». Подготовить вопросы 
+ по заданию и материалы к обсуждению.
+END:VEVENT
+BEGIN:VEVENT
+UID:informatics-20261217-14@archive.example
+DTSTAMP:20261118T090000Z
+DTSTART:20261217T060000Z
+DTEND:20261217T064500Z
+SUMMARY:Консультация группы ИТ-14 — Информат
+ ика
+LOCATION:Аудитория 201
+DESCRIPTION:Проект «проектирование университ
+ етского каталога». Подготовить вопросы 
+ по заданию и материалы к обсуждению.
+END:VEVENT
+BEGIN:VEVENT
+UID:informatics-20261217-15@archive.example
+DTSTAMP:20261118T090000Z
+DTSTART:20261217T070000Z
+DTEND:20261217T074500Z
+SUMMARY:Консультация группы ИТ-15 — Информат
+ ика
+LOCATION:Аудитория 201
+DESCRIPTION:Проект «проектирование университ
+ етского каталога». Подготовить вопросы 
+ по заданию и материалы к обсуждению.
+END:VEVENT
+BEGIN:VEVENT
+UID:informatics-20261217-16@archive.example
+DTSTAMP:20261118T090000Z
+DTSTART:20261217T080000Z
+DTEND:20261217T084500Z
+SUMMARY:Консультация группы ИТ-16 — Информат
+ ика
+LOCATION:Аудитория 201
+DESCRIPTION:Проект «проектирование университ
+ етского каталога». Подготовить вопросы 
+ по заданию и материалы к обсуждению.
+END:VEVENT
+BEGIN:VEVENT
+UID:informatics-20261218-17@archive.example
+DTSTAMP:20261118T090000Z
+DTSTART:20261218T050000Z
+DTEND:20261218T054500Z
+SUMMARY:Консультация группы ИТ-17 — Информат
+ ика
+LOCATION:Аудитория 201
+DESCRIPTION:Проект «проектирование университ
+ етского каталога». Подготовить вопросы 
+ по заданию и материалы к обсуждению.
+END:VEVENT
+BEGIN:VEVENT
+UID:informatics-20261218-18@archive.example
+DTSTAMP:20261118T090000Z
+DTSTART:20261218T060000Z
+DTEND:20261218T064500Z
+SUMMARY:Консультация группы ИТ-18 — Информат
+ ика
+LOCATION:Аудитория 201
+DESCRIPTION:Проект «проектирование университ
+ етского каталога». Подготовить вопросы 
+ по заданию и материалы к обсуждению.
+END:VEVENT
+BEGIN:VEVENT
+UID:informatics-20261218-19@archive.example
+DTSTAMP:20261118T090000Z
+DTSTART:20261218T070000Z
+DTEND:20261218T074500Z
+SUMMARY:Консультация группы ИТ-19 — Информат
+ ика
+LOCATION:Аудитория 201
+DESCRIPTION:Проект «проектирование университ
+ етского каталога». Подготовить вопросы 
+ по заданию и материалы к обсуждению.
+END:VEVENT
+BEGIN:VEVENT
+UID:informatics-20261218-20@archive.example
+DTSTAMP:20261118T090000Z
+DTSTART:20261218T080000Z
+DTEND:20261218T084500Z
+SUMMARY:Консультация группы ИТ-20 — Информат
+ ика
+LOCATION:Аудитория 201
+DESCRIPTION:Проект «проектирование университ
+ етского каталога». Подготовить вопросы 
+ по заданию и материалы к обсуждению.
+END:VEVENT
+END:VCALENDAR

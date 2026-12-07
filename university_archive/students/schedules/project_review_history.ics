@@ -1,0 +1,225 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+CALSCALE:GREGORIAN
+PRODID:-//University Archive//Project Review//RU
+BEGIN:VEVENT
+UID:review-history-01@archive.example
+DTSTAMP:20261207T090000Z
+DTSTART:20270125T060000Z
+DTEND:20270125T064500Z
+SUMMARY:Защита проекта — ИС-01
+LOCATION:Аудитория 208
+DESCRIPTION:Направление «История». Тема прове
+ рки — Хронология. Черновик сдать до 22.01.20
+ 27.
+END:VEVENT
+BEGIN:VEVENT
+UID:review-history-02@archive.example
+DTSTAMP:20261207T090000Z
+DTSTART:20270125T070000Z
+DTEND:20270125T074500Z
+SUMMARY:Защита проекта — ИС-02
+LOCATION:Аудитория 208
+DESCRIPTION:Направление «История». Тема прове
+ рки — Классификация документов. Чернови
+ к сдать до 22.01.2027.
+END:VEVENT
+BEGIN:VEVENT
+UID:review-history-03@archive.example
+DTSTAMP:20261207T090000Z
+DTSTART:20270125T080000Z
+DTEND:20270125T084500Z
+SUMMARY:Защита проекта — ИС-03
+LOCATION:Аудитория 208
+DESCRIPTION:Направление «История». Тема прове
+ рки — Сопоставление свидетельств. Черно
+ вик сдать до 22.01.2027.
+END:VEVENT
+BEGIN:VEVENT
+UID:review-history-04@archive.example
+DTSTAMP:20261207T090000Z
+DTSTART:20270125T090000Z
+DTEND:20270125T094500Z
+SUMMARY:Защита проекта — ИС-04
+LOCATION:Аудитория 208
+DESCRIPTION:Направление «История». Тема прове
+ рки — Архивный шифр. Черновик сдать до 22.
+ 01.2027.
+END:VEVENT
+BEGIN:VEVENT
+UID:review-history-05@archive.example
+DTSTAMP:20261207T090000Z
+DTSTART:20270126T060000Z
+DTEND:20270126T064500Z
+SUMMARY:Защита проекта — ИС-05
+LOCATION:Аудитория 208
+DESCRIPTION:Направление «История». Тема прове
+ рки — Описание фотографии. Черновик сда
+ ть до 23.01.2027.
+END:VEVENT
+BEGIN:VEVENT
+UID:review-history-06@archive.example
+DTSTAMP:20261207T090000Z
+DTSTART:20270126T070000Z
+DTEND:20270126T074500Z
+SUMMARY:Защита проекта — ИС-06
+LOCATION:Аудитория 208
+DESCRIPTION:Направление «История». Тема прове
+ рки — История кафедры. Черновик сдать до
+  23.01.2027.
+END:VEVENT
+BEGIN:VEVENT
+UID:review-history-07@archive.example
+DTSTAMP:20261207T090000Z
+DTSTART:20270126T080000Z
+DTEND:20270126T084500Z
+SUMMARY:Защита проекта — ИС-07
+LOCATION:Аудитория 208
+DESCRIPTION:Направление «История». Тема прове
+ рки — Биографическая справка. Черновик 
+ сдать до 23.01.2027.
+END:VEVENT
+BEGIN:VEVENT
+UID:review-history-08@archive.example
+DTSTAMP:20261207T090000Z
+DTSTART:20270126T090000Z
+DTEND:20270126T094500Z
+SUMMARY:Защита проекта — ИС-08
+LOCATION:Аудитория 208
+DESCRIPTION:Направление «История». Тема прове
+ рки — Каталожная запись. Черновик сдать 
+ до 23.01.2027.
+END:VEVENT
+BEGIN:VEVENT
+UID:review-history-09@archive.example
+DTSTAMP:20261207T090000Z
+DTSTART:20270127T060000Z
+DTEND:20270127T064500Z
+SUMMARY:Защита проекта — ИС-09
+LOCATION:Аудитория 208
+DESCRIPTION:Направление «История». Тема прове
+ рки — Обзор источников. Черновик сдать д
+ о 24.01.2027.
+END:VEVENT
+BEGIN:VEVENT
+UID:review-history-10@archive.example
+DTSTAMP:20261207T090000Z
+DTSTART:20270127T070000Z
+DTEND:20270127T074500Z
+SUMMARY:Защита проекта — ИС-10
+LOCATION:Аудитория 208
+DESCRIPTION:Направление «История». Тема прове
+ рки — Критика источника. Черновик сдать 
+ до 24.01.2027.
+END:VEVENT
+BEGIN:VEVENT
+UID:review-history-11@archive.example
+DTSTAMP:20261207T090000Z
+DTSTART:20270127T080000Z
+DTEND:20270127T084500Z
+SUMMARY:Защита проекта — ИС-11
+LOCATION:Аудитория 208
+DESCRIPTION:Направление «История». Тема прове
+ рки — Датировка. Черновик сдать до 24.01.2027
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:review-history-12@archive.example
+DTSTAMP:20261207T090000Z
+DTSTART:20270127T090000Z
+DTEND:20270127T094500Z
+SUMMARY:Защита проекта — ИС-12
+LOCATION:Аудитория 208
+DESCRIPTION:Направление «История». Тема прове
+ рки — Авторство. Черновик сдать до 24.01.2027
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:review-history-13@archive.example
+DTSTAMP:20261207T090000Z
+DTSTART:20270128T060000Z
+DTEND:20270128T064500Z
+SUMMARY:Защита проекта — ИС-13
+LOCATION:Аудитория 208
+DESCRIPTION:Направление «История». Тема прове
+ рки — Хронология. Черновик сдать до 25.01.20
+ 27.
+END:VEVENT
+BEGIN:VEVENT
+UID:review-history-14@archive.example
+DTSTAMP:20261207T090000Z
+DTSTART:20270128T070000Z
+DTEND:20270128T074500Z
+SUMMARY:Защита проекта — ИС-14
+LOCATION:Аудитория 208
+DESCRIPTION:Направление «История». Тема прове
+ рки — Критика источника. Черновик сдать 
+ до 25.01.2027.
+END:VEVENT
+BEGIN:VEVENT
+UID:review-history-15@archive.example
+DTSTAMP:20261207T090000Z
+DTSTART:20270128T080000Z
+DTEND:20270128T084500Z
+SUMMARY:Защита проекта — ИС-15
+LOCATION:Аудитория 208
+DESCRIPTION:Направление «История». Тема прове
+ рки — Датировка. Черновик сдать до 25.01.2027
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:review-history-16@archive.example
+DTSTAMP:20261207T090000Z
+DTSTART:20270128T090000Z
+DTEND:20270128T094500Z
+SUMMARY:Защита проекта — ИС-16
+LOCATION:Аудитория 208
+DESCRIPTION:Направление «История». Тема прове
+ рки — Авторство. Черновик сдать до 25.01.2027
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:review-history-17@archive.example
+DTSTAMP:20261207T090000Z
+DTSTART:20270129T060000Z
+DTEND:20270129T064500Z
+SUMMARY:Защита проекта — ИС-17
+LOCATION:Аудитория 208
+DESCRIPTION:Направление «История». Тема прове
+ рки — Хронология. Черновик сдать до 26.01.20
+ 27.
+END:VEVENT
+BEGIN:VEVENT
+UID:review-history-18@archive.example
+DTSTAMP:20261207T090000Z
+DTSTART:20270129T070000Z
+DTEND:20270129T074500Z
+SUMMARY:Защита проекта — ИС-18
+LOCATION:Аудитория 208
+DESCRIPTION:Направление «История». Тема прове
+ рки — Классификация документов. Чернови
+ к сдать до 26.01.2027.
+END:VEVENT
+BEGIN:VEVENT
+UID:review-history-19@archive.example
+DTSTAMP:20261207T090000Z
+DTSTART:20270129T080000Z
+DTEND:20270129T084500Z
+SUMMARY:Защита проекта — ИС-19
+LOCATION:Аудитория 208
+DESCRIPTION:Направление «История». Тема прове
+ рки — Сопоставление свидетельств. Черно
+ вик сдать до 26.01.2027.
+END:VEVENT
+BEGIN:VEVENT
+UID:review-history-20@archive.example
+DTSTAMP:20261207T090000Z
+DTSTART:20270129T090000Z
+DTEND:20270129T094500Z
+SUMMARY:Защита проекта — ИС-20
+LOCATION:Аудитория 208
+DESCRIPTION:Направление «История». Тема прове
+ рки — Архивный шифр. Черновик сдать до 26.
+ 01.2027.
+END:VEVENT
+END:VCALENDAR
